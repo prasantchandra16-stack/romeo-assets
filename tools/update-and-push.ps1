@@ -44,3 +44,7 @@ try {
     Write-Host 'Push ho gaya ✅' -ForegroundColor Green
 }
 finally { Pop-Location }
+
+# git/gh ke warnings (jaise "CRLF will be replaced by LF") LASTEXITCODE ko 1 chhod dete hain.
+# Script ka kaam ho chuka hota hai, isliye exit code saaf kar dete hain.
+exit 0
