@@ -45,7 +45,7 @@ Remove-Item -LiteralPath (Join-Path $dest '.gitkeep') -Force -ErrorAction Silent
 Write-Host ("Done: {0} files, {1:N1} MB" -f $i, ($bytes / 1MB))
 Write-Host ''
 
-& (Join-Path $PSScriptRoot 'make-manifest.ps1') -Source $dest -Folder $Folder -User $User
+& (Join-Path $PSScriptRoot 'make-manifest.ps1') -Source $repoRoot -User $User
 
 if ($Init) {
     Push-Location $repoRoot

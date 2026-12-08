@@ -79,7 +79,7 @@ if ($SkipStage) {
 }
 elseif ($vipCount -gt 0) {
     Write-Host "assets pehle se staged ($vipCount files) — manifest refresh" -ForegroundColor DarkGray
-    & (Join-Path $PSScriptRoot 'make-manifest.ps1') -Source $vip -Folder vip -User $login | Out-Null
+    & (Join-Path $PSScriptRoot 'make-manifest.ps1') -Source $repoRoot -User $login | Out-Null
 }
 else {
     Write-Host 'assets copy kar raha hoon (241 MB)...' -ForegroundColor Cyan
