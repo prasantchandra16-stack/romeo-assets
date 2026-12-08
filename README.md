@@ -1,4 +1,4 @@
-﻿# romo-party-assets
+# chinuod — Romo Party assets
 
 Romo Party app ke remote assets ka CDN repo. Yahan se directly URL ban jaata hai —
 app ke andar `.svga` / `.png` bundle karne ki zaroorat nahi.
@@ -6,16 +6,16 @@ app ke andar `.svga` / `.png` bundle karne ki zaroorat nahi.
 ## URL ka rule (ek hi rule, yaad rakhna)
 
 ```
-https://cdn.jsdelivr.net/gh/<USERNAME>/romo-party-assets@main/<path>
+https://cdn.jsdelivr.net/gh/<USERNAME>/chinuod@main/<path>
 ```
 
 Aur `<path>` = app ke asset path se sirf `assets/` hata do.
 
 | Flutter me path | CDN URL |
 |---|---|
-| `assets/vip/vip_1_camel_card.svga` | `https://cdn.jsdelivr.net/gh/<USERNAME>/romo-party-assets@main/vip/vip_1_camel_card.svga` |
-| `assets/vip/vip_4_eagle_tag.png` | `https://cdn.jsdelivr.net/gh/<USERNAME>/romo-party-assets@main/vip/vip_4_eagle_tag.png` |
-| `assets/frames/rank_1.svga` | `https://cdn.jsdelivr.net/gh/<USERNAME>/romo-party-assets@main/frames/rank_1.svga` |
+| `assets/vip/vip_1_camel_card.svga` | `https://cdn.jsdelivr.net/gh/<USERNAME>/chinuod@main/vip/vip_1_camel_card.svga` |
+| `assets/vip/vip_4_eagle_tag.png` | `https://cdn.jsdelivr.net/gh/<USERNAME>/chinuod@main/vip/vip_4_eagle_tag.png` |
+| `assets/frames/rank_1.svga` | `https://cdn.jsdelivr.net/gh/<USERNAME>/chinuod@main/frames/rank_1.svga` |
 
 Code me kabhi URL hardcode na karo — `lib/asset_cdn.dart` ka `RomoCdn.svga()` /
 `RomoCdn.img()` use karo. Username ek hi jagah (`RomoCdn.user`) badalna padega.
@@ -23,7 +23,7 @@ Code me kabhi URL hardcode na karo — `lib/asset_cdn.dart` ka `RomoCdn.svga()` 
 ## Folder structure
 
 ```
-romo-party-assets/
+chinuod/            # repo ka naam chinuod hai (local folder: romo-party-assets)
 ├── vip/            # assets/vip/ ka flat mirror — 389 files, 241 MB
 ├── frames/         # future: rank/level frames (rank_1.svga ...)
 ├── podiums/        # future: podium art
@@ -67,7 +67,7 @@ par dobara karo — target **< 18 MB**.
 baad turant nahi badlega. Turant chahiye to `@main` ki jagah commit sha use karo:
 
 ```
-.../romo-party-assets@a1b2c3d9/vip/vip_1_camel_card.svga
+.../chinuod@a1b2c3d9/vip/vip_1_camel_card.svga
 ```
 
 ## Quick start (ek hi command, koi token nahi)
@@ -113,7 +113,7 @@ tools\git-portable\cmd\git.exe      # git 2.56.1, koi installer nahi
 
 ```powershell
 $git = '..\tools\git-portable\cmd\git.exe'
-& $git clone https://github.com/YOUR_USERNAME/romo-party-assets.git
+& $git clone https://github.com/YOUR_USERNAME/chinuod.git
 ```
 
 > `.\tools\x.ps1` seedha chalane par "running scripts is disabled" aayega — isliye

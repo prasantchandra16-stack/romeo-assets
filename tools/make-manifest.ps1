@@ -10,7 +10,7 @@
 param(
     [string]$Source,
     [string]$User   = 'YOUR_USERNAME',
-    [string]$Repo   = 'romo-party-assets',
+    [string]$Repo   = 'chinuod',
     [string]$Branch = 'main',
     [string]$OutDir
 )

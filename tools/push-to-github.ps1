@@ -14,7 +14,7 @@
 [CmdletBinding()]
 param(
     [string]$User,
-    [string]$Repo = 'romo-party-assets',
+    [string]$Repo = 'chinuod',
     [string]$Token,
     [switch]$Private,
     [switch]$SkipStage

@@ -10,7 +10,7 @@
 
 [CmdletBinding()]
 param(
-    [string]$Repo = 'romo-party-assets',
+    [string]$Repo = 'chinuod',
     [int]$BatchMB = 8,
     [int]$MaxRetry = 3,
     [double]$BigFileMB = 15,

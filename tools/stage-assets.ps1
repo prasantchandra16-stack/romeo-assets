@@ -54,7 +54,7 @@ if ($Init) {
             git init -b main | Out-Host
             Write-Host ''
             Write-Host 'Ab remote jodo aur push karo:' -ForegroundColor Cyan
-            Write-Host "  git remote add origin https://github.com/$User/romo-party-assets.git"
+            Write-Host "  git remote add origin https://github.com/$User/chinuod.git"
             Write-Host '  git add .'
             Write-Host '  git commit -m "add: vip assets"'
             Write-Host '  git push -u origin main'
