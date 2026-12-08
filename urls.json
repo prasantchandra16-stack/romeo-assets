@@ -1,11 +1,11 @@
 ﻿{
-    "generated":  "2026-12-08 20:19",
+    "generated":  "2026-12-08 21:38",
     "user":  "prasantchandra16-stack",
     "repo":  "romeo-assets",
     "branch":  "main",
     "jsdelivr":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/",
     "raw":  "https://raw.githubusercontent.com/prasantchandra16-stack/romeo-assets/main/",
-    "count":  389,
+    "count":  390,
     "totalMB":  241.2,
     "oversize":  [
                      "vip_4_eagle_entry_effect.svga",
@@ -14,6 +14,14 @@
                      "vip_8_dragon_entry_effect.svga"
                  ],
     "files":  [
+                  {
+                      "name":  "vip_4_sound_wave_ring.svga",
+                      "path":  "ranking/vip_4_sound_wave_ring.svga",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/vip_4_sound_wave_ring.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
                   {
                       "name":  "hel_home_charm_rank_1.svga",
                       "path":  "vip/hel_home_charm_rank_1.svga",
