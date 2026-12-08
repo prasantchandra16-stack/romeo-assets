@@ -1,0 +1,3130 @@
+﻿{
+    "generated":  "2026-12-08 18:47",
+    "user":  "prasantchandra16-stack",
+    "repo":  "romo-party-assets",
+    "branch":  "main",
+    "jsdelivr":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/",
+    "raw":  "https://raw.githubusercontent.com/prasantchandra16-stack/romo-party-assets/main/",
+    "count":  389,
+    "totalMB":  241.2,
+    "oversize":  [
+                     "vip_4_eagle_entry_effect.svga",
+                     "vip_6_lion_entry_effect.svga",
+                     "vip_7_phoenix_entry_effect.svga",
+                     "vip_8_dragon_entry_effect.svga"
+                 ],
+    "files":  [
+                  {
+                      "name":  "hel_home_charm_rank_1.svga",
+                      "path":  "vip/hel_home_charm_rank_1.svga",
+                      "sizeMB":  0.45,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/hel_home_charm_rank_1.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "hel_home_charm_rank_2.svga",
+                      "path":  "vip/hel_home_charm_rank_2.svga",
+                      "sizeMB":  0.28,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/hel_home_charm_rank_2.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "hel_home_charm_rank_3.svga",
+                      "path":  "vip/hel_home_charm_rank_3.svga",
+                      "sizeMB":  0.28,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/hel_home_charm_rank_3.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_avatar_frame_still.png",
+                      "path":  "vip/vip_1_avatar_frame_still.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_avatar_frame_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_bronze_glow_card.png",
+                      "path":  "vip/vip_1_bronze_glow_card.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_bronze_glow_card.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_brown_fade_backdrop.png",
+                      "path":  "vip/vip_1_brown_fade_backdrop.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_brown_fade_backdrop.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_camel_avatar_frame.svga",
+                      "path":  "vip/vip_1_camel_avatar_frame.svga",
+                      "sizeMB":  0.66,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_camel_avatar_frame.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_camel_card.svga",
+                      "path":  "vip/vip_1_camel_card.svga",
+                      "sizeMB":  7.52,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_camel_card.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_camel_card_still.png",
+                      "path":  "vip/vip_1_camel_card_still.png",
+                      "sizeMB":  0.48,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_camel_card_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_camel_medal.svga",
+                      "path":  "vip/vip_1_camel_medal.svga",
+                      "sizeMB":  0.29,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_camel_medal.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_camel_medal_still.png",
+                      "path":  "vip/vip_1_camel_medal_still.png",
+                      "sizeMB":  0.33,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_camel_medal_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_camel_page_background.png",
+                      "path":  "vip/vip_1_camel_page_background.png",
+                      "sizeMB":  0.34,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_camel_page_background.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_camel_tag.png",
+                      "path":  "vip/vip_1_camel_tag.png",
+                      "sizeMB":  0.03,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_camel_tag.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_chat_bubble.png",
+                      "path":  "vip/vip_1_chat_bubble.png",
+                      "sizeMB":  0.04,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_chat_bubble.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_cobalt_level_bar.png",
+                      "path":  "vip/vip_1_cobalt_level_bar.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_cobalt_level_bar.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_copper_level_bar.png",
+                      "path":  "vip/vip_1_copper_level_bar.png",
+                      "sizeMB":  0.03,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_copper_level_bar.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_dragon_room_frame.svga",
+                      "path":  "vip/vip_1_dragon_room_frame.svga",
+                      "sizeMB":  2.08,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_dragon_room_frame.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_emerald_gem_crest.png",
+                      "path":  "vip/vip_1_emerald_gem_crest.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_emerald_gem_crest.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_emerald_level_bar.png",
+                      "path":  "vip/vip_1_emerald_level_bar.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_emerald_level_bar.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_entry_bar_still.png",
+                      "path":  "vip/vip_1_entry_bar_still.png",
+                      "sizeMB":  0.14,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_entry_bar_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_entry_name_bar.svga",
+                      "path":  "vip/vip_1_entry_name_bar.svga",
+                      "sizeMB":  0.89,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_entry_name_bar.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_frosted_glass_card.png",
+                      "path":  "vip/vip_1_frosted_glass_card.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_frosted_glass_card.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_gift_box_icon.png",
+                      "path":  "vip/vip_1_gift_box_icon.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_gift_box_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_glass_podium.png",
+                      "path":  "vip/vip_1_glass_podium.png",
+                      "sizeMB":  0.04,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_glass_podium.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_gold_fade_strip.png",
+                      "path":  "vip/vip_1_gold_fade_strip.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_gold_fade_strip.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_gold_gem_crest.png",
+                      "path":  "vip/vip_1_gold_gem_crest.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_gold_gem_crest.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_gold_left_tab.png",
+                      "path":  "vip/vip_1_gold_left_tab.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_gold_left_tab.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_gold_pill_button.png",
+                      "path":  "vip/vip_1_gold_pill_button.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_gold_pill_button.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_gold_wordmark.png",
+                      "path":  "vip/vip_1_gold_wordmark.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_gold_wordmark.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_large_panel_frame.png",
+                      "path":  "vip/vip_1_large_panel_frame.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_large_panel_frame.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_large_pill_button.png",
+                      "path":  "vip/vip_1_large_pill_button.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_large_pill_button.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_ochre_level_bar.png",
+                      "path":  "vip/vip_1_ochre_level_bar.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_ochre_level_bar.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_olive_level_bar.png",
+                      "path":  "vip/vip_1_olive_level_bar.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_olive_level_bar.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_one_dot_gold_curve.png",
+                      "path":  "vip/vip_1_one_dot_gold_curve.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_one_dot_gold_curve.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_red_level_bar.png",
+                      "path":  "vip/vip_1_red_level_bar.png",
+                      "sizeMB":  0.03,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_red_level_bar.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_sparkle_text_icon.png",
+                      "path":  "vip/vip_1_sparkle_text_icon.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_sparkle_text_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_teal_level_bar.png",
+                      "path":  "vip/vip_1_teal_level_bar.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_teal_level_bar.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_two_dot_gold_curve.png",
+                      "path":  "vip/vip_1_two_dot_gold_curve.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_two_dot_gold_curve.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_up_arrow_icon.png",
+                      "path":  "vip/vip_1_up_arrow_icon.png",
+                      "sizeMB":  0,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_up_arrow_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_violet_gem_crest.png",
+                      "path":  "vip/vip_1_violet_gem_crest.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_violet_gem_crest.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_violet_level_bar.png",
+                      "path":  "vip/vip_1_violet_level_bar.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_violet_level_bar.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_1_wide_panel_frame.png",
+                      "path":  "vip/vip_1_wide_panel_frame.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_1_wide_panel_frame.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_avatar_frame_still.png",
+                      "path":  "vip/vip_2_avatar_frame_still.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_avatar_frame_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_brass_level_row.png",
+                      "path":  "vip/vip_2_brass_level_row.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_brass_level_row.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_chat_bubble.png",
+                      "path":  "vip/vip_2_chat_bubble.png",
+                      "sizeMB":  0.04,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_chat_bubble.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_cobalt_level_row.png",
+                      "path":  "vip/vip_2_cobalt_level_row.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_cobalt_level_row.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_copper_level_row.png",
+                      "path":  "vip/vip_2_copper_level_row.png",
+                      "sizeMB":  0.03,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_copper_level_row.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_dark_green_fade.png",
+                      "path":  "vip/vip_2_dark_green_fade.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_dark_green_fade.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_emerald_level_crest.png",
+                      "path":  "vip/vip_2_emerald_level_crest.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_emerald_level_crest.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_emerald_level_row.png",
+                      "path":  "vip/vip_2_emerald_level_row.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_emerald_level_row.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_entry_bar_still.png",
+                      "path":  "vip/vip_2_entry_bar_still.png",
+                      "sizeMB":  0.15,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_entry_bar_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_entry_name_bar.svga",
+                      "path":  "vip/vip_2_entry_name_bar.svga",
+                      "sizeMB":  0.78,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_entry_name_bar.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_frosted_glass_tile.png",
+                      "path":  "vip/vip_2_frosted_glass_tile.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_frosted_glass_tile.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_gif_profile_icon.png",
+                      "path":  "vip/vip_2_gif_profile_icon.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_gif_profile_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_gift_box_icon.png",
+                      "path":  "vip/vip_2_gift_box_icon.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_gift_box_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_gift_dash_icon.png",
+                      "path":  "vip/vip_2_gift_dash_icon.png",
+                      "sizeMB":  0,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_gift_dash_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_gold_level_crest.png",
+                      "path":  "vip/vip_2_gold_level_crest.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_gold_level_crest.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_gold_side_tab.png",
+                      "path":  "vip/vip_2_gold_side_tab.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_gold_side_tab.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_gold_title_band.png",
+                      "path":  "vip/vip_2_gold_title_band.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_gold_title_band.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_gold_wordmark.png",
+                      "path":  "vip/vip_2_gold_wordmark.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_gold_wordmark.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_green_popup_panel.png",
+                      "path":  "vip/vip_2_green_popup_panel.png",
+                      "sizeMB":  0.2,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_green_popup_panel.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_horse_avatar_frame.svga",
+                      "path":  "vip/vip_2_horse_avatar_frame.svga",
+                      "sizeMB":  0.56,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_horse_avatar_frame.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_horse_card.svga",
+                      "path":  "vip/vip_2_horse_card.svga",
+                      "sizeMB":  8.49,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_horse_card.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_horse_card_still.png",
+                      "path":  "vip/vip_2_horse_card_still.png",
+                      "sizeMB":  0.52,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_horse_card_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_horse_medal.svga",
+                      "path":  "vip/vip_2_horse_medal.svga",
+                      "sizeMB":  0.9,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_horse_medal.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_horse_medal_still.png",
+                      "path":  "vip/vip_2_horse_medal_still.png",
+                      "sizeMB":  0.34,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_horse_medal_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_horse_page_background.png",
+                      "path":  "vip/vip_2_horse_page_background.png",
+                      "sizeMB":  0.44,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_horse_page_background.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_horse_room_card.png",
+                      "path":  "vip/vip_2_horse_room_card.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_horse_room_card.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_horse_tag.png",
+                      "path":  "vip/vip_2_horse_tag.png",
+                      "sizeMB":  0.03,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_horse_tag.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_lime_glass_podium.png",
+                      "path":  "vip/vip_2_lime_glass_podium.png",
+                      "sizeMB":  0.04,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_lime_glass_podium.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_olive_benefit_tile.png",
+                      "path":  "vip/vip_2_olive_benefit_tile.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_olive_benefit_tile.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_olive_level_row.png",
+                      "path":  "vip/vip_2_olive_level_row.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_olive_level_row.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_oxblood_level_row.png",
+                      "path":  "vip/vip_2_oxblood_level_row.png",
+                      "sizeMB":  0.03,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_oxblood_level_row.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_single_dot_gold_curve.png",
+                      "path":  "vip/vip_2_single_dot_gold_curve.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_single_dot_gold_curve.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_small_gold_button.png",
+                      "path":  "vip/vip_2_small_gold_button.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_small_gold_button.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_sparkle_text_icon.png",
+                      "path":  "vip/vip_2_sparkle_text_icon.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_sparkle_text_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_tall_panel_outline.png",
+                      "path":  "vip/vip_2_tall_panel_outline.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_tall_panel_outline.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_teal_level_row.png",
+                      "path":  "vip/vip_2_teal_level_row.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_teal_level_row.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_twin_dot_gold_curve.png",
+                      "path":  "vip/vip_2_twin_dot_gold_curve.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_twin_dot_gold_curve.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_upgrade_arrow_icon.png",
+                      "path":  "vip/vip_2_upgrade_arrow_icon.png",
+                      "sizeMB":  0,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_upgrade_arrow_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_violet_level_crest.png",
+                      "path":  "vip/vip_2_violet_level_crest.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_violet_level_crest.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_violet_level_row.png",
+                      "path":  "vip/vip_2_violet_level_row.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_violet_level_row.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_wide_gold_button.png",
+                      "path":  "vip/vip_2_wide_gold_button.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_wide_gold_button.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_2_wide_panel_outline.png",
+                      "path":  "vip/vip_2_wide_panel_outline.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_2_wide_panel_outline.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_amethyst_tier_crest.png",
+                      "path":  "vip/vip_3_amethyst_tier_crest.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_amethyst_tier_crest.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_chat_bubble.png",
+                      "path":  "vip/vip_3_chat_bubble.png",
+                      "sizeMB":  0.04,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_chat_bubble.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_cobalt_level_band.png",
+                      "path":  "vip/vip_3_cobalt_level_band.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_cobalt_level_band.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_copper_level_band.png",
+                      "path":  "vip/vip_3_copper_level_band.png",
+                      "sizeMB":  0.03,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_copper_level_band.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_double_dot_gold_curve.png",
+                      "path":  "vip/vip_3_double_dot_gold_curve.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_double_dot_gold_curve.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_dragon_room_frame.svga",
+                      "path":  "vip/vip_3_dragon_room_frame.svga",
+                      "sizeMB":  2.08,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_dragon_room_frame.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_emerald_glass_podium.png",
+                      "path":  "vip/vip_3_emerald_glass_podium.png",
+                      "sizeMB":  0.04,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_emerald_glass_podium.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_emerald_level_band.png",
+                      "path":  "vip/vip_3_emerald_level_band.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_emerald_level_band.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_emerald_tier_crest.png",
+                      "path":  "vip/vip_3_emerald_tier_crest.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_emerald_tier_crest.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_entry_bar_still.png",
+                      "path":  "vip/vip_3_entry_bar_still.png",
+                      "sizeMB":  0.17,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_entry_bar_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_entry_name_bar.svga",
+                      "path":  "vip/vip_3_entry_name_bar.svga",
+                      "sizeMB":  1.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_entry_name_bar.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_frosted_slot_tile.png",
+                      "path":  "vip/vip_3_frosted_slot_tile.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_frosted_slot_tile.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_gif_album_icon.png",
+                      "path":  "vip/vip_3_gif_album_icon.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_gif_album_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_gif_avatar_icon.png",
+                      "path":  "vip/vip_3_gif_avatar_icon.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_gif_avatar_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_gift_streak_icon.png",
+                      "path":  "vip/vip_3_gift_streak_icon.png",
+                      "sizeMB":  0,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_gift_streak_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_gold_gift_icon.png",
+                      "path":  "vip/vip_3_gold_gift_icon.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_gold_gift_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_gold_half_pill_tab.png",
+                      "path":  "vip/vip_3_gold_half_pill_tab.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_gold_half_pill_tab.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_gold_heading_band.png",
+                      "path":  "vip/vip_3_gold_heading_band.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_gold_heading_band.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_gold_tier_crest.png",
+                      "path":  "vip/vip_3_gold_tier_crest.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_gold_tier_crest.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_gold_wordmark.png",
+                      "path":  "vip/vip_3_gold_wordmark.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_gold_wordmark.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_green_benefit_tile.png",
+                      "path":  "vip/vip_3_green_benefit_tile.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_green_benefit_tile.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_left_dot_gold_curve.png",
+                      "path":  "vip/vip_3_left_dot_gold_curve.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_left_dot_gold_curve.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_long_gold_button.png",
+                      "path":  "vip/vip_3_long_gold_button.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_long_gold_button.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_message_cross_icon.png",
+                      "path":  "vip/vip_3_message_cross_icon.png",
+                      "sizeMB":  0,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_message_cross_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_ochre_level_band.png",
+                      "path":  "vip/vip_3_ochre_level_band.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_ochre_level_band.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_olive_level_band.png",
+                      "path":  "vip/vip_3_olive_level_band.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_olive_level_band.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_oxblood_level_band.png",
+                      "path":  "vip/vip_3_oxblood_level_band.png",
+                      "sizeMB":  0.03,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_oxblood_level_band.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_pine_green_shade.png",
+                      "path":  "vip/vip_3_pine_green_shade.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_pine_green_shade.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_shield_minus_icon.png",
+                      "path":  "vip/vip_3_shield_minus_icon.png",
+                      "sizeMB":  0,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_shield_minus_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_shield_return_icon.png",
+                      "path":  "vip/vip_3_shield_return_icon.png",
+                      "sizeMB":  0,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_shield_return_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_short_gold_button.png",
+                      "path":  "vip/vip_3_short_gold_button.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_short_gold_button.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_tall_gold_outline.png",
+                      "path":  "vip/vip_3_tall_gold_outline.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_tall_gold_outline.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_teal_level_band.png",
+                      "path":  "vip/vip_3_teal_level_band.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_teal_level_band.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_text_sparkle_icon.png",
+                      "path":  "vip/vip_3_text_sparkle_icon.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_text_sparkle_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_upload_arrow_icon.png",
+                      "path":  "vip/vip_3_upload_arrow_icon.png",
+                      "sizeMB":  0,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_upload_arrow_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_violet_level_band.png",
+                      "path":  "vip/vip_3_violet_level_band.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_violet_level_band.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_wide_gold_outline.png",
+                      "path":  "vip/vip_3_wide_gold_outline.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_wide_gold_outline.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_wolf_avatar_frame.svga",
+                      "path":  "vip/vip_3_wolf_avatar_frame.svga",
+                      "sizeMB":  0.69,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_wolf_avatar_frame.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_wolf_card.svga",
+                      "path":  "vip/vip_3_wolf_card.svga",
+                      "sizeMB":  8.19,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_wolf_card.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_wolf_card_still.png",
+                      "path":  "vip/vip_3_wolf_card_still.png",
+                      "sizeMB":  0.52,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_wolf_card_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_wolf_frame_still.png",
+                      "path":  "vip/vip_3_wolf_frame_still.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_wolf_frame_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_wolf_medal.svga",
+                      "path":  "vip/vip_3_wolf_medal.svga",
+                      "sizeMB":  0.9,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_wolf_medal.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_wolf_medal_still.png",
+                      "path":  "vip/vip_3_wolf_medal_still.png",
+                      "sizeMB":  0.38,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_wolf_medal_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_wolf_page_background.png",
+                      "path":  "vip/vip_3_wolf_page_background.png",
+                      "sizeMB":  0.36,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_wolf_page_background.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_wolf_popup_panel.png",
+                      "path":  "vip/vip_3_wolf_popup_panel.png",
+                      "sizeMB":  0.19,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_wolf_popup_panel.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_wolf_room_card.png",
+                      "path":  "vip/vip_3_wolf_room_card.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_wolf_room_card.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_3_wolf_tag.png",
+                      "path":  "vip/vip_3_wolf_tag.png",
+                      "sizeMB":  0.03,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_3_wolf_tag.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_amethyst_tier_crest.png",
+                      "path":  "vip/vip_4_amethyst_tier_crest.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_amethyst_tier_crest.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_brass_tier_strip.png",
+                      "path":  "vip/vip_4_brass_tier_strip.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_brass_tier_strip.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_chat_bubble.png",
+                      "path":  "vip/vip_4_chat_bubble.png",
+                      "sizeMB":  0.05,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_chat_bubble.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_cobalt_tier_strip.png",
+                      "path":  "vip/vip_4_cobalt_tier_strip.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_cobalt_tier_strip.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_copper_tier_strip.png",
+                      "path":  "vip/vip_4_copper_tier_strip.png",
+                      "sizeMB":  0.03,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_copper_tier_strip.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_double_dot_gold_curve.png",
+                      "path":  "vip/vip_4_double_dot_gold_curve.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_double_dot_gold_curve.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_dragon_room_frame.svga",
+                      "path":  "vip/vip_4_dragon_room_frame.svga",
+                      "sizeMB":  2.08,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_dragon_room_frame.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_eagle_avatar_frame.svga",
+                      "path":  "vip/vip_4_eagle_avatar_frame.svga",
+                      "sizeMB":  0.79,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_eagle_avatar_frame.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_eagle_card.svga",
+                      "path":  "vip/vip_4_eagle_card.svga",
+                      "sizeMB":  9.08,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_eagle_card.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_eagle_card_still.png",
+                      "path":  "vip/vip_4_eagle_card_still.png",
+                      "sizeMB":  0.54,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_eagle_card_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_eagle_effect_still.png",
+                      "path":  "vip/vip_4_eagle_effect_still.png",
+                      "sizeMB":  0.52,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_eagle_effect_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_eagle_entry_effect.svga",
+                      "path":  "vip/vip_4_eagle_entry_effect.svga",
+                      "sizeMB":  20.41,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_eagle_entry_effect.svga",
+                      "fallback":  "https://raw.githubusercontent.com/prasantchandra16-stack/romo-party-assets/main/vip/vip_4_eagle_entry_effect.svga",
+                      "oversize":  true
+                  },
+                  {
+                      "name":  "vip_4_eagle_frame_still.png",
+                      "path":  "vip/vip_4_eagle_frame_still.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_eagle_frame_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_eagle_key_art.png",
+                      "path":  "vip/vip_4_eagle_key_art.png",
+                      "sizeMB":  2.71,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_eagle_key_art.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_eagle_medal.svga",
+                      "path":  "vip/vip_4_eagle_medal.svga",
+                      "sizeMB":  0.9,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_eagle_medal.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_eagle_medal_still.png",
+                      "path":  "vip/vip_4_eagle_medal_still.png",
+                      "sizeMB":  0.37,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_eagle_medal_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_eagle_page_background.png",
+                      "path":  "vip/vip_4_eagle_page_background.png",
+                      "sizeMB":  0.29,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_eagle_page_background.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_eagle_room_card.png",
+                      "path":  "vip/vip_4_eagle_room_card.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_eagle_room_card.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_eagle_tag.png",
+                      "path":  "vip/vip_4_eagle_tag.png",
+                      "sizeMB":  0.03,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_eagle_tag.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_emerald_tier_crest.png",
+                      "path":  "vip/vip_4_emerald_tier_crest.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_emerald_tier_crest.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_emerald_tier_strip.png",
+                      "path":  "vip/vip_4_emerald_tier_strip.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_emerald_tier_strip.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_entry_bar_still.png",
+                      "path":  "vip/vip_4_entry_bar_still.png",
+                      "sizeMB":  0.18,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_entry_bar_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_entry_name_bar.svga",
+                      "path":  "vip/vip_4_entry_name_bar.svga",
+                      "sizeMB":  0.91,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_entry_name_bar.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_frosted_slot_tile.png",
+                      "path":  "vip/vip_4_frosted_slot_tile.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_frosted_slot_tile.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_gif_avatar_icon.png",
+                      "path":  "vip/vip_4_gif_avatar_icon.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_gif_avatar_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_gif_card_icon.png",
+                      "path":  "vip/vip_4_gif_card_icon.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_gif_card_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_gilded_tier_crest.png",
+                      "path":  "vip/vip_4_gilded_tier_crest.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_gilded_tier_crest.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_gold_gift_box.png",
+                      "path":  "vip/vip_4_gold_gift_box.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_gold_gift_box.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_gold_half_tab.png",
+                      "path":  "vip/vip_4_gold_half_tab.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_gold_half_tab.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_gold_title_strip.png",
+                      "path":  "vip/vip_4_gold_title_strip.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_gold_title_strip.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_gold_wordmark.png",
+                      "path":  "vip/vip_4_gold_wordmark.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_gold_wordmark.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_ice_glass_podium.png",
+                      "path":  "vip/vip_4_ice_glass_podium.png",
+                      "sizeMB":  0.05,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_ice_glass_podium.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_left_dot_gold_curve.png",
+                      "path":  "vip/vip_4_left_dot_gold_curve.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_left_dot_gold_curve.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_long_gold_pill.png",
+                      "path":  "vip/vip_4_long_gold_pill.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_long_gold_pill.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_message_block_icon.png",
+                      "path":  "vip/vip_4_message_block_icon.png",
+                      "sizeMB":  0,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_message_block_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_olive_tier_strip.png",
+                      "path":  "vip/vip_4_olive_tier_strip.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_olive_tier_strip.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_oxblood_tier_strip.png",
+                      "path":  "vip/vip_4_oxblood_tier_strip.png",
+                      "sizeMB":  0.03,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_oxblood_tier_strip.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_shield_minus_icon.png",
+                      "path":  "vip/vip_4_shield_minus_icon.png",
+                      "sizeMB":  0,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_shield_minus_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_shield_return_icon.png",
+                      "path":  "vip/vip_4_shield_return_icon.png",
+                      "sizeMB":  0,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_shield_return_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_short_gold_pill.png",
+                      "path":  "vip/vip_4_short_gold_pill.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_short_gold_pill.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_sound_wave_ring.svga",
+                      "path":  "vip/vip_4_sound_wave_ring.svga",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_sound_wave_ring.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_sound_wave_ring_still.png",
+                      "path":  "vip/vip_4_sound_wave_ring_still.png",
+                      "sizeMB":  0.12,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_sound_wave_ring_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_sparkle_letter_icon.png",
+                      "path":  "vip/vip_4_sparkle_letter_icon.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_sparkle_letter_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_speedy_gift_icon.png",
+                      "path":  "vip/vip_4_speedy_gift_icon.png",
+                      "sizeMB":  0,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_speedy_gift_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_tall_gold_outline.png",
+                      "path":  "vip/vip_4_tall_gold_outline.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_tall_gold_outline.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_teal_benefit_tile.png",
+                      "path":  "vip/vip_4_teal_benefit_tile.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_teal_benefit_tile.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_teal_black_fade.png",
+                      "path":  "vip/vip_4_teal_black_fade.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_teal_black_fade.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_teal_popup_panel.png",
+                      "path":  "vip/vip_4_teal_popup_panel.png",
+                      "sizeMB":  0.19,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_teal_popup_panel.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_teal_tier_strip.png",
+                      "path":  "vip/vip_4_teal_tier_strip.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_teal_tier_strip.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_upload_arrow_icon.png",
+                      "path":  "vip/vip_4_upload_arrow_icon.png",
+                      "sizeMB":  0,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_upload_arrow_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_violet_tier_strip.png",
+                      "path":  "vip/vip_4_violet_tier_strip.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_violet_tier_strip.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_4_wide_gold_outline.png",
+                      "path":  "vip/vip_4_wide_gold_outline.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_4_wide_gold_outline.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_all_gold_crest.png",
+                      "path":  "vip/vip_5_all_gold_crest.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_all_gold_crest.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_amethyst_crest.png",
+                      "path":  "vip/vip_5_amethyst_crest.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_amethyst_crest.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_aqua_glass_podium.png",
+                      "path":  "vip/vip_5_aqua_glass_podium.png",
+                      "sizeMB":  0.04,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_aqua_glass_podium.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_brass_level_strip.png",
+                      "path":  "vip/vip_5_brass_level_strip.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_brass_level_strip.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_chat_bubble.png",
+                      "path":  "vip/vip_5_chat_bubble.png",
+                      "sizeMB":  0.07,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_chat_bubble.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_clear_frost_tile.png",
+                      "path":  "vip/vip_5_clear_frost_tile.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_clear_frost_tile.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_cobalt_level_strip.png",
+                      "path":  "vip/vip_5_cobalt_level_strip.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_cobalt_level_strip.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_compact_gold_button.png",
+                      "path":  "vip/vip_5_compact_gold_button.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_compact_gold_button.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_copper_level_strip.png",
+                      "path":  "vip/vip_5_copper_level_strip.png",
+                      "sizeMB":  0.03,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_copper_level_strip.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_deep_gold_outline.png",
+                      "path":  "vip/vip_5_deep_gold_outline.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_deep_gold_outline.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_double_dot_divider.png",
+                      "path":  "vip/vip_5_double_dot_divider.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_double_dot_divider.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_dragon_room_frame.svga",
+                      "path":  "vip/vip_5_dragon_room_frame.svga",
+                      "sizeMB":  2.08,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_dragon_room_frame.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_emerald_crest.png",
+                      "path":  "vip/vip_5_emerald_crest.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_emerald_crest.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_emerald_level_strip.png",
+                      "path":  "vip/vip_5_emerald_level_strip.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_emerald_level_strip.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_entry_bar_still.png",
+                      "path":  "vip/vip_5_entry_bar_still.png",
+                      "sizeMB":  0.19,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_entry_bar_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_entry_name_bar.svga",
+                      "path":  "vip/vip_5_entry_name_bar.svga",
+                      "sizeMB":  1.11,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_entry_name_bar.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_gif_avatar_icon.png",
+                      "path":  "vip/vip_5_gif_avatar_icon.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_gif_avatar_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_gif_card_icon.png",
+                      "path":  "vip/vip_5_gif_card_icon.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_gif_card_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_gift_rush_icon.png",
+                      "path":  "vip/vip_5_gift_rush_icon.png",
+                      "sizeMB":  0,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_gift_rush_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_gold_gift_icon.png",
+                      "path":  "vip/vip_5_gold_gift_icon.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_gold_gift_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_gold_header_band.png",
+                      "path":  "vip/vip_5_gold_header_band.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_gold_header_band.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_gold_wordmark.png",
+                      "path":  "vip/vip_5_gold_wordmark.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_gold_wordmark.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_half_pill_gold_tab.png",
+                      "path":  "vip/vip_5_half_pill_gold_tab.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_half_pill_gold_tab.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_long_gold_button.png",
+                      "path":  "vip/vip_5_long_gold_button.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_long_gold_button.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_message_cross_icon.png",
+                      "path":  "vip/vip_5_message_cross_icon.png",
+                      "sizeMB":  0,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_message_cross_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_midnight_fade.png",
+                      "path":  "vip/vip_5_midnight_fade.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_midnight_fade.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_mini_bubble_still.png",
+                      "path":  "vip/vip_5_mini_bubble_still.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_mini_bubble_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_navy_benefit_tile.png",
+                      "path":  "vip/vip_5_navy_benefit_tile.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_navy_benefit_tile.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_olive_level_strip.png",
+                      "path":  "vip/vip_5_olive_level_strip.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_olive_level_strip.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_oxblood_level_strip.png",
+                      "path":  "vip/vip_5_oxblood_level_strip.png",
+                      "sizeMB":  0.03,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_oxblood_level_strip.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_sapphire_popup_panel.png",
+                      "path":  "vip/vip_5_sapphire_popup_panel.png",
+                      "sizeMB":  0.18,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_sapphire_popup_panel.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_shield_minus_icon.png",
+                      "path":  "vip/vip_5_shield_minus_icon.png",
+                      "sizeMB":  0,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_shield_minus_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_shield_return_icon.png",
+                      "path":  "vip/vip_5_shield_return_icon.png",
+                      "sizeMB":  0,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_shield_return_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_single_dot_divider.png",
+                      "path":  "vip/vip_5_single_dot_divider.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_single_dot_divider.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_sound_wave_ring.svga",
+                      "path":  "vip/vip_5_sound_wave_ring.svga",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_sound_wave_ring.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_sound_wave_ring_still.png",
+                      "path":  "vip/vip_5_sound_wave_ring_still.png",
+                      "sizeMB":  0.11,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_sound_wave_ring_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_teal_level_strip.png",
+                      "path":  "vip/vip_5_teal_level_strip.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_teal_level_strip.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_text_style_icon.png",
+                      "path":  "vip/vip_5_text_style_icon.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_text_style_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_tiger_avatar_frame.svga",
+                      "path":  "vip/vip_5_tiger_avatar_frame.svga",
+                      "sizeMB":  0.76,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_tiger_avatar_frame.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_tiger_card.svga",
+                      "path":  "vip/vip_5_tiger_card.svga",
+                      "sizeMB":  9,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_tiger_card.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_tiger_card_still.png",
+                      "path":  "vip/vip_5_tiger_card_still.png",
+                      "sizeMB":  0.55,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_tiger_card_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_tiger_entry_effect.svga",
+                      "path":  "vip/vip_5_tiger_entry_effect.svga",
+                      "sizeMB":  18.32,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_tiger_entry_effect.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_tiger_frame_still.png",
+                      "path":  "vip/vip_5_tiger_frame_still.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_tiger_frame_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_tiger_key_art.png",
+                      "path":  "vip/vip_5_tiger_key_art.png",
+                      "sizeMB":  0.52,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_tiger_key_art.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_tiger_medal.svga",
+                      "path":  "vip/vip_5_tiger_medal.svga",
+                      "sizeMB":  0.95,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_tiger_medal.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_tiger_medal_still.png",
+                      "path":  "vip/vip_5_tiger_medal_still.png",
+                      "sizeMB":  0.42,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_tiger_medal_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_tiger_page_background.png",
+                      "path":  "vip/vip_5_tiger_page_background.png",
+                      "sizeMB":  0.37,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_tiger_page_background.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_tiger_room_card.png",
+                      "path":  "vip/vip_5_tiger_room_card.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_tiger_room_card.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_tiger_tag.png",
+                      "path":  "vip/vip_5_tiger_tag.png",
+                      "sizeMB":  0.04,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_tiger_tag.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_upload_arrow_icon.png",
+                      "path":  "vip/vip_5_upload_arrow_icon.png",
+                      "sizeMB":  0,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_upload_arrow_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_violet_level_strip.png",
+                      "path":  "vip/vip_5_violet_level_strip.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_violet_level_strip.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_5_wide_gold_outline.png",
+                      "path":  "vip/vip_5_wide_gold_outline.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_5_wide_gold_outline.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_all_gold_rank_crest.png",
+                      "path":  "vip/vip_6_all_gold_rank_crest.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_all_gold_rank_crest.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_brass_rank_band.png",
+                      "path":  "vip/vip_6_brass_rank_band.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_brass_rank_band.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_chat_bubble.png",
+                      "path":  "vip/vip_6_chat_bubble.png",
+                      "sizeMB":  0.08,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_chat_bubble.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_cobalt_rank_band.png",
+                      "path":  "vip/vip_6_cobalt_rank_band.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_cobalt_rank_band.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_copper_rank_band.png",
+                      "path":  "vip/vip_6_copper_rank_band.png",
+                      "sizeMB":  0.03,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_copper_rank_band.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_crossed_message_icon.png",
+                      "path":  "vip/vip_6_crossed_message_icon.png",
+                      "sizeMB":  0,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_crossed_message_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_dragon_room_frame.svga",
+                      "path":  "vip/vip_6_dragon_room_frame.svga",
+                      "sizeMB":  2.08,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_dragon_room_frame.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_emerald_rank_band.png",
+                      "path":  "vip/vip_6_emerald_rank_band.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_emerald_rank_band.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_emerald_rank_crest.png",
+                      "path":  "vip/vip_6_emerald_rank_crest.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_emerald_rank_crest.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_entry_bar_still.png",
+                      "path":  "vip/vip_6_entry_bar_still.png",
+                      "sizeMB":  0.19,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_entry_bar_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_entry_name_bar.svga",
+                      "path":  "vip/vip_6_entry_name_bar.svga",
+                      "sizeMB":  1.15,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_entry_name_bar.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_flat_end_gold_tab.png",
+                      "path":  "vip/vip_6_flat_end_gold_tab.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_flat_end_gold_tab.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_gif_notebook_icon.png",
+                      "path":  "vip/vip_6_gif_notebook_icon.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_gif_notebook_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_gif_portrait_icon.png",
+                      "path":  "vip/vip_6_gif_portrait_icon.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_gif_portrait_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_gold_title_haze.png",
+                      "path":  "vip/vip_6_gold_title_haze.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_gold_title_haze.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_gold_wordmark.png",
+                      "path":  "vip/vip_6_gold_wordmark.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_gold_wordmark.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_landscape_gold_border.png",
+                      "path":  "vip/vip_6_landscape_gold_border.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_landscape_gold_border.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_level_up_arrow_icon.png",
+                      "path":  "vip/vip_6_level_up_arrow_icon.png",
+                      "sizeMB":  0,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_level_up_arrow_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_lilac_glass_pedestal.png",
+                      "path":  "vip/vip_6_lilac_glass_pedestal.png",
+                      "sizeMB":  0.05,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_lilac_glass_pedestal.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_lion_avatar_frame.svga",
+                      "path":  "vip/vip_6_lion_avatar_frame.svga",
+                      "sizeMB":  0.84,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_lion_avatar_frame.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_lion_card.svga",
+                      "path":  "vip/vip_6_lion_card.svga",
+                      "sizeMB":  9.11,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_lion_card.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_lion_card_still.png",
+                      "path":  "vip/vip_6_lion_card_still.png",
+                      "sizeMB":  0.57,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_lion_card_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_lion_crest_popup.png",
+                      "path":  "vip/vip_6_lion_crest_popup.png",
+                      "sizeMB":  0.19,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_lion_crest_popup.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_lion_entry_effect.svga",
+                      "path":  "vip/vip_6_lion_entry_effect.svga",
+                      "sizeMB":  20.2,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_lion_entry_effect.svga",
+                      "fallback":  "https://raw.githubusercontent.com/prasantchandra16-stack/romo-party-assets/main/vip/vip_6_lion_entry_effect.svga",
+                      "oversize":  true
+                  },
+                  {
+                      "name":  "vip_6_lion_frame_still.png",
+                      "path":  "vip/vip_6_lion_frame_still.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_lion_frame_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_lion_key_art.png",
+                      "path":  "vip/vip_6_lion_key_art.png",
+                      "sizeMB":  0.19,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_lion_key_art.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_lion_medal.svga",
+                      "path":  "vip/vip_6_lion_medal.svga",
+                      "sizeMB":  0.97,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_lion_medal.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_lion_medal_still.png",
+                      "path":  "vip/vip_6_lion_medal_still.png",
+                      "sizeMB":  0.47,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_lion_medal_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_lion_page_backdrop.png",
+                      "path":  "vip/vip_6_lion_page_backdrop.png",
+                      "sizeMB":  0.37,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_lion_page_backdrop.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_lion_tag.png",
+                      "path":  "vip/vip_6_lion_tag.png",
+                      "sizeMB":  0.04,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_lion_tag.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_main_gold_button.png",
+                      "path":  "vip/vip_6_main_gold_button.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_main_gold_button.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_mini_gold_button.png",
+                      "path":  "vip/vip_6_mini_gold_button.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_mini_gold_button.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_minus_shield_icon.png",
+                      "path":  "vip/vip_6_minus_shield_icon.png",
+                      "sizeMB":  0,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_minus_shield_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_olive_rank_band.png",
+                      "path":  "vip/vip_6_olive_rank_band.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_olive_rank_band.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_one_dot_gold_swoop.png",
+                      "path":  "vip/vip_6_one_dot_gold_swoop.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_one_dot_gold_swoop.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_open_gift_icon.png",
+                      "path":  "vip/vip_6_open_gift_icon.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_open_gift_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_oxblood_rank_band.png",
+                      "path":  "vip/vip_6_oxblood_rank_band.png",
+                      "sizeMB":  0.03,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_oxblood_rank_band.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_plum_fade_overlay.png",
+                      "path":  "vip/vip_6_plum_fade_overlay.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_plum_fade_overlay.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_plum_perk_tile.png",
+                      "path":  "vip/vip_6_plum_perk_tile.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_plum_perk_tile.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_roomy_gold_border.png",
+                      "path":  "vip/vip_6_roomy_gold_border.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_roomy_gold_border.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_see_through_tile.png",
+                      "path":  "vip/vip_6_see_through_tile.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_see_through_tile.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_shield_back_arrow_icon.png",
+                      "path":  "vip/vip_6_shield_back_arrow_icon.png",
+                      "sizeMB":  0,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_shield_back_arrow_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_sound_wave_ring.svga",
+                      "path":  "vip/vip_6_sound_wave_ring.svga",
+                      "sizeMB":  0.04,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_sound_wave_ring.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_sound_wave_ring_still.png",
+                      "path":  "vip/vip_6_sound_wave_ring_still.png",
+                      "sizeMB":  0.24,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_sound_wave_ring_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_styled_text_icon.png",
+                      "path":  "vip/vip_6_styled_text_icon.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_styled_text_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_swift_gift_icon.png",
+                      "path":  "vip/vip_6_swift_gift_icon.png",
+                      "sizeMB":  0,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_swift_gift_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_teal_rank_band.png",
+                      "path":  "vip/vip_6_teal_rank_band.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_teal_rank_band.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_two_dot_gold_swoop.png",
+                      "path":  "vip/vip_6_two_dot_gold_swoop.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_two_dot_gold_swoop.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_violet_rank_band.png",
+                      "path":  "vip/vip_6_violet_rank_band.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_violet_rank_band.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_6_violet_rank_crest.png",
+                      "path":  "vip/vip_6_violet_rank_crest.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_6_violet_rank_crest.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_amethyst_crest.png",
+                      "path":  "vip/vip_7_amethyst_crest.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_amethyst_crest.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_avatar_frame_still.png",
+                      "path":  "vip/vip_7_avatar_frame_still.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_avatar_frame_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_brass_tier_bar.png",
+                      "path":  "vip/vip_7_brass_tier_bar.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_brass_tier_bar.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_chat_bubble.png",
+                      "path":  "vip/vip_7_chat_bubble.png",
+                      "sizeMB":  0.08,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_chat_bubble.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_clear_glass_tile.png",
+                      "path":  "vip/vip_7_clear_glass_tile.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_clear_glass_tile.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_cobalt_tier_bar.png",
+                      "path":  "vip/vip_7_cobalt_tier_bar.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_cobalt_tier_bar.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_copper_tier_bar.png",
+                      "path":  "vip/vip_7_copper_tier_bar.png",
+                      "sizeMB":  0.03,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_copper_tier_bar.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_crimson_popup_panel.png",
+                      "path":  "vip/vip_7_crimson_popup_panel.png",
+                      "sizeMB":  0.2,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_crimson_popup_panel.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_dark_wine_fade.png",
+                      "path":  "vip/vip_7_dark_wine_fade.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_dark_wine_fade.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_deep_gold_outline.png",
+                      "path":  "vip/vip_7_deep_gold_outline.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_deep_gold_outline.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_double_dot_curve.png",
+                      "path":  "vip/vip_7_double_dot_curve.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_double_dot_curve.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_dragon_room_frame.svga",
+                      "path":  "vip/vip_7_dragon_room_frame.svga",
+                      "sizeMB":  2.08,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_dragon_room_frame.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_emerald_crest.png",
+                      "path":  "vip/vip_7_emerald_crest.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_emerald_crest.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_emerald_tier_bar.png",
+                      "path":  "vip/vip_7_emerald_tier_bar.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_emerald_tier_bar.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_entry_bar_still.png",
+                      "path":  "vip/vip_7_entry_bar_still.png",
+                      "sizeMB":  0.19,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_entry_bar_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_entry_name_bar.svga",
+                      "path":  "vip/vip_7_entry_name_bar.svga",
+                      "sizeMB":  1.2,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_entry_name_bar.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_gif_album_icon.png",
+                      "path":  "vip/vip_7_gif_album_icon.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_gif_album_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_gif_avatar_icon.png",
+                      "path":  "vip/vip_7_gif_avatar_icon.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_gif_avatar_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_gold_gift_icon.png",
+                      "path":  "vip/vip_7_gold_gift_icon.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_gold_gift_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_gold_half_pill_tab.png",
+                      "path":  "vip/vip_7_gold_half_pill_tab.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_gold_half_pill_tab.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_gold_heading_band.png",
+                      "path":  "vip/vip_7_gold_heading_band.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_gold_heading_band.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_gold_wordmark.png",
+                      "path":  "vip/vip_7_gold_wordmark.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_gold_wordmark.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_left_dot_curve.png",
+                      "path":  "vip/vip_7_left_dot_curve.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_left_dot_curve.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_long_gold_button.png",
+                      "path":  "vip/vip_7_long_gold_button.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_long_gold_button.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_maroon_benefit_tile.png",
+                      "path":  "vip/vip_7_maroon_benefit_tile.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_maroon_benefit_tile.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_message_cross_icon.png",
+                      "path":  "vip/vip_7_message_cross_icon.png",
+                      "sizeMB":  0,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_message_cross_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_olive_tier_bar.png",
+                      "path":  "vip/vip_7_olive_tier_bar.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_olive_tier_bar.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_oxblood_tier_bar.png",
+                      "path":  "vip/vip_7_oxblood_tier_bar.png",
+                      "sizeMB":  0.03,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_oxblood_tier_bar.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_phoenix_avatar_frame.svga",
+                      "path":  "vip/vip_7_phoenix_avatar_frame.svga",
+                      "sizeMB":  0.9,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_phoenix_avatar_frame.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_phoenix_card.svga",
+                      "path":  "vip/vip_7_phoenix_card.svga",
+                      "sizeMB":  9.68,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_phoenix_card.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_phoenix_card_still.png",
+                      "path":  "vip/vip_7_phoenix_card_still.png",
+                      "sizeMB":  0.58,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_phoenix_card_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_phoenix_entry_banner.svga",
+                      "path":  "vip/vip_7_phoenix_entry_banner.svga",
+                      "sizeMB":  0.84,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_phoenix_entry_banner.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_phoenix_entry_effect.svga",
+                      "path":  "vip/vip_7_phoenix_entry_effect.svga",
+                      "sizeMB":  22.7,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_phoenix_entry_effect.svga",
+                      "fallback":  "https://raw.githubusercontent.com/prasantchandra16-stack/romo-party-assets/main/vip/vip_7_phoenix_entry_effect.svga",
+                      "oversize":  true
+                  },
+                  {
+                      "name":  "vip_7_phoenix_key_art.png",
+                      "path":  "vip/vip_7_phoenix_key_art.png",
+                      "sizeMB":  0.19,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_phoenix_key_art.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_phoenix_medal.svga",
+                      "path":  "vip/vip_7_phoenix_medal.svga",
+                      "sizeMB":  0.87,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_phoenix_medal.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_phoenix_medal_still.png",
+                      "path":  "vip/vip_7_phoenix_medal_still.png",
+                      "sizeMB":  0.45,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_phoenix_medal_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_phoenix_page_background.png",
+                      "path":  "vip/vip_7_phoenix_page_background.png",
+                      "sizeMB":  0.43,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_phoenix_page_background.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_phoenix_room_card.png",
+                      "path":  "vip/vip_7_phoenix_room_card.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_phoenix_room_card.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_phoenix_tag.png",
+                      "path":  "vip/vip_7_phoenix_tag.png",
+                      "sizeMB":  0.04,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_phoenix_tag.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_rose_glass_podium.png",
+                      "path":  "vip/vip_7_rose_glass_podium.png",
+                      "sizeMB":  0.05,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_rose_glass_podium.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_shield_minus_icon.png",
+                      "path":  "vip/vip_7_shield_minus_icon.png",
+                      "sizeMB":  0,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_shield_minus_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_shield_return_icon.png",
+                      "path":  "vip/vip_7_shield_return_icon.png",
+                      "sizeMB":  0,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_shield_return_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_short_gold_button.png",
+                      "path":  "vip/vip_7_short_gold_button.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_short_gold_button.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_solid_gold_crest.png",
+                      "path":  "vip/vip_7_solid_gold_crest.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_solid_gold_crest.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_sound_wave_ring.svga",
+                      "path":  "vip/vip_7_sound_wave_ring.svga",
+                      "sizeMB":  0.08,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_sound_wave_ring.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_sound_wave_ring_still.png",
+                      "path":  "vip/vip_7_sound_wave_ring_still.png",
+                      "sizeMB":  0.33,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_sound_wave_ring_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_speeding_gift_icon.png",
+                      "path":  "vip/vip_7_speeding_gift_icon.png",
+                      "sizeMB":  0,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_speeding_gift_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_teal_tier_bar.png",
+                      "path":  "vip/vip_7_teal_tier_bar.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_teal_tier_bar.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_text_sparkle_icon.png",
+                      "path":  "vip/vip_7_text_sparkle_icon.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_text_sparkle_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_upload_arrow_icon.png",
+                      "path":  "vip/vip_7_upload_arrow_icon.png",
+                      "sizeMB":  0,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_upload_arrow_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_violet_tier_bar.png",
+                      "path":  "vip/vip_7_violet_tier_bar.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_violet_tier_bar.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_7_wide_gold_outline.png",
+                      "path":  "vip/vip_7_wide_gold_outline.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_7_wide_gold_outline.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_avatar_frame_still.png",
+                      "path":  "vip/vip_8_avatar_frame_still.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_avatar_frame_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_brass_level_row.png",
+                      "path":  "vip/vip_8_brass_level_row.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_brass_level_row.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_chat_bubble.png",
+                      "path":  "vip/vip_8_chat_bubble.png",
+                      "sizeMB":  0.08,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_chat_bubble.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_clear_frost_tile.png",
+                      "path":  "vip/vip_8_clear_frost_tile.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_clear_frost_tile.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_cobalt_level_row.png",
+                      "path":  "vip/vip_8_cobalt_level_row.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_cobalt_level_row.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_copper_level_row.png",
+                      "path":  "vip/vip_8_copper_level_row.png",
+                      "sizeMB":  0.03,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_copper_level_row.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_dragon_avatar_frame.svga",
+                      "path":  "vip/vip_8_dragon_avatar_frame.svga",
+                      "sizeMB":  0.99,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_dragon_avatar_frame.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_dragon_card.svga",
+                      "path":  "vip/vip_8_dragon_card.svga",
+                      "sizeMB":  10.35,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_dragon_card.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_dragon_card_still.png",
+                      "path":  "vip/vip_8_dragon_card_still.png",
+                      "sizeMB":  0.55,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_dragon_card_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_dragon_entry_banner.svga",
+                      "path":  "vip/vip_8_dragon_entry_banner.svga",
+                      "sizeMB":  0.95,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_dragon_entry_banner.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_dragon_entry_effect.svga",
+                      "path":  "vip/vip_8_dragon_entry_effect.svga",
+                      "sizeMB":  26.21,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_dragon_entry_effect.svga",
+                      "fallback":  "https://raw.githubusercontent.com/prasantchandra16-stack/romo-party-assets/main/vip/vip_8_dragon_entry_effect.svga",
+                      "oversize":  true
+                  },
+                  {
+                      "name":  "vip_8_dragon_key_art.png",
+                      "path":  "vip/vip_8_dragon_key_art.png",
+                      "sizeMB":  0.2,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_dragon_key_art.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_dragon_medal.svga",
+                      "path":  "vip/vip_8_dragon_medal.svga",
+                      "sizeMB":  0.88,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_dragon_medal.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_dragon_medal_still.png",
+                      "path":  "vip/vip_8_dragon_medal_still.png",
+                      "sizeMB":  0.47,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_dragon_medal_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_dragon_page_background.png",
+                      "path":  "vip/vip_8_dragon_page_background.png",
+                      "sizeMB":  0.42,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_dragon_page_background.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_dragon_popup_panel.png",
+                      "path":  "vip/vip_8_dragon_popup_panel.png",
+                      "sizeMB":  0.2,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_dragon_popup_panel.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_dragon_room_card.png",
+                      "path":  "vip/vip_8_dragon_room_card.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_dragon_room_card.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_dragon_room_frame.svga",
+                      "path":  "vip/vip_8_dragon_room_frame.svga",
+                      "sizeMB":  2.08,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_dragon_room_frame.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_dragon_tag.png",
+                      "path":  "vip/vip_8_dragon_tag.png",
+                      "sizeMB":  0.04,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_dragon_tag.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_emerald_level_crest.png",
+                      "path":  "vip/vip_8_emerald_level_crest.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_emerald_level_crest.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_emerald_level_row.png",
+                      "path":  "vip/vip_8_emerald_level_row.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_emerald_level_row.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_entry_bar_still.png",
+                      "path":  "vip/vip_8_entry_bar_still.png",
+                      "sizeMB":  0.2,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_entry_bar_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_entry_name_bar.svga",
+                      "path":  "vip/vip_8_entry_name_bar.svga",
+                      "sizeMB":  1.25,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_entry_name_bar.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_gif_avatar_icon.png",
+                      "path":  "vip/vip_8_gif_avatar_icon.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_gif_avatar_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_gif_card_icon.png",
+                      "path":  "vip/vip_8_gif_card_icon.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_gif_card_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_gift_box_icon.png",
+                      "path":  "vip/vip_8_gift_box_icon.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_gift_box_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_gift_dash_icon.png",
+                      "path":  "vip/vip_8_gift_dash_icon.png",
+                      "sizeMB":  0,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_gift_dash_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_gilded_glass_podium.png",
+                      "path":  "vip/vip_8_gilded_glass_podium.png",
+                      "sizeMB":  0.05,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_gilded_glass_podium.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_gold_docking_tab.png",
+                      "path":  "vip/vip_8_gold_docking_tab.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_gold_docking_tab.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_gold_level_crest.png",
+                      "path":  "vip/vip_8_gold_level_crest.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_gold_level_crest.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_gold_title_band.png",
+                      "path":  "vip/vip_8_gold_title_band.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_gold_title_band.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_gold_wordmark.png",
+                      "path":  "vip/vip_8_gold_wordmark.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_gold_wordmark.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_message_block_icon.png",
+                      "path":  "vip/vip_8_message_block_icon.png",
+                      "sizeMB":  0,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_message_block_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_olive_level_row.png",
+                      "path":  "vip/vip_8_olive_level_row.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_olive_level_row.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_oxblood_level_row.png",
+                      "path":  "vip/vip_8_oxblood_level_row.png",
+                      "sizeMB":  0.03,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_oxblood_level_row.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_shield_minus_icon.png",
+                      "path":  "vip/vip_8_shield_minus_icon.png",
+                      "sizeMB":  0,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_shield_minus_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_shield_return_icon.png",
+                      "path":  "vip/vip_8_shield_return_icon.png",
+                      "sizeMB":  0,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_shield_return_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_single_dot_gold_curve.png",
+                      "path":  "vip/vip_8_single_dot_gold_curve.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_single_dot_gold_curve.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_small_gold_button.png",
+                      "path":  "vip/vip_8_small_gold_button.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_small_gold_button.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_sound_wave_ring.svga",
+                      "path":  "vip/vip_8_sound_wave_ring.svga",
+                      "sizeMB":  0.09,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_sound_wave_ring.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_sound_wave_ring_still.png",
+                      "path":  "vip/vip_8_sound_wave_ring_still.png",
+                      "sizeMB":  0.27,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_sound_wave_ring_still.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_sparkle_text_icon.png",
+                      "path":  "vip/vip_8_sparkle_text_icon.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_sparkle_text_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_tall_gold_outline.png",
+                      "path":  "vip/vip_8_tall_gold_outline.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_tall_gold_outline.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_teal_level_row.png",
+                      "path":  "vip/vip_8_teal_level_row.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_teal_level_row.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_twin_dot_gold_curve.png",
+                      "path":  "vip/vip_8_twin_dot_gold_curve.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_twin_dot_gold_curve.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_umber_benefit_tile.png",
+                      "path":  "vip/vip_8_umber_benefit_tile.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_umber_benefit_tile.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_umber_shadow_fade.png",
+                      "path":  "vip/vip_8_umber_shadow_fade.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_umber_shadow_fade.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_upload_arrow_icon.png",
+                      "path":  "vip/vip_8_upload_arrow_icon.png",
+                      "sizeMB":  0,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_upload_arrow_icon.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_violet_level_crest.png",
+                      "path":  "vip/vip_8_violet_level_crest.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_violet_level_crest.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_violet_level_row.png",
+                      "path":  "vip/vip_8_violet_level_row.png",
+                      "sizeMB":  0.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_violet_level_row.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_wide_gold_button.png",
+                      "path":  "vip/vip_8_wide_gold_button.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_wide_gold_button.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "vip_8_wide_gold_outline.png",
+                      "path":  "vip/vip_8_wide_gold_outline.png",
+                      "sizeMB":  0.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romo-party-assets@main/vip/vip_8_wide_gold_outline.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  }
+              ]
+}
