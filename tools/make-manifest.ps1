@@ -10,7 +10,7 @@
 param(
     [string]$Source,
     [string]$User   = 'YOUR_USERNAME',
-    [string]$Repo   = 'chinuod',
+    [string]$Repo   = 'romeo-assets',
     [string]$Branch = 'main',
     [string]$OutDir
 )

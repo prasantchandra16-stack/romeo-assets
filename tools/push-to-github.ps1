@@ -14,7 +14,7 @@
 [CmdletBinding()]
 param(
     [string]$User,
-    [string]$Repo = 'chinuod',
+    [string]$Repo = 'romeo-assets',
     [string]$Token,
     [switch]$Private,
     [switch]$SkipStage

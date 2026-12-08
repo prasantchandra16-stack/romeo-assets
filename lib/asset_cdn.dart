@@ -3,7 +3,7 @@
 /// Rule: app ka asset path lo, `assets/` hata do, base URL aage laga do.
 ///
 ///   RomoCdn.svga('assets/vip/vip_1_camel_card.svga')
-///   // -> https://cdn.jsdelivr.net/gh/<user>/chinuod@main/vip/vip_1_camel_card.svga
+///   // -> https://cdn.jsdelivr.net/gh/<user>/romeo-assets@main/vip/vip_1_camel_card.svga
 ///
 /// Sirf [user] badalna hota hai. Repo/folder structure same rehna chahiye.
 library romo_assets;
@@ -13,7 +13,7 @@ class RomoCdn {
 
   /// 👇 yahi ek jagah edit karo
   static const String user = 'prasantchandra16-stack';
-  static const String repo = 'chinuod';
+  static const String repo = 'romeo-assets';
 
   /// `main` = latest. Production me commit sha / tag pin karna better hai
   /// (jsDelivr branch ko cache karta hai, naya asset turant nahi milta).

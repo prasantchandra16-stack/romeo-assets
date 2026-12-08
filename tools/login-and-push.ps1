@@ -13,7 +13,7 @@
 
 [CmdletBinding()]
 param(
-    [string]$Repo = 'chinuod',
+    [string]$Repo = 'romeo-assets',
     [ValidateSet('public', 'private')][string]$Visibility = 'public',
     [switch]$SkipStage
 )
