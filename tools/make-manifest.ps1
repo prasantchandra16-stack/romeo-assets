@@ -1,4 +1,4 @@
-# make-manifest.ps1
+﻿# make-manifest.ps1
 # Poore repo ke assets ka CDN URL manifest banata hai -> urls.md, urls.json
 # Saare folders scan hote hain: vip/, frames/, podiums/, backgrounds/ ...
 #
@@ -53,7 +53,6 @@ $totalMB = [math]::Round((($entries | Measure-Object sizeMB -Sum).Sum), 1)
 
 # ---------- urls.json ----------
 $manifest = [ordered]@{
-    generated = (Get-Date).ToString('yyyy-MM-dd HH:mm')
     user      = $User
     repo      = $Repo
     branch    = $Branch
@@ -73,7 +72,7 @@ $sb = [System.Text.StringBuilder]::new()
 [void]$sb.AppendLine('')
 [void]$sb.AppendLine("Base: ``$js``")
 [void]$sb.AppendLine('')
-[void]$sb.AppendLine("Total: **$($entries.Count) files / $totalMB MB** — generated $(Get-Date -Format 'yyyy-MM-dd HH:mm')")
+[void]$sb.AppendLine("Total: **$($entries.Count) files / $totalMB MB**")
 if ($over.Count -gt 0) {
     [void]$sb.AppendLine('')
     [void]$sb.AppendLine("> ⚠️ $($over.Count) files 20 MB se bade hain — jsDelivr inhe serve nahi karega. Neeche unke saamne ``raw.githubusercontent.com`` ka URL diya hai (``urls.json`` me ``fallback`` field); ``RomoCdn`` khud ye switch karta hai.")
