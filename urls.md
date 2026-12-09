@@ -2,15 +2,9 @@
 
 Base: `https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/`
 
-Total: **390 files / 241.6 MB**
+Total: **389 files / 241.2 MB**
 
 > ⚠️ 4 files 20 MB se bade hain — jsDelivr inhe serve nahi karega. Neeche unke saamne `raw.githubusercontent.com` ka URL diya hai (`urls.json` me `fallback` field); `RomoCdn` khud ye switch karta hai.
-
-## ranking  (1 files)
-
-| File | MB | URL |
-|---|---:|---|
-| `ranking/hel_home_charm_rank_1.svga` | 0.45 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/hel_home_charm_rank_1.svga |
 
 ## vip  (3 files)
 
