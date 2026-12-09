@@ -2,15 +2,9 @@
 
 Base: `https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/`
 
-Total: **390 files / 241.2 MB** — generated 2026-12-08 22:10
+Total: **389 files / 241.2 MB** — generated 2026-12-09 18:38
 
 > ⚠️ 4 files 20 MB se bade hain — jsDelivr inhe serve nahi karega. Neeche unke saamne `raw.githubusercontent.com` ka URL diya hai (`urls.json` me `fallback` field); `RomoCdn` khud ye switch karta hai.
-
-## ranking  (1 files)
-
-| File | MB | URL |
-|---|---:|---|
-| `ranking/vip_4_sound_wave_ring.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/vip_4_sound_wave_ring.svga |
 
 ## vip  (3 files)
 
