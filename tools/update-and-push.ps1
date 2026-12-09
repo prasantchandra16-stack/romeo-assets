@@ -33,6 +33,10 @@ try {
     Write-Host 'manifest regenerate...' -ForegroundColor Cyan
     & (Join-Path $PSScriptRoot 'make-manifest.ps1') -User $login -Repo $repo | Out-Null
 
+    # copy-button wala page (urls.html) bhi refresh — git me commit nahi hota
+    $htmlGen = Join-Path $PSScriptRoot 'make-urls-html.ps1'
+    if (Test-Path $htmlGen) { & $htmlGen 2>&1 | Out-Null }
+
     & $git add -A
     $pending = @(& $git status --porcelain).Count
     if ($pending -eq 0) { Write-Host 'Kuch naya nahi — push ki zaroorat nahi.' -ForegroundColor DarkGray; return }
