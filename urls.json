@@ -4,8 +4,8 @@
     "branch":  "main",
     "jsdelivr":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/",
     "raw":  "https://raw.githubusercontent.com/prasantchandra16-stack/romeo-assets/main/",
-    "count":  389,
-    "totalMB":  241.2,
+    "count":  390,
+    "totalMB":  251.2,
     "oversize":  [
                      "vip_4_eagle_entry_effect.svga",
                      "vip_6_lion_entry_effect.svga",
@@ -13,6 +13,14 @@
                      "vip_8_dragon_entry_effect.svga"
                  ],
     "files":  [
+                  {
+                      "name":  "login_bg.webp",
+                      "path":  "backgrounds/login_bg.webp",
+                      "sizeMB":  10.02,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/backgrounds/login_bg.webp",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
                   {
                       "name":  "hel_home_charm_rank_1.svga",
                       "path":  "vip/hel_home_charm_rank_1.svga",

@@ -28,7 +28,9 @@ Push-Location $repoRoot
 try {
     # web se kuch upload hua ho to pehle sync
     & $git fetch origin 2>&1 | Out-Null
-    & $git reset --mixed origin/main 2>&1 | Out-Null
+    # reset --hard: web se upload hui files local me aa jati hain.
+    # (--mixed galat tha: wo web uploads ko "delete" samajh leta tha)
+    & $git reset --hard origin/main 2>&1 | Out-Null
 
     Write-Host 'manifest regenerate...' -ForegroundColor Cyan
     & (Join-Path $PSScriptRoot 'make-manifest.ps1') -User $login -Repo $repo | Out-Null
