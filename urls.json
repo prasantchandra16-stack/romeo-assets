@@ -30,10 +30,26 @@
                       "oversize":  false
                   },
                   {
+                      "name":  "charm_rank_1_ribbons.png",
+                      "path":  "ranking/charm/charm_rank_1_ribbons.png",
+                      "sizeMB":  1.54,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm/charm_rank_1_ribbons.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
                       "name":  "charm_rank_2.svga",
                       "path":  "ranking/charm/charm_rank_2.svga",
                       "sizeMB":  0.28,
                       "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm/charm_rank_2.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "charm_rank_2_ribbons.png",
+                      "path":  "ranking/charm/charm_rank_2_ribbons.png",
+                      "sizeMB":  1.49,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm/charm_rank_2_ribbons.png",
                       "fallback":  null,
                       "oversize":  false
                   },
@@ -46,26 +62,10 @@
                       "oversize":  false
                   },
                   {
-                      "name":  "charm_rank_1_ribbons.png",
-                      "path":  "ranking/charm_rank_1_ribbons.png",
-                      "sizeMB":  1.54,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm_rank_1_ribbons.png",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "charm_rank_2_ribbons.png",
-                      "path":  "ranking/charm_rank_2_ribbons.png",
-                      "sizeMB":  1.49,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm_rank_2_ribbons.png",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
                       "name":  "charm_rank_3_ribbons.png",
-                      "path":  "ranking/charm_rank_3_ribbons.png",
+                      "path":  "ranking/charm/charm_rank_3_ribbons.png",
                       "sizeMB":  1.51,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm_rank_3_ribbons.png",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm/charm_rank_3_ribbons.png",
                       "fallback":  null,
                       "oversize":  false
                   },

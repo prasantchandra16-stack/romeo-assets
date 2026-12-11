@@ -17,11 +17,11 @@ Total: **399 files / 257 MB**
 | File | MB | URL |
 |---|---:|---|
 | `ranking/charm/charm_rank_1.svga` | 0.45 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm/charm_rank_1.svga |
+| `ranking/charm/charm_rank_1_ribbons.png` | 1.54 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm/charm_rank_1_ribbons.png |
 | `ranking/charm/charm_rank_2.svga` | 0.28 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm/charm_rank_2.svga |
+| `ranking/charm/charm_rank_2_ribbons.png` | 1.49 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm/charm_rank_2_ribbons.png |
 | `ranking/charm/charm_rank_3.svga` | 0.28 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm/charm_rank_3.svga |
-| `ranking/charm_rank_1_ribbons.png` | 1.54 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm_rank_1_ribbons.png |
-| `ranking/charm_rank_2_ribbons.png` | 1.49 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm_rank_2_ribbons.png |
-| `ranking/charm_rank_3_ribbons.png` | 1.51 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm_rank_3_ribbons.png |
+| `ranking/charm/charm_rank_3_ribbons.png` | 1.51 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm/charm_rank_3_ribbons.png |
 | `ranking/hel_home_wealth_rank_1.svga` | 0.45 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/hel_home_wealth_rank_1.svga |
 | `ranking/hel_home_wealth_rank_2.svga` | 0.29 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/hel_home_wealth_rank_2.svga |
 | `ranking/hel_home_wealth_rank_3.svga` | 0.28 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/hel_home_wealth_rank_3.svga |
