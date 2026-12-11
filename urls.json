@@ -71,25 +71,25 @@
                   },
                   {
                       "name":  "podium_1.jpg",
-                      "path":  "ranking/podium_1.jpg",
+                      "path":  "ranking/wealth/podium_1.jpg",
                       "sizeMB":  0.08,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/podium_1.jpg",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/wealth/podium_1.jpg",
                       "fallback":  null,
                       "oversize":  false
                   },
                   {
                       "name":  "podium_2.jpg",
-                      "path":  "ranking/podium_2.jpg",
+                      "path":  "ranking/wealth/podium_2.jpg",
                       "sizeMB":  0.07,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/podium_2.jpg",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/wealth/podium_2.jpg",
                       "fallback":  null,
                       "oversize":  false
                   },
                   {
                       "name":  "podium_3.jpg",
-                      "path":  "ranking/podium_3.jpg",
+                      "path":  "ranking/wealth/podium_3.jpg",
                       "sizeMB":  0.09,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/podium_3.jpg",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/wealth/podium_3.jpg",
                       "fallback":  null,
                       "oversize":  false
                   },
