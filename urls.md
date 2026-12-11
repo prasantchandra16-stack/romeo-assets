@@ -2,7 +2,7 @@
 
 Base: `https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/`
 
-Total: **390 files / 251.2 MB**
+Total: **399 files / 257 MB**
 
 > ⚠️ 4 files 20 MB se bade hain — jsDelivr inhe serve nahi karega. Neeche unke saamne `raw.githubusercontent.com` ka URL diya hai (`urls.json` me `fallback` field); `RomoCdn` khud ye switch karta hai.
 
@@ -11,6 +11,20 @@ Total: **390 files / 251.2 MB**
 | File | MB | URL |
 |---|---:|---|
 | `backgrounds/login_bg.webp` | 10.02 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/backgrounds/login_bg.webp |
+
+## ranking  (9 files)
+
+| File | MB | URL |
+|---|---:|---|
+| `ranking/charm_rank_1_ribbons.png` | 1.54 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm_rank_1_ribbons.png |
+| `ranking/charm_rank_2_ribbons.png` | 1.49 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm_rank_2_ribbons.png |
+| `ranking/charm_rank_3_ribbons.png` | 1.51 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm_rank_3_ribbons.png |
+| `ranking/hel_home_wealth_rank_1.svga` | 0.45 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/hel_home_wealth_rank_1.svga |
+| `ranking/hel_home_wealth_rank_2.svga` | 0.29 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/hel_home_wealth_rank_2.svga |
+| `ranking/hel_home_wealth_rank_3.svga` | 0.28 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/hel_home_wealth_rank_3.svga |
+| `ranking/podium_1.jpg` | 0.08 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/podium_1.jpg |
+| `ranking/podium_2.jpg` | 0.07 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/podium_2.jpg |
+| `ranking/podium_3.jpg` | 0.09 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/podium_3.jpg |
 
 ## vip  (3 files)
 

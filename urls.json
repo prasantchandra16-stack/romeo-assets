@@ -4,8 +4,8 @@
     "branch":  "main",
     "jsdelivr":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/",
     "raw":  "https://raw.githubusercontent.com/prasantchandra16-stack/romeo-assets/main/",
-    "count":  390,
-    "totalMB":  251.2,
+    "count":  399,
+    "totalMB":  257,
     "oversize":  [
                      "vip_4_eagle_entry_effect.svga",
                      "vip_6_lion_entry_effect.svga",
@@ -18,6 +18,78 @@
                       "path":  "backgrounds/login_bg.webp",
                       "sizeMB":  10.02,
                       "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/backgrounds/login_bg.webp",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "charm_rank_1_ribbons.png",
+                      "path":  "ranking/charm_rank_1_ribbons.png",
+                      "sizeMB":  1.54,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm_rank_1_ribbons.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "charm_rank_2_ribbons.png",
+                      "path":  "ranking/charm_rank_2_ribbons.png",
+                      "sizeMB":  1.49,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm_rank_2_ribbons.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "charm_rank_3_ribbons.png",
+                      "path":  "ranking/charm_rank_3_ribbons.png",
+                      "sizeMB":  1.51,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm_rank_3_ribbons.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "hel_home_wealth_rank_1.svga",
+                      "path":  "ranking/hel_home_wealth_rank_1.svga",
+                      "sizeMB":  0.45,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/hel_home_wealth_rank_1.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "hel_home_wealth_rank_2.svga",
+                      "path":  "ranking/hel_home_wealth_rank_2.svga",
+                      "sizeMB":  0.29,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/hel_home_wealth_rank_2.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "hel_home_wealth_rank_3.svga",
+                      "path":  "ranking/hel_home_wealth_rank_3.svga",
+                      "sizeMB":  0.28,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/hel_home_wealth_rank_3.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "podium_1.jpg",
+                      "path":  "ranking/podium_1.jpg",
+                      "sizeMB":  0.08,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/podium_1.jpg",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "podium_2.jpg",
+                      "path":  "ranking/podium_2.jpg",
+                      "sizeMB":  0.07,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/podium_2.jpg",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "podium_3.jpg",
+                      "path":  "ranking/podium_3.jpg",
+                      "sizeMB":  0.09,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/podium_3.jpg",
                       "fallback":  null,
                       "oversize":  false
                   },
