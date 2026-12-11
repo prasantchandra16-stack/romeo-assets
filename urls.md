@@ -12,10 +12,13 @@ Total: **399 files / 257 MB**
 |---|---:|---|
 | `backgrounds/login_bg.webp` | 10.02 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/backgrounds/login_bg.webp |
 
-## ranking  (9 files)
+## ranking  (12 files)
 
 | File | MB | URL |
 |---|---:|---|
+| `ranking/charm/charm_rank_1.svga` | 0.45 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm/charm_rank_1.svga |
+| `ranking/charm/charm_rank_2.svga` | 0.28 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm/charm_rank_2.svga |
+| `ranking/charm/charm_rank_3.svga` | 0.28 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm/charm_rank_3.svga |
 | `ranking/charm_rank_1_ribbons.png` | 1.54 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm_rank_1_ribbons.png |
 | `ranking/charm_rank_2_ribbons.png` | 1.49 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm_rank_2_ribbons.png |
 | `ranking/charm_rank_3_ribbons.png` | 1.51 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm_rank_3_ribbons.png |
@@ -25,14 +28,6 @@ Total: **399 files / 257 MB**
 | `ranking/podium_1.jpg` | 0.08 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/podium_1.jpg |
 | `ranking/podium_2.jpg` | 0.07 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/podium_2.jpg |
 | `ranking/podium_3.jpg` | 0.09 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/podium_3.jpg |
-
-## vip  (3 files)
-
-| File | MB | URL |
-|---|---:|---|
-| `vip/hel_home_charm_rank_1.svga` | 0.45 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/vip/hel_home_charm_rank_1.svga |
-| `vip/hel_home_charm_rank_2.svga` | 0.28 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/vip/hel_home_charm_rank_2.svga |
-| `vip/hel_home_charm_rank_3.svga` | 0.28 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/vip/hel_home_charm_rank_3.svga |
 
 ## vip — vip_1  (39 files)
 

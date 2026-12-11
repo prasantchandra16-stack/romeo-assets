@@ -22,6 +22,30 @@
                       "oversize":  false
                   },
                   {
+                      "name":  "charm_rank_1.svga",
+                      "path":  "ranking/charm/charm_rank_1.svga",
+                      "sizeMB":  0.45,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm/charm_rank_1.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "charm_rank_2.svga",
+                      "path":  "ranking/charm/charm_rank_2.svga",
+                      "sizeMB":  0.28,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm/charm_rank_2.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "charm_rank_3.svga",
+                      "path":  "ranking/charm/charm_rank_3.svga",
+                      "sizeMB":  0.28,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm/charm_rank_3.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
                       "name":  "charm_rank_1_ribbons.png",
                       "path":  "ranking/charm_rank_1_ribbons.png",
                       "sizeMB":  1.54,
@@ -90,30 +114,6 @@
                       "path":  "ranking/podium_3.jpg",
                       "sizeMB":  0.09,
                       "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/podium_3.jpg",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "hel_home_charm_rank_1.svga",
-                      "path":  "vip/hel_home_charm_rank_1.svga",
-                      "sizeMB":  0.45,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/vip/hel_home_charm_rank_1.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "hel_home_charm_rank_2.svga",
-                      "path":  "vip/hel_home_charm_rank_2.svga",
-                      "sizeMB":  0.28,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/vip/hel_home_charm_rank_2.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "hel_home_charm_rank_3.svga",
-                      "path":  "vip/hel_home_charm_rank_3.svga",
-                      "sizeMB":  0.28,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/vip/hel_home_charm_rank_3.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
