@@ -70,30 +70,6 @@
                       "oversize":  false
                   },
                   {
-                      "name":  "hel_home_wealth_rank_1.svga",
-                      "path":  "ranking/hel_home_wealth_rank_1.svga",
-                      "sizeMB":  0.45,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/hel_home_wealth_rank_1.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "hel_home_wealth_rank_2.svga",
-                      "path":  "ranking/hel_home_wealth_rank_2.svga",
-                      "sizeMB":  0.29,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/hel_home_wealth_rank_2.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "hel_home_wealth_rank_3.svga",
-                      "path":  "ranking/hel_home_wealth_rank_3.svga",
-                      "sizeMB":  0.28,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/hel_home_wealth_rank_3.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
                       "name":  "podium_1.jpg",
                       "path":  "ranking/podium_1.jpg",
                       "sizeMB":  0.08,
@@ -114,6 +90,30 @@
                       "path":  "ranking/podium_3.jpg",
                       "sizeMB":  0.09,
                       "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/podium_3.jpg",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "wealth_rank_1.svga",
+                      "path":  "ranking/wealth/wealth_rank_1.svga",
+                      "sizeMB":  0.45,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/wealth/wealth_rank_1.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "wealth_rank_2.svga",
+                      "path":  "ranking/wealth/wealth_rank_2.svga",
+                      "sizeMB":  0.29,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/wealth/wealth_rank_2.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "wealth_rank_3.svga",
+                      "path":  "ranking/wealth/wealth_rank_3.svga",
+                      "sizeMB":  0.28,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/wealth/wealth_rank_3.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
