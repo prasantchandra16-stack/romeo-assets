@@ -4,8 +4,8 @@
     "branch":  "main",
     "jsdelivr":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/",
     "raw":  "https://raw.githubusercontent.com/prasantchandra16-stack/romeo-assets/main/",
-    "count":  399,
-    "totalMB":  257,
+    "count":  405,
+    "totalMB":  263.4,
     "oversize":  [
                      "vip_4_eagle_entry_effect.svga",
                      "vip_6_lion_entry_effect.svga",
@@ -66,6 +66,54 @@
                       "path":  "ranking/charm/charm_rank_3_ribbons.png",
                       "sizeMB":  1.51,
                       "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm/charm_rank_3_ribbons.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "host_rank_1.svga",
+                      "path":  "ranking/host/host_rank_1.svga",
+                      "sizeMB":  0.43,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/host/host_rank_1.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "host_rank_1_ribbons.png",
+                      "path":  "ranking/host/host_rank_1_ribbons.png",
+                      "sizeMB":  2.04,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/host/host_rank_1_ribbons.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "host_rank_2.svga",
+                      "path":  "ranking/host/host_rank_2.svga",
+                      "sizeMB":  0.27,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/host/host_rank_2.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "host_rank_2_ribbons.png",
+                      "path":  "ranking/host/host_rank_2_ribbons.png",
+                      "sizeMB":  1.52,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/host/host_rank_2_ribbons.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "host_rank_3.svga",
+                      "path":  "ranking/host/host_rank_3.svga",
+                      "sizeMB":  0.27,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/host/host_rank_3.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "host_rank_3_ribbons.png",
+                      "path":  "ranking/host/host_rank_3_ribbons.png",
+                      "sizeMB":  1.89,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/host/host_rank_3_ribbons.png",
                       "fallback":  null,
                       "oversize":  false
                   },

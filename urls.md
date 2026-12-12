@@ -2,7 +2,7 @@
 
 Base: `https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/`
 
-Total: **399 files / 257 MB**
+Total: **405 files / 263.4 MB**
 
 > ⚠️ 4 files 20 MB se bade hain — jsDelivr inhe serve nahi karega. Neeche unke saamne `raw.githubusercontent.com` ka URL diya hai (`urls.json` me `fallback` field); `RomoCdn` khud ye switch karta hai.
 
@@ -12,7 +12,7 @@ Total: **399 files / 257 MB**
 |---|---:|---|
 | `backgrounds/login_bg.webp` | 10.02 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/backgrounds/login_bg.webp |
 
-## ranking  (12 files)
+## ranking  (18 files)
 
 | File | MB | URL |
 |---|---:|---|
@@ -22,6 +22,12 @@ Total: **399 files / 257 MB**
 | `ranking/charm/charm_rank_2_ribbons.png` | 1.49 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm/charm_rank_2_ribbons.png |
 | `ranking/charm/charm_rank_3.svga` | 0.28 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm/charm_rank_3.svga |
 | `ranking/charm/charm_rank_3_ribbons.png` | 1.51 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/charm/charm_rank_3_ribbons.png |
+| `ranking/host/host_rank_1.svga` | 0.43 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/host/host_rank_1.svga |
+| `ranking/host/host_rank_1_ribbons.png` | 2.04 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/host/host_rank_1_ribbons.png |
+| `ranking/host/host_rank_2.svga` | 0.27 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/host/host_rank_2.svga |
+| `ranking/host/host_rank_2_ribbons.png` | 1.52 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/host/host_rank_2_ribbons.png |
+| `ranking/host/host_rank_3.svga` | 0.27 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/host/host_rank_3.svga |
+| `ranking/host/host_rank_3_ribbons.png` | 1.89 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/host/host_rank_3_ribbons.png |
 | `ranking/wealth/podium_1.jpg` | 0.08 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/wealth/podium_1.jpg |
 | `ranking/wealth/podium_2.jpg` | 0.07 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/wealth/podium_2.jpg |
 | `ranking/wealth/podium_3.jpg` | 0.09 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/wealth/podium_3.jpg |
