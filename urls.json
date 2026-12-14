@@ -4,8 +4,8 @@
     "branch":  "main",
     "jsdelivr":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/",
     "raw":  "https://raw.githubusercontent.com/prasantchandra16-stack/romeo-assets/main/",
-    "count":  411,
-    "totalMB":  268.7,
+    "count":  412,
+    "totalMB":  269.2,
     "oversize":  [
                      "vip_4_eagle_entry_effect.svga",
                      "vip_6_lion_entry_effect.svga",
@@ -18,6 +18,14 @@
                       "path":  "backgrounds/login_bg.webp",
                       "sizeMB":  10.02,
                       "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/backgrounds/login_bg.webp",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "cp_couple_rank_plate.svga",
+                      "path":  "cp/cp_couple_rank_plate.svga",
+                      "sizeMB":  0.52,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/cp/cp_couple_rank_plate.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
