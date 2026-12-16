@@ -4,7 +4,7 @@
     "branch":  "main",
     "jsdelivr":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/",
     "raw":  "https://raw.githubusercontent.com/prasantchandra16-stack/romeo-assets/main/",
-    "count":  414,
+    "count":  415,
     "totalMB":  269.5,
     "oversize":  [
                      "vip_4_eagle_entry_effect.svga",
@@ -234,6 +234,14 @@
                       "path":  "ranking/wealth/wealth_rank_3.svga",
                       "sizeMB":  0.28,
                       "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/wealth/wealth_rank_3.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "43103758b49203f96820458bf95cb2c6.jpg",
+                      "path":  "room_wallpaper/room_fix_image/43103758b49203f96820458bf95cb2c6.jpg",
+                      "sizeMB":  0.03,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/room_wallpaper/room_fix_image/43103758b49203f96820458bf95cb2c6.jpg",
                       "fallback":  null,
                       "oversize":  false
                   },

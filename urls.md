@@ -2,7 +2,7 @@
 
 Base: `https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/`
 
-Total: **414 files / 269.5 MB**
+Total: **415 files / 269.5 MB**
 
 > ⚠️ 4 files 20 MB se bade hain — jsDelivr inhe serve nahi karega. Neeche unke saamne `raw.githubusercontent.com` ka URL diya hai (`urls.json` me `fallback` field); `RomoCdn` khud ye switch karta hai.
 
@@ -48,6 +48,12 @@ Total: **414 files / 269.5 MB**
 | `ranking/wealth/wealth_rank_1.svga` | 0.45 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/wealth/wealth_rank_1.svga |
 | `ranking/wealth/wealth_rank_2.svga` | 0.29 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/wealth/wealth_rank_2.svga |
 | `ranking/wealth/wealth_rank_3.svga` | 0.28 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/wealth/wealth_rank_3.svga |
+
+## room_wallpaper  (1 files)
+
+| File | MB | URL |
+|---|---:|---|
+| `room_wallpaper/room_fix_image/43103758b49203f96820458bf95cb2c6.jpg` | 0.03 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/room_wallpaper/room_fix_image/43103758b49203f96820458bf95cb2c6.jpg |
 
 ## vip — vip_1  (39 files)
 
