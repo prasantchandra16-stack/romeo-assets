@@ -2,7 +2,7 @@
 
 Base: `https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/`
 
-Total: **415 files / 269.5 MB**
+Total: **421 files / 279.7 MB**
 
 > ⚠️ 4 files 20 MB se bade hain — jsDelivr inhe serve nahi karega. Neeche unke saamne `raw.githubusercontent.com` ka URL diya hai (`urls.json` me `fallback` field); `RomoCdn` khud ye switch karta hai.
 
@@ -19,6 +19,17 @@ Total: **415 files / 269.5 MB**
 | `cp/cp_couple_rank_plate.svga` | 0.52 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/cp/cp_couple_rank_plate.svga |
 | `cp/cp_couple_rank_plate.webp` | 0.12 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/cp/cp_couple_rank_plate.webp |
 | `cp/cp_couple_rank_plate_hole.webp` | 0.18 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/cp/cp_couple_rank_plate_hole.webp |
+
+## pill_badges  (6 files)
+
+| File | MB | URL |
+|---|---:|---|
+| `pill_badges/active_level_pill_badges/active_lv_1_to_10.png` | 1.52 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_1_to_10.png |
+| `pill_badges/active_level_pill_badges/active_lv_11_to_20.png` | 3.26 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_11_to_20.png |
+| `pill_badges/active_level_pill_badges/active_lv_21_to_30.png` | 1.72 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_21_to_30.png |
+| `pill_badges/active_level_pill_badges/active_lv_31_to_40.png` | 1.1 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_31_to_40.png |
+| `pill_badges/active_level_pill_badges/active_lv_41_to_50.png` | 1.29 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_41_to_50.png |
+| `pill_badges/active_level_pill_badges/active_lv_51_to_60.png` | 1.3 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_51_to_60.png |
 
 ## ranking  (24 files)
 

@@ -4,8 +4,8 @@
     "branch":  "main",
     "jsdelivr":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/",
     "raw":  "https://raw.githubusercontent.com/prasantchandra16-stack/romeo-assets/main/",
-    "count":  415,
-    "totalMB":  269.5,
+    "count":  421,
+    "totalMB":  279.7,
     "oversize":  [
                      "vip_4_eagle_entry_effect.svga",
                      "vip_6_lion_entry_effect.svga",
@@ -42,6 +42,54 @@
                       "path":  "cp/cp_couple_rank_plate_hole.webp",
                       "sizeMB":  0.18,
                       "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/cp/cp_couple_rank_plate_hole.webp",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "active_lv_1_to_10.png",
+                      "path":  "pill_badges/active_level_pill_badges/active_lv_1_to_10.png",
+                      "sizeMB":  1.52,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_1_to_10.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "active_lv_11_to_20.png",
+                      "path":  "pill_badges/active_level_pill_badges/active_lv_11_to_20.png",
+                      "sizeMB":  3.26,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_11_to_20.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "active_lv_21_to_30.png",
+                      "path":  "pill_badges/active_level_pill_badges/active_lv_21_to_30.png",
+                      "sizeMB":  1.72,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_21_to_30.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "active_lv_31_to_40.png",
+                      "path":  "pill_badges/active_level_pill_badges/active_lv_31_to_40.png",
+                      "sizeMB":  1.1,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_31_to_40.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "active_lv_41_to_50.png",
+                      "path":  "pill_badges/active_level_pill_badges/active_lv_41_to_50.png",
+                      "sizeMB":  1.29,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_41_to_50.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "active_lv_51_to_60.png",
+                      "path":  "pill_badges/active_level_pill_badges/active_lv_51_to_60.png",
+                      "sizeMB":  1.3,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_51_to_60.png",
                       "fallback":  null,
                       "oversize":  false
                   },
