@@ -1,4 +1,4 @@
-﻿# make-manifest.ps1
+# make-manifest.ps1
 # Poore repo ke assets ka CDN URL manifest banata hai -> urls.md, urls.json
 # Saare folders scan hote hain: vip/, frames/, podiums/, backgrounds/ ...
 #
@@ -22,7 +22,7 @@ if (-not $Source) { $Source = $repoRoot }
 $Source = (Resolve-Path $Source).Path
 if (-not $OutDir) { $OutDir = $repoRoot }
 
-$exts  = @('.png', '.jpg', '.jpeg', '.webp', '.gif', '.svga', '.mp3')
+$exts  = @('.png', '.jpg', '.jpeg', '.webp', '.gif', '.svga', '.pag', '.mp3')
 $limit = 20MB
 
 $files = Get-ChildItem -Path $Source -Recurse -File |

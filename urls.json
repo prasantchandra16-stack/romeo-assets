@@ -4,7 +4,7 @@
     "branch":  "main",
     "jsdelivr":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/",
     "raw":  "https://raw.githubusercontent.com/prasantchandra16-stack/romeo-assets/main/",
-    "count":  454,
+    "count":  455,
     "totalMB":  280.7,
     "oversize":  [
                      "vip_4_eagle_entry_effect.svga",
@@ -47,217 +47,225 @@
                   },
                   {
                       "name":  "551H0fuCe4Ew21ERkcMnmq8KKETkUypcSeRxxWOo.svga",
-                      "path":  "emoji/emoji/non-vip/551H0fuCe4Ew21ERkcMnmq8KKETkUypcSeRxxWOo.svga",
+                      "path":  "emoji/non-vip/551H0fuCe4Ew21ERkcMnmq8KKETkUypcSeRxxWOo.svga",
                       "sizeMB":  0.01,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/551H0fuCe4Ew21ERkcMnmq8KKETkUypcSeRxxWOo.svga",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/non-vip/551H0fuCe4Ew21ERkcMnmq8KKETkUypcSeRxxWOo.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
                   {
                       "name":  "aDLTGasQy3U7BgtdTTfQJUiN6rJ3NOTH37Dr85F5.svga",
-                      "path":  "emoji/emoji/non-vip/aDLTGasQy3U7BgtdTTfQJUiN6rJ3NOTH37Dr85F5.svga",
+                      "path":  "emoji/non-vip/aDLTGasQy3U7BgtdTTfQJUiN6rJ3NOTH37Dr85F5.svga",
                       "sizeMB":  0.01,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/aDLTGasQy3U7BgtdTTfQJUiN6rJ3NOTH37Dr85F5.svga",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/non-vip/aDLTGasQy3U7BgtdTTfQJUiN6rJ3NOTH37Dr85F5.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
                   {
                       "name":  "C8vA44esL0vLAxZeI7P5KNhDGG6qn6sy0OZ5VscE.svga",
-                      "path":  "emoji/emoji/non-vip/C8vA44esL0vLAxZeI7P5KNhDGG6qn6sy0OZ5VscE.svga",
+                      "path":  "emoji/non-vip/C8vA44esL0vLAxZeI7P5KNhDGG6qn6sy0OZ5VscE.svga",
                       "sizeMB":  0.02,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/C8vA44esL0vLAxZeI7P5KNhDGG6qn6sy0OZ5VscE.svga",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/non-vip/C8vA44esL0vLAxZeI7P5KNhDGG6qn6sy0OZ5VscE.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
                   {
                       "name":  "EChzuMcuqYmSInzFr4NrO6AgzIe6naerCuV5eKBl.svga",
-                      "path":  "emoji/emoji/non-vip/EChzuMcuqYmSInzFr4NrO6AgzIe6naerCuV5eKBl.svga",
+                      "path":  "emoji/non-vip/EChzuMcuqYmSInzFr4NrO6AgzIe6naerCuV5eKBl.svga",
                       "sizeMB":  0.04,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/EChzuMcuqYmSInzFr4NrO6AgzIe6naerCuV5eKBl.svga",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/non-vip/EChzuMcuqYmSInzFr4NrO6AgzIe6naerCuV5eKBl.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
                   {
                       "name":  "f58AvJLc92xSm75PfzOG3WPetAqa3pBYAWkDWA5O.svga",
-                      "path":  "emoji/emoji/non-vip/f58AvJLc92xSm75PfzOG3WPetAqa3pBYAWkDWA5O.svga",
+                      "path":  "emoji/non-vip/f58AvJLc92xSm75PfzOG3WPetAqa3pBYAWkDWA5O.svga",
                       "sizeMB":  0.02,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/f58AvJLc92xSm75PfzOG3WPetAqa3pBYAWkDWA5O.svga",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/non-vip/f58AvJLc92xSm75PfzOG3WPetAqa3pBYAWkDWA5O.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
                   {
                       "name":  "ffzku7FPrR8PRYGFtNHlqiZXSZZPhYuQ95Kd9uKT.svga",
-                      "path":  "emoji/emoji/non-vip/ffzku7FPrR8PRYGFtNHlqiZXSZZPhYuQ95Kd9uKT.svga",
+                      "path":  "emoji/non-vip/ffzku7FPrR8PRYGFtNHlqiZXSZZPhYuQ95Kd9uKT.svga",
                       "sizeMB":  0.01,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/ffzku7FPrR8PRYGFtNHlqiZXSZZPhYuQ95Kd9uKT.svga",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/non-vip/ffzku7FPrR8PRYGFtNHlqiZXSZZPhYuQ95Kd9uKT.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
                   {
                       "name":  "fM5hlkN9Yddg8z8YGhQP0X4twd5sz2Uvg3xyU8vb.svga",
-                      "path":  "emoji/emoji/non-vip/fM5hlkN9Yddg8z8YGhQP0X4twd5sz2Uvg3xyU8vb.svga",
+                      "path":  "emoji/non-vip/fM5hlkN9Yddg8z8YGhQP0X4twd5sz2Uvg3xyU8vb.svga",
                       "sizeMB":  0.04,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/fM5hlkN9Yddg8z8YGhQP0X4twd5sz2Uvg3xyU8vb.svga",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/non-vip/fM5hlkN9Yddg8z8YGhQP0X4twd5sz2Uvg3xyU8vb.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
                   {
-                      "name":  "Frozen Shock Emoji.svga",
-                      "path":  "emoji/emoji/non-vip/Frozen Shock Emoji.svga",
+                      "name":  "frozen_shock_emoji.svga",
+                      "path":  "emoji/non-vip/frozen_shock_emoji.svga",
                       "sizeMB":  0.01,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/Frozen Shock Emoji.svga",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/non-vip/frozen_shock_emoji.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
                   {
                       "name":  "ghICvwxEVRZMH7uNRlH2PCgyGhV5n2Pou1IpyoEf.svga",
-                      "path":  "emoji/emoji/non-vip/ghICvwxEVRZMH7uNRlH2PCgyGhV5n2Pou1IpyoEf.svga",
+                      "path":  "emoji/non-vip/ghICvwxEVRZMH7uNRlH2PCgyGhV5n2Pou1IpyoEf.svga",
                       "sizeMB":  0.01,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/ghICvwxEVRZMH7uNRlH2PCgyGhV5n2Pou1IpyoEf.svga",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/non-vip/ghICvwxEVRZMH7uNRlH2PCgyGhV5n2Pou1IpyoEf.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
                   {
                       "name":  "i4M4lClohVdMuds6yM7X7YRRp4vWNEsctEbYnEVW.svga",
-                      "path":  "emoji/emoji/non-vip/i4M4lClohVdMuds6yM7X7YRRp4vWNEsctEbYnEVW.svga",
+                      "path":  "emoji/non-vip/i4M4lClohVdMuds6yM7X7YRRp4vWNEsctEbYnEVW.svga",
                       "sizeMB":  0.02,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/i4M4lClohVdMuds6yM7X7YRRp4vWNEsctEbYnEVW.svga",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/non-vip/i4M4lClohVdMuds6yM7X7YRRp4vWNEsctEbYnEVW.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
                   {
                       "name":  "ISYnvlOJk24N28WNifNhEBps6pW24vtYSsiKCRHA.svga",
-                      "path":  "emoji/emoji/non-vip/ISYnvlOJk24N28WNifNhEBps6pW24vtYSsiKCRHA.svga",
+                      "path":  "emoji/non-vip/ISYnvlOJk24N28WNifNhEBps6pW24vtYSsiKCRHA.svga",
                       "sizeMB":  0.03,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/ISYnvlOJk24N28WNifNhEBps6pW24vtYSsiKCRHA.svga",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/non-vip/ISYnvlOJk24N28WNifNhEBps6pW24vtYSsiKCRHA.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
                   {
                       "name":  "JLrTpuSDjejGu6dCeDcH4hZmZXjPoR5xvaE1Ntas.svga",
-                      "path":  "emoji/emoji/non-vip/JLrTpuSDjejGu6dCeDcH4hZmZXjPoR5xvaE1Ntas.svga",
+                      "path":  "emoji/non-vip/JLrTpuSDjejGu6dCeDcH4hZmZXjPoR5xvaE1Ntas.svga",
                       "sizeMB":  0.02,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/JLrTpuSDjejGu6dCeDcH4hZmZXjPoR5xvaE1Ntas.svga",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/non-vip/JLrTpuSDjejGu6dCeDcH4hZmZXjPoR5xvaE1Ntas.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
                   {
                       "name":  "LdU1oMsKoZCqsnSNkQrv0RNJOYjqmX1D7cSgAA4q.svga",
-                      "path":  "emoji/emoji/non-vip/LdU1oMsKoZCqsnSNkQrv0RNJOYjqmX1D7cSgAA4q.svga",
+                      "path":  "emoji/non-vip/LdU1oMsKoZCqsnSNkQrv0RNJOYjqmX1D7cSgAA4q.svga",
                       "sizeMB":  0.02,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/LdU1oMsKoZCqsnSNkQrv0RNJOYjqmX1D7cSgAA4q.svga",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/non-vip/LdU1oMsKoZCqsnSNkQrv0RNJOYjqmX1D7cSgAA4q.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
                   {
                       "name":  "noQYia0VDbXhieASLR6hTEStF9ILIwQMsbdjflAa.svga",
-                      "path":  "emoji/emoji/non-vip/noQYia0VDbXhieASLR6hTEStF9ILIwQMsbdjflAa.svga",
+                      "path":  "emoji/non-vip/noQYia0VDbXhieASLR6hTEStF9ILIwQMsbdjflAa.svga",
                       "sizeMB":  0.02,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/noQYia0VDbXhieASLR6hTEStF9ILIwQMsbdjflAa.svga",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/non-vip/noQYia0VDbXhieASLR6hTEStF9ILIwQMsbdjflAa.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "O0tRIJEWitwPYizUbURkH5xjroN4BpAwU97AOlmF.pag",
+                      "path":  "emoji/non-vip/O0tRIJEWitwPYizUbURkH5xjroN4BpAwU97AOlmF.pag",
+                      "sizeMB":  0,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/non-vip/O0tRIJEWitwPYizUbURkH5xjroN4BpAwU97AOlmF.pag",
                       "fallback":  null,
                       "oversize":  false
                   },
                   {
                       "name":  "oOaieBfTXefQ3e2KZ3b1WkXGTFz7DuMUiyJ9SmOl.svga",
-                      "path":  "emoji/emoji/non-vip/oOaieBfTXefQ3e2KZ3b1WkXGTFz7DuMUiyJ9SmOl.svga",
+                      "path":  "emoji/non-vip/oOaieBfTXefQ3e2KZ3b1WkXGTFz7DuMUiyJ9SmOl.svga",
                       "sizeMB":  0.01,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/oOaieBfTXefQ3e2KZ3b1WkXGTFz7DuMUiyJ9SmOl.svga",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/non-vip/oOaieBfTXefQ3e2KZ3b1WkXGTFz7DuMUiyJ9SmOl.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
                   {
                       "name":  "q4oxyMzQjVceYVkoT5tDpaRenwaYHvLfBj3nmiye.svga",
-                      "path":  "emoji/emoji/non-vip/q4oxyMzQjVceYVkoT5tDpaRenwaYHvLfBj3nmiye.svga",
+                      "path":  "emoji/non-vip/q4oxyMzQjVceYVkoT5tDpaRenwaYHvLfBj3nmiye.svga",
                       "sizeMB":  0.02,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/q4oxyMzQjVceYVkoT5tDpaRenwaYHvLfBj3nmiye.svga",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/non-vip/q4oxyMzQjVceYVkoT5tDpaRenwaYHvLfBj3nmiye.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
                   {
                       "name":  "Rk57RV37jPj03BjyDhCEbcJsRWM5tFyM8iQHygah.svga",
-                      "path":  "emoji/emoji/non-vip/Rk57RV37jPj03BjyDhCEbcJsRWM5tFyM8iQHygah.svga",
+                      "path":  "emoji/non-vip/Rk57RV37jPj03BjyDhCEbcJsRWM5tFyM8iQHygah.svga",
                       "sizeMB":  0.02,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/Rk57RV37jPj03BjyDhCEbcJsRWM5tFyM8iQHygah.svga",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/non-vip/Rk57RV37jPj03BjyDhCEbcJsRWM5tFyM8iQHygah.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
                   {
                       "name":  "rZrIWpGrYmQ7CvJEM0O5x7QbZLnHB1KLdwCQLEv3.svga",
-                      "path":  "emoji/emoji/non-vip/rZrIWpGrYmQ7CvJEM0O5x7QbZLnHB1KLdwCQLEv3.svga",
+                      "path":  "emoji/non-vip/rZrIWpGrYmQ7CvJEM0O5x7QbZLnHB1KLdwCQLEv3.svga",
                       "sizeMB":  0.02,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/rZrIWpGrYmQ7CvJEM0O5x7QbZLnHB1KLdwCQLEv3.svga",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/non-vip/rZrIWpGrYmQ7CvJEM0O5x7QbZLnHB1KLdwCQLEv3.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
                   {
                       "name":  "SlhBDn2bhLnEYy0FCydwt8ve2t7j0e9O4gtts6Rf.svga",
-                      "path":  "emoji/emoji/non-vip/SlhBDn2bhLnEYy0FCydwt8ve2t7j0e9O4gtts6Rf.svga",
+                      "path":  "emoji/non-vip/SlhBDn2bhLnEYy0FCydwt8ve2t7j0e9O4gtts6Rf.svga",
                       "sizeMB":  0.14,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/SlhBDn2bhLnEYy0FCydwt8ve2t7j0e9O4gtts6Rf.svga",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/non-vip/SlhBDn2bhLnEYy0FCydwt8ve2t7j0e9O4gtts6Rf.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
                   {
-                      "name":  "Victory Fingers Reaction.svga",
-                      "path":  "emoji/emoji/non-vip/Victory Fingers Reaction.svga",
+                      "name":  "victory_fingers_reaction.svga",
+                      "path":  "emoji/non-vip/victory_fingers_reaction.svga",
                       "sizeMB":  0.01,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/Victory Fingers Reaction.svga",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/non-vip/victory_fingers_reaction.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
                   {
                       "name":  "vNj5LHZLje5gxp8D3hNo963VjRKWZKj539smXDXD.svga",
-                      "path":  "emoji/emoji/non-vip/vNj5LHZLje5gxp8D3hNo963VjRKWZKj539smXDXD.svga",
+                      "path":  "emoji/non-vip/vNj5LHZLje5gxp8D3hNo963VjRKWZKj539smXDXD.svga",
                       "sizeMB":  0.01,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/vNj5LHZLje5gxp8D3hNo963VjRKWZKj539smXDXD.svga",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/non-vip/vNj5LHZLje5gxp8D3hNo963VjRKWZKj539smXDXD.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
                   {
                       "name":  "w4uOuZe4oXlhVTrnVHEv6Ms5FNu9BWQZ1go3r0Bc.svga",
-                      "path":  "emoji/emoji/non-vip/w4uOuZe4oXlhVTrnVHEv6Ms5FNu9BWQZ1go3r0Bc.svga",
+                      "path":  "emoji/non-vip/w4uOuZe4oXlhVTrnVHEv6Ms5FNu9BWQZ1go3r0Bc.svga",
                       "sizeMB":  0.01,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/w4uOuZe4oXlhVTrnVHEv6Ms5FNu9BWQZ1go3r0Bc.svga",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/non-vip/w4uOuZe4oXlhVTrnVHEv6Ms5FNu9BWQZ1go3r0Bc.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
                   {
                       "name":  "YqQycMxgZzu944AAanMxJWLlkZabPQNzyPbexyNM.svga",
-                      "path":  "emoji/emoji/non-vip/YqQycMxgZzu944AAanMxJWLlkZabPQNzyPbexyNM.svga",
+                      "path":  "emoji/non-vip/YqQycMxgZzu944AAanMxJWLlkZabPQNzyPbexyNM.svga",
                       "sizeMB":  0.01,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/YqQycMxgZzu944AAanMxJWLlkZabPQNzyPbexyNM.svga",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/non-vip/YqQycMxgZzu944AAanMxJWLlkZabPQNzyPbexyNM.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
                   {
                       "name":  "YQXtbSeJ2o1v1MbtuandfBmD8MuUAoQOcx76nxsT.svga",
-                      "path":  "emoji/emoji/non-vip/YQXtbSeJ2o1v1MbtuandfBmD8MuUAoQOcx76nxsT.svga",
+                      "path":  "emoji/non-vip/YQXtbSeJ2o1v1MbtuandfBmD8MuUAoQOcx76nxsT.svga",
                       "sizeMB":  0.02,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/YQXtbSeJ2o1v1MbtuandfBmD8MuUAoQOcx76nxsT.svga",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/non-vip/YQXtbSeJ2o1v1MbtuandfBmD8MuUAoQOcx76nxsT.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
                   {
                       "name":  "yYTZauuQzD0TANG4lyL4zaVFedrhtlEDEM6R9Di2.svga",
-                      "path":  "emoji/emoji/non-vip/yYTZauuQzD0TANG4lyL4zaVFedrhtlEDEM6R9Di2.svga",
+                      "path":  "emoji/non-vip/yYTZauuQzD0TANG4lyL4zaVFedrhtlEDEM6R9Di2.svga",
                       "sizeMB":  0.01,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/yYTZauuQzD0TANG4lyL4zaVFedrhtlEDEM6R9Di2.svga",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/non-vip/yYTZauuQzD0TANG4lyL4zaVFedrhtlEDEM6R9Di2.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
                   {
                       "name":  "Zg50cvZeIz0IBvXAIkOyBUbivPx3du4WVP3yYCqJ.svga",
-                      "path":  "emoji/emoji/non-vip/Zg50cvZeIz0IBvXAIkOyBUbivPx3du4WVP3yYCqJ.svga",
+                      "path":  "emoji/non-vip/Zg50cvZeIz0IBvXAIkOyBUbivPx3du4WVP3yYCqJ.svga",
                       "sizeMB":  0.02,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/Zg50cvZeIz0IBvXAIkOyBUbivPx3du4WVP3yYCqJ.svga",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/non-vip/Zg50cvZeIz0IBvXAIkOyBUbivPx3du4WVP3yYCqJ.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
                   {
                       "name":  "ZZZNcYKn6uR3mfp0YYkrM1dydnIFwksidfhicLAP.svga",
-                      "path":  "emoji/emoji/non-vip/ZZZNcYKn6uR3mfp0YYkrM1dydnIFwksidfhicLAP.svga",
+                      "path":  "emoji/non-vip/ZZZNcYKn6uR3mfp0YYkrM1dydnIFwksidfhicLAP.svga",
                       "sizeMB":  0.01,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/ZZZNcYKn6uR3mfp0YYkrM1dydnIFwksidfhicLAP.svga",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/non-vip/ZZZNcYKn6uR3mfp0YYkrM1dydnIFwksidfhicLAP.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
