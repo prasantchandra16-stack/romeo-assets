@@ -2,7 +2,7 @@
 
 Base: `https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/`
 
-Total: **421 files / 279.7 MB**
+Total: **454 files / 280.7 MB**
 
 > ⚠️ 4 files 20 MB se bade hain — jsDelivr inhe serve nahi karega. Neeche unke saamne `raw.githubusercontent.com` ka URL diya hai (`urls.json` me `fallback` field); `RomoCdn` khud ye switch karta hai.
 
@@ -20,16 +20,54 @@ Total: **421 files / 279.7 MB**
 | `cp/cp_couple_rank_plate.webp` | 0.12 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/cp/cp_couple_rank_plate.webp |
 | `cp/cp_couple_rank_plate_hole.webp` | 0.18 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/cp/cp_couple_rank_plate_hole.webp |
 
-## pill_badges  (6 files)
+## emoji  (27 files)
+
+| File | MB | URL |
+|---|---:|---|
+| `emoji/emoji/non-vip/551H0fuCe4Ew21ERkcMnmq8KKETkUypcSeRxxWOo.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/551H0fuCe4Ew21ERkcMnmq8KKETkUypcSeRxxWOo.svga |
+| `emoji/emoji/non-vip/aDLTGasQy3U7BgtdTTfQJUiN6rJ3NOTH37Dr85F5.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/aDLTGasQy3U7BgtdTTfQJUiN6rJ3NOTH37Dr85F5.svga |
+| `emoji/emoji/non-vip/C8vA44esL0vLAxZeI7P5KNhDGG6qn6sy0OZ5VscE.svga` | 0.02 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/C8vA44esL0vLAxZeI7P5KNhDGG6qn6sy0OZ5VscE.svga |
+| `emoji/emoji/non-vip/EChzuMcuqYmSInzFr4NrO6AgzIe6naerCuV5eKBl.svga` | 0.04 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/EChzuMcuqYmSInzFr4NrO6AgzIe6naerCuV5eKBl.svga |
+| `emoji/emoji/non-vip/f58AvJLc92xSm75PfzOG3WPetAqa3pBYAWkDWA5O.svga` | 0.02 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/f58AvJLc92xSm75PfzOG3WPetAqa3pBYAWkDWA5O.svga |
+| `emoji/emoji/non-vip/ffzku7FPrR8PRYGFtNHlqiZXSZZPhYuQ95Kd9uKT.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/ffzku7FPrR8PRYGFtNHlqiZXSZZPhYuQ95Kd9uKT.svga |
+| `emoji/emoji/non-vip/fM5hlkN9Yddg8z8YGhQP0X4twd5sz2Uvg3xyU8vb.svga` | 0.04 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/fM5hlkN9Yddg8z8YGhQP0X4twd5sz2Uvg3xyU8vb.svga |
+| `emoji/emoji/non-vip/Frozen Shock Emoji.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/Frozen Shock Emoji.svga |
+| `emoji/emoji/non-vip/ghICvwxEVRZMH7uNRlH2PCgyGhV5n2Pou1IpyoEf.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/ghICvwxEVRZMH7uNRlH2PCgyGhV5n2Pou1IpyoEf.svga |
+| `emoji/emoji/non-vip/i4M4lClohVdMuds6yM7X7YRRp4vWNEsctEbYnEVW.svga` | 0.02 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/i4M4lClohVdMuds6yM7X7YRRp4vWNEsctEbYnEVW.svga |
+| `emoji/emoji/non-vip/ISYnvlOJk24N28WNifNhEBps6pW24vtYSsiKCRHA.svga` | 0.03 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/ISYnvlOJk24N28WNifNhEBps6pW24vtYSsiKCRHA.svga |
+| `emoji/emoji/non-vip/JLrTpuSDjejGu6dCeDcH4hZmZXjPoR5xvaE1Ntas.svga` | 0.02 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/JLrTpuSDjejGu6dCeDcH4hZmZXjPoR5xvaE1Ntas.svga |
+| `emoji/emoji/non-vip/LdU1oMsKoZCqsnSNkQrv0RNJOYjqmX1D7cSgAA4q.svga` | 0.02 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/LdU1oMsKoZCqsnSNkQrv0RNJOYjqmX1D7cSgAA4q.svga |
+| `emoji/emoji/non-vip/noQYia0VDbXhieASLR6hTEStF9ILIwQMsbdjflAa.svga` | 0.02 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/noQYia0VDbXhieASLR6hTEStF9ILIwQMsbdjflAa.svga |
+| `emoji/emoji/non-vip/oOaieBfTXefQ3e2KZ3b1WkXGTFz7DuMUiyJ9SmOl.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/oOaieBfTXefQ3e2KZ3b1WkXGTFz7DuMUiyJ9SmOl.svga |
+| `emoji/emoji/non-vip/q4oxyMzQjVceYVkoT5tDpaRenwaYHvLfBj3nmiye.svga` | 0.02 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/q4oxyMzQjVceYVkoT5tDpaRenwaYHvLfBj3nmiye.svga |
+| `emoji/emoji/non-vip/Rk57RV37jPj03BjyDhCEbcJsRWM5tFyM8iQHygah.svga` | 0.02 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/Rk57RV37jPj03BjyDhCEbcJsRWM5tFyM8iQHygah.svga |
+| `emoji/emoji/non-vip/rZrIWpGrYmQ7CvJEM0O5x7QbZLnHB1KLdwCQLEv3.svga` | 0.02 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/rZrIWpGrYmQ7CvJEM0O5x7QbZLnHB1KLdwCQLEv3.svga |
+| `emoji/emoji/non-vip/SlhBDn2bhLnEYy0FCydwt8ve2t7j0e9O4gtts6Rf.svga` | 0.14 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/SlhBDn2bhLnEYy0FCydwt8ve2t7j0e9O4gtts6Rf.svga |
+| `emoji/emoji/non-vip/Victory Fingers Reaction.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/Victory Fingers Reaction.svga |
+| `emoji/emoji/non-vip/vNj5LHZLje5gxp8D3hNo963VjRKWZKj539smXDXD.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/vNj5LHZLje5gxp8D3hNo963VjRKWZKj539smXDXD.svga |
+| `emoji/emoji/non-vip/w4uOuZe4oXlhVTrnVHEv6Ms5FNu9BWQZ1go3r0Bc.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/w4uOuZe4oXlhVTrnVHEv6Ms5FNu9BWQZ1go3r0Bc.svga |
+| `emoji/emoji/non-vip/YqQycMxgZzu944AAanMxJWLlkZabPQNzyPbexyNM.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/YqQycMxgZzu944AAanMxJWLlkZabPQNzyPbexyNM.svga |
+| `emoji/emoji/non-vip/YQXtbSeJ2o1v1MbtuandfBmD8MuUAoQOcx76nxsT.svga` | 0.02 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/YQXtbSeJ2o1v1MbtuandfBmD8MuUAoQOcx76nxsT.svga |
+| `emoji/emoji/non-vip/yYTZauuQzD0TANG4lyL4zaVFedrhtlEDEM6R9Di2.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/yYTZauuQzD0TANG4lyL4zaVFedrhtlEDEM6R9Di2.svga |
+| `emoji/emoji/non-vip/Zg50cvZeIz0IBvXAIkOyBUbivPx3du4WVP3yYCqJ.svga` | 0.02 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/Zg50cvZeIz0IBvXAIkOyBUbivPx3du4WVP3yYCqJ.svga |
+| `emoji/emoji/non-vip/ZZZNcYKn6uR3mfp0YYkrM1dydnIFwksidfhicLAP.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/emoji/non-vip/ZZZNcYKn6uR3mfp0YYkrM1dydnIFwksidfhicLAP.svga |
+
+## pill_badges  (12 files)
 
 | File | MB | URL |
 |---|---:|---|
 | `pill_badges/active_level_pill_badges/active_lv_1_to_10.png` | 1.52 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_1_to_10.png |
+| `pill_badges/active_level_pill_badges/active_lv_1_to_10.webp` | 0.04 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_1_to_10.webp |
 | `pill_badges/active_level_pill_badges/active_lv_11_to_20.png` | 3.26 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_11_to_20.png |
+| `pill_badges/active_level_pill_badges/active_lv_11_to_20.webp` | 0.06 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_11_to_20.webp |
 | `pill_badges/active_level_pill_badges/active_lv_21_to_30.png` | 1.72 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_21_to_30.png |
+| `pill_badges/active_level_pill_badges/active_lv_21_to_30.webp` | 0.05 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_21_to_30.webp |
 | `pill_badges/active_level_pill_badges/active_lv_31_to_40.png` | 1.1 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_31_to_40.png |
+| `pill_badges/active_level_pill_badges/active_lv_31_to_40.webp` | 0.07 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_31_to_40.webp |
 | `pill_badges/active_level_pill_badges/active_lv_41_to_50.png` | 1.29 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_41_to_50.png |
+| `pill_badges/active_level_pill_badges/active_lv_41_to_50.webp` | 0.07 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_41_to_50.webp |
 | `pill_badges/active_level_pill_badges/active_lv_51_to_60.png` | 1.3 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_51_to_60.png |
+| `pill_badges/active_level_pill_badges/active_lv_51_to_60.webp` | 0.07 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_51_to_60.webp |
 
 ## ranking  (24 files)
 
