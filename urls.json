@@ -4,8 +4,8 @@
     "branch":  "main",
     "jsdelivr":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/",
     "raw":  "https://raw.githubusercontent.com/prasantchandra16-stack/romeo-assets/main/",
-    "count":  486,
-    "totalMB":  281.1,
+    "count":  492,
+    "totalMB":  281.5,
     "oversize":  [
                      "vip_4_eagle_entry_effect.svga",
                      "vip_6_lion_entry_effect.svga",
@@ -266,6 +266,54 @@
                       "path":  "emoji/non-vip/ZZZNcYKn6uR3mfp0YYkrM1dydnIFwksidfhicLAP.svga",
                       "sizeMB":  0.01,
                       "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/non-vip/ZZZNcYKn6uR3mfp0YYkrM1dydnIFwksidfhicLAP.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "AgAD6gIAAteqOUQ.lottie",
+                      "path":  "emoji/room_screen_emoji/AgAD6gIAAteqOUQ.lottie",
+                      "sizeMB":  0.06,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/room_screen_emoji/AgAD6gIAAteqOUQ.lottie",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "AgADgAQAAnRMQEQ.lottie",
+                      "path":  "emoji/room_screen_emoji/AgADgAQAAnRMQEQ.lottie",
+                      "sizeMB":  0.06,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/room_screen_emoji/AgADgAQAAnRMQEQ.lottie",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "AgADigMAAhC4QEQ.lottie",
+                      "path":  "emoji/room_screen_emoji/AgADigMAAhC4QEQ.lottie",
+                      "sizeMB":  0.06,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/room_screen_emoji/AgADigMAAhC4QEQ.lottie",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "AgADjQMAAgSlOUQ.lottie",
+                      "path":  "emoji/room_screen_emoji/AgADjQMAAgSlOUQ.lottie",
+                      "sizeMB":  0.06,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/room_screen_emoji/AgADjQMAAgSlOUQ.lottie",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "AgADLwMAAvweQEQ.lottie",
+                      "path":  "emoji/room_screen_emoji/AgADLwMAAvweQEQ.lottie",
+                      "sizeMB":  0.06,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/room_screen_emoji/AgADLwMAAvweQEQ.lottie",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "AgADpgMAAvCwQUQ.lottie",
+                      "path":  "emoji/room_screen_emoji/AgADpgMAAvCwQUQ.lottie",
+                      "sizeMB":  0.06,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/room_screen_emoji/AgADpgMAAvCwQUQ.lottie",
                       "fallback":  null,
                       "oversize":  false
                   },

@@ -22,7 +22,7 @@ if (-not $Source) { $Source = $repoRoot }
 $Source = (Resolve-Path $Source).Path
 if (-not $OutDir) { $OutDir = $repoRoot }
 
-$exts  = @('.png', '.jpg', '.jpeg', '.webp', '.gif', '.svga', '.pag', '.mp3')
+$exts  = @('.png', '.jpg', '.jpeg', '.webp', '.gif', '.svg', '.svga', '.pag', '.lottie', '.mp3')
 $limit = 20MB
 
 $files = Get-ChildItem -Path $Source -Recurse -File |
