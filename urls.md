@@ -2,7 +2,7 @@
 
 Base: `https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/`
 
-Total: **455 files / 280.7 MB**
+Total: **486 files / 281.1 MB**
 
 > ⚠️ 4 files 20 MB se bade hain — jsDelivr inhe serve nahi karega. Neeche unke saamne `raw.githubusercontent.com` ka URL diya hai (`urls.json` me `fallback` field); `RomoCdn` khud ye switch karta hai.
 
@@ -20,7 +20,7 @@ Total: **455 files / 280.7 MB**
 | `cp/cp_couple_rank_plate.webp` | 0.12 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/cp/cp_couple_rank_plate.webp |
 | `cp/cp_couple_rank_plate_hole.webp` | 0.18 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/cp/cp_couple_rank_plate_hole.webp |
 
-## emoji  (28 files)
+## emoji  (59 files)
 
 | File | MB | URL |
 |---|---:|---|
@@ -52,6 +52,37 @@ Total: **455 files / 280.7 MB**
 | `emoji/non-vip/yYTZauuQzD0TANG4lyL4zaVFedrhtlEDEM6R9Di2.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/non-vip/yYTZauuQzD0TANG4lyL4zaVFedrhtlEDEM6R9Di2.svga |
 | `emoji/non-vip/Zg50cvZeIz0IBvXAIkOyBUbivPx3du4WVP3yYCqJ.svga` | 0.02 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/non-vip/Zg50cvZeIz0IBvXAIkOyBUbivPx3du4WVP3yYCqJ.svga |
 | `emoji/non-vip/ZZZNcYKn6uR3mfp0YYkrM1dydnIFwksidfhicLAP.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/non-vip/ZZZNcYKn6uR3mfp0YYkrM1dydnIFwksidfhicLAP.svga |
+| `emoji/vip/11KrX66hFUFu2EPMZgkc53t4cmc1mWEZLHqAkmky.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/11KrX66hFUFu2EPMZgkc53t4cmc1mWEZLHqAkmky.svga |
+| `emoji/vip/1FQbzpKi3UUFaCaNLFA1hSMmROwDX37a7b8We2nu.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/1FQbzpKi3UUFaCaNLFA1hSMmROwDX37a7b8We2nu.svga |
+| `emoji/vip/2TwKinjMcLd17tqdN3S0OEGaEuLZV555I0ZdsABE.svga` | 0.03 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/2TwKinjMcLd17tqdN3S0OEGaEuLZV555I0ZdsABE.svga |
+| `emoji/vip/4RigWrvw7ObFxpwsMvI19CkdKbfnS9CY6Mea86hR.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/4RigWrvw7ObFxpwsMvI19CkdKbfnS9CY6Mea86hR.svga |
+| `emoji/vip/70b6dgdTC3yZ3PH7n6HPHYxLUTEVVeNhOHBjiall.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/70b6dgdTC3yZ3PH7n6HPHYxLUTEVVeNhOHBjiall.svga |
+| `emoji/vip/7xg4qqY0IRyMbcWlBLfJXm5wClSLhmeCxXOUuDdV.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/7xg4qqY0IRyMbcWlBLfJXm5wClSLhmeCxXOUuDdV.svga |
+| `emoji/vip/8mvoKppEjIrqfa0dKOpfmQqtRyTAULJd6toTvZZ3.svga` | 0.02 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/8mvoKppEjIrqfa0dKOpfmQqtRyTAULJd6toTvZZ3.svga |
+| `emoji/vip/9YrXkZRsS2yrOnqeP1oapIes9nmSb9RohW2yd2do.svga` | 0.02 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/9YrXkZRsS2yrOnqeP1oapIes9nmSb9RohW2yd2do.svga |
+| `emoji/vip/A2DA8hZ72pjA93PBet9vNHH8bBIo7loY45ZfXXGt.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/A2DA8hZ72pjA93PBet9vNHH8bBIo7loY45ZfXXGt.svga |
+| `emoji/vip/akzFNmwaLj3Kumo0lyj8YcUjRkMjSEWFsxftQszc.svga` | 0.02 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/akzFNmwaLj3Kumo0lyj8YcUjRkMjSEWFsxftQszc.svga |
+| `emoji/vip/BTiYPo7ebUWnscJ0mG4ZqyjUMOApcSdHIvaSF3xc.svga` | 0.02 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/BTiYPo7ebUWnscJ0mG4ZqyjUMOApcSdHIvaSF3xc.svga |
+| `emoji/vip/Bww1lPYmUv7gKXHjst7K6FdzXnrmyqPMxIlxf4bb.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/Bww1lPYmUv7gKXHjst7K6FdzXnrmyqPMxIlxf4bb.svga |
+| `emoji/vip/dJz4NWC4ldtWRgFiASnLrS7zS3qAmBR6y8dToRpq.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/dJz4NWC4ldtWRgFiASnLrS7zS3qAmBR6y8dToRpq.svga |
+| `emoji/vip/Fqq3YSYjFbi5UQ2zAGRD85KDSsBFHeSJ0s0xgPP6.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/Fqq3YSYjFbi5UQ2zAGRD85KDSsBFHeSJ0s0xgPP6.svga |
+| `emoji/vip/hhtNUbFi7CgsV1rDNfxE69IcZfas1HFeV25OLNAs.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/hhtNUbFi7CgsV1rDNfxE69IcZfas1HFeV25OLNAs.svga |
+| `emoji/vip/huvDvA2GRsdwrWId7XQZBOS2UdWSRj0TtimcLCuL.svga` | 0.02 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/huvDvA2GRsdwrWId7XQZBOS2UdWSRj0TtimcLCuL.svga |
+| `emoji/vip/IvuqbOJgeaQQEw09qzGZVUFqimEqrhhEyVjCKt33.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/IvuqbOJgeaQQEw09qzGZVUFqimEqrhhEyVjCKt33.svga |
+| `emoji/vip/JtFdV8i5BrXPjXJmM9w1IQp0UwZ0dZodkOzqAeA3.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/JtFdV8i5BrXPjXJmM9w1IQp0UwZ0dZodkOzqAeA3.svga |
+| `emoji/vip/kJ7O3lXNMyi0Uexv9XOUgIJfiU9WLCGlO7T4uR4J.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/kJ7O3lXNMyi0Uexv9XOUgIJfiU9WLCGlO7T4uR4J.svga |
+| `emoji/vip/LaRUJ57qkqrjlhQzxDoBug96wVYRSU2x46A8syWs.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/LaRUJ57qkqrjlhQzxDoBug96wVYRSU2x46A8syWs.svga |
+| `emoji/vip/MTTfbjoW88rByr2JpzoilviFKVsglS6gPUqfvksc.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/MTTfbjoW88rByr2JpzoilviFKVsglS6gPUqfvksc.svga |
+| `emoji/vip/o32W8ZM8slsV98JGAFUmHxVYtLOdAjq7hArRkEX6.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/o32W8ZM8slsV98JGAFUmHxVYtLOdAjq7hArRkEX6.svga |
+| `emoji/vip/Q8p97oaPh08VjYPmLuIeizDwgDl7k63yLAcqEig4.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/Q8p97oaPh08VjYPmLuIeizDwgDl7k63yLAcqEig4.svga |
+| `emoji/vip/r81VyXBVjsIYEmaLjMMZHE2zJDvp2PiJCYV4S65z.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/r81VyXBVjsIYEmaLjMMZHE2zJDvp2PiJCYV4S65z.svga |
+| `emoji/vip/RVm6lQJ2xUpCzfGoZ4Jc2xkKaN3XQDfSw25xDTKO.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/RVm6lQJ2xUpCzfGoZ4Jc2xkKaN3XQDfSw25xDTKO.svga |
+| `emoji/vip/u1XX0AwK9TGpKzZQStsSMdFNQPVBK15JH2M98v6D.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/u1XX0AwK9TGpKzZQStsSMdFNQPVBK15JH2M98v6D.svga |
+| `emoji/vip/vaAktDBdqP7HF3bf6olofhFGYH8TTfYytOFDsYLV.svga` | 0.02 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/vaAktDBdqP7HF3bf6olofhFGYH8TTfYytOFDsYLV.svga |
+| `emoji/vip/wEiELj3t5uSNYx6jMOdEoeFG7Tkqatr3iDcnjLdM.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/wEiELj3t5uSNYx6jMOdEoeFG7Tkqatr3iDcnjLdM.svga |
+| `emoji/vip/x3uOK0tUuZCIbuetnw6jeg61udJmROBPIghKvbt9.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/x3uOK0tUuZCIbuetnw6jeg61udJmROBPIghKvbt9.svga |
+| `emoji/vip/XFMZFiY9Me3By07HETTQJyFf3XFlpu3z1VVLVd8w.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/XFMZFiY9Me3By07HETTQJyFf3XFlpu3z1VVLVd8w.svga |
+| `emoji/vip/y4ThWuxsQkCY7n5ZrfK3J3pr1FGhIhInjab2FcPa.svga` | 0.08 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/y4ThWuxsQkCY7n5ZrfK3J3pr1FGhIhInjab2FcPa.svga |
 
 ## pill_badges  (12 files)
 
