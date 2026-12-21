@@ -2,7 +2,7 @@
 
 Base: `https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/`
 
-Total: **514 files / 317.6 MB**
+Total: **581 files / 331 MB**
 
 > ⚠️ 4 files 20 MB se bade hain — jsDelivr inhe serve nahi karega. Neeche unke saamne `raw.githubusercontent.com` ka URL diya hai (`urls.json` me `fallback` field); `RomoCdn` khud ye switch karta hai.
 
@@ -141,6 +141,78 @@ Total: **514 files / 317.6 MB**
 | File | MB | URL |
 |---|---:|---|
 | `room_wallpaper/room_fix_image/43103758b49203f96820458bf95cb2c6.jpg` | 0.03 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/room_wallpaper/room_fix_image/43103758b49203f96820458bf95cb2c6.jpg |
+
+## store  (67 files)
+
+| File | MB | URL |
+|---|---:|---|
+| `store/frame/blue_crystal_ring_32.svga` | 0.29 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/blue_crystal_ring_32.svga |
+| `store/frame/blue_diamond_top5_64.svga` | 0.27 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/blue_diamond_top5_64.svga |
+| `store/frame/blue_silver_top3_59.svga` | 0.45 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/blue_silver_top3_59.svga |
+| `store/frame/blue_silver_wings_24.svga` | 0.22 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/blue_silver_wings_24.svga |
+| `store/frame/blue_white_ring_35.svga` | 0.96 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/blue_white_ring_35.svga |
+| `store/frame/confetti_colorful_60.svga` | 0.28 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/confetti_colorful_60.svga |
+| `store/frame/confetti_dark_65.svga` | 0.2 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/confetti_dark_65.svga |
+| `store/frame/crown_red_gold_15.svga` | 0.15 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/crown_red_gold_15.svga |
+| `store/frame/cyan_pink_crystal_53.svga` | 0.08 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/cyan_pink_crystal_53.svga |
+| `store/frame/cyan_top1_67.svga` | 0.13 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/cyan_top1_67.svga |
+| `store/frame/dragon_blue_top3_27.svga` | 0.32 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/dragon_blue_top3_27.svga |
+| `store/frame/dragon_blue_top3_36.svga` | 0.27 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/dragon_blue_top3_36.svga |
+| `store/frame/dragon_blue_top5_13.svga` | 0.06 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/dragon_blue_top5_13.svga |
+| `store/frame/gold_crown_top1_54.svga` | 0.06 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/gold_crown_top1_54.svga |
+| `store/frame/gold_flower_ring_04.svga` | 0.15 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/gold_flower_ring_04.svga |
+| `store/frame/gold_glow_ring_09.svga` | 0.23 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/gold_glow_ring_09.svga |
+| `store/frame/gold_green_diamond_16.svga` | 0.18 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/gold_green_diamond_16.svga |
+| `store/frame/gold_leaf_ring_02.svga` | 0.07 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/gold_leaf_ring_02.svga |
+| `store/frame/gold_legend_30.svga` | 0.1 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/gold_legend_30.svga |
+| `store/frame/gold_legend_61.svga` | 0.21 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/gold_legend_61.svga |
+| `store/frame/gold_no1_52.svga` | 0.16 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/gold_no1_52.svga |
+| `store/frame/gold_orange_ring_57.svga` | 0.1 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/gold_orange_ring_57.svga |
+| `store/frame/gold_ornate_ring_62.svga` | 0.13 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/gold_ornate_ring_62.svga |
+| `store/frame/gold_red_ring_22.svga` | 0.12 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/gold_red_ring_22.svga |
+| `store/frame/gold_red_ring_66.svga` | 0.1 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/gold_red_ring_66.svga |
+| `store/frame/gold_ring_56.svga` | 0.1 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/gold_ring_56.svga |
+| `store/frame/gold_ring_small_08.svga` | 0.13 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/gold_ring_small_08.svga |
+| `store/frame/gold_round_ring_06.svga` | 0.06 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/gold_round_ring_06.svga |
+| `store/frame/gold_wing_top1_49.svga` | 0.09 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/gold_wing_top1_49.svga |
+| `store/frame/gold_wings_58.svga` | 0.1 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/gold_wings_58.svga |
+| `store/frame/gold_wings_top1_18.svga` | 0.28 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/gold_wings_top1_18.svga |
+| `store/frame/gold_wings_top1_37.svga` | 0.45 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/gold_wings_top1_37.svga |
+| `store/frame/gold_wings_top1_42.svga` | 0.59 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/gold_wings_top1_42.svga |
+| `store/frame/green_diamond_ring_34.svga` | 0.13 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/green_diamond_ring_34.svga |
+| `store/frame/green_flower_ring_29.svga` | 0.04 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/green_flower_ring_29.svga |
+| `store/frame/india_gold_10.svga` | 0.09 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/india_gold_10.svga |
+| `store/frame/india_gold_14.svga` | 0.12 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/india_gold_14.svga |
+| `store/frame/master_blue_05.svga` | 0.06 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/master_blue_05.svga |
+| `store/frame/master_blue_51.svga` | 0.27 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/master_blue_51.svga |
+| `store/frame/orange_no2_44.svga` | 0.45 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/orange_no2_44.svga |
+| `store/frame/orange_no3_45.svga` | 0.19 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/orange_no3_45.svga |
+| `store/frame/orange_red_ring_38.svga` | 0.13 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/orange_red_ring_38.svga |
+| `store/frame/orange_ring_25.svga` | 0.28 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/orange_ring_25.svga |
+| `store/frame/orange_ring_46.svga` | 0.21 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/orange_ring_46.svga |
+| `store/frame/pink_purple_ring_03.svga` | 0.11 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/pink_purple_ring_03.svga |
+| `store/frame/pink_purple_sweet_19.svga` | 0.1 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/pink_purple_sweet_19.svga |
+| `store/frame/pink_purple_top1_40.svga` | 0.27 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/pink_purple_top1_40.svga |
+| `store/frame/pink_purple_top1_43.svga` | 0.11 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/pink_purple_top1_43.svga |
+| `store/frame/purple_lion_top1_20.svga` | 0.15 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/purple_lion_top1_20.svga |
+| `store/frame/purple_top1_55.svga` | 0.25 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/purple_top1_55.svga |
+| `store/frame/rainbow_pastel_12.svga` | 0.11 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/rainbow_pastel_12.svga |
+| `store/frame/red_gold_top1_47.svga` | 0.27 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/red_gold_top1_47.svga |
+| `store/frame/red_wings_top1_21.svga` | 0.11 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/red_wings_top1_21.svga |
+| `store/frame/rising_star_11.svga` | 0.08 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/rising_star_11.svga |
+| `store/frame/silver_wings_07.svga` | 0.15 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/silver_wings_07.svga |
+| `store/frame/white_blue_diamond_41.svga` | 0.08 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/white_blue_diamond_41.svga |
+| `store/frame/white_blue_diamond_50.svga` | 0.1 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/white_blue_diamond_50.svga |
+| `store/frame/white_feather_sparkle_01.svga` | 0.15 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/white_feather_sparkle_01.svga |
+| `store/frame/white_gold_ring_28.svga` | 0.16 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/white_gold_ring_28.svga |
+| `store/frame/white_gold_sparkle_17.svga` | 0.94 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/white_gold_sparkle_17.svga |
+| `store/frame/white_gold_top1_63.svga` | 0.05 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/white_gold_top1_63.svga |
+| `store/frame/white_gold_wings_31.svga` | 0.09 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/white_gold_wings_31.svga |
+| `store/frame/white_orange_ring_33.svga` | 0.17 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/white_orange_ring_33.svga |
+| `store/frame/white_silver_ring_23.svga` | 0.43 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/white_silver_ring_23.svga |
+| `store/frame/white_silver_wings_48.svga` | 0.14 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/white_silver_wings_48.svga |
+| `store/frame/white_star_26.svga` | 0.11 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/white_star_26.svga |
+| `store/frame/yellow_ring_39.svga` | 0.17 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/yellow_ring_39.svga |
 
 ## tools  (22 files)
 
