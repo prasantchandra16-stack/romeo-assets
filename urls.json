@@ -4,8 +4,8 @@
     "branch":  "main",
     "jsdelivr":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/",
     "raw":  "https://raw.githubusercontent.com/prasantchandra16-stack/romeo-assets/main/",
-    "count":  492,
-    "totalMB":  281.5,
+    "count":  514,
+    "totalMB":  317.6,
     "oversize":  [
                      "vip_4_eagle_entry_effect.svga",
                      "vip_6_lion_entry_effect.svga",
@@ -858,6 +858,182 @@
                       "path":  "room_wallpaper/room_fix_image/43103758b49203f96820458bf95cb2c6.jpg",
                       "sizeMB":  0.03,
                       "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/room_wallpaper/room_fix_image/43103758b49203f96820458bf95cb2c6.jpg",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "i_want_you.svga",
+                      "path":  "tools/gift/cp/i_want_you.svga",
+                      "sizeMB":  0.16,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/cp/i_want_you.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "love_car.svga",
+                      "path":  "tools/gift/cp/love_car.svga",
+                      "sizeMB":  0.43,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/cp/love_car.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "love_text.svga",
+                      "path":  "tools/gift/cp/love_text.svga",
+                      "sizeMB":  0.33,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/cp/love_text.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "pink_wave.svga",
+                      "path":  "tools/gift/cp/pink_wave.svga",
+                      "sizeMB":  0.58,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/cp/pink_wave.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "purple_heart.svga",
+                      "path":  "tools/gift/cp/purple_heart.svga",
+                      "sizeMB":  1.08,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/cp/purple_heart.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "rainbow_heart.svga",
+                      "path":  "tools/gift/cp/rainbow_heart.svga",
+                      "sizeMB":  0.8,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/cp/rainbow_heart.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "sunset_heart.svga",
+                      "path":  "tools/gift/cp/sunset_heart.svga",
+                      "sizeMB":  3.53,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/cp/sunset_heart.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "candy_land.svga",
+                      "path":  "tools/gift/lucky/candy_land.svga",
+                      "sizeMB":  6.74,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/lucky/candy_land.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "rainbow_smoke.svga",
+                      "path":  "tools/gift/lucky/rainbow_smoke.svga",
+                      "sizeMB":  1.36,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/lucky/rainbow_smoke.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "golden_car.svga",
+                      "path":  "tools/gift/luxury/golden_car.svga",
+                      "sizeMB":  0.47,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/luxury/golden_car.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "neon_car.svga",
+                      "path":  "tools/gift/luxury/neon_car.svga",
+                      "sizeMB":  0.48,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/luxury/neon_car.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "piano.svga",
+                      "path":  "tools/gift/luxury/piano.svga",
+                      "sizeMB":  0.25,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/luxury/piano.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "pink_ship.svga",
+                      "path":  "tools/gift/luxury/pink_ship.svga",
+                      "sizeMB":  2.98,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/luxury/pink_ship.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "fireworks.svga",
+                      "path":  "tools/gift/popular/fireworks.svga",
+                      "sizeMB":  0.45,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/popular/fireworks.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "golden_fireworks.svga",
+                      "path":  "tools/gift/popular/golden_fireworks.svga",
+                      "sizeMB":  0.79,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/popular/golden_fireworks.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "sakura_girl.svga",
+                      "path":  "tools/gift/popular/sakura_girl.svga",
+                      "sizeMB":  1.72,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/popular/sakura_girl.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "blue_diamond.svga",
+                      "path":  "tools/gift/privilege/blue_diamond.svga",
+                      "sizeMB":  2.56,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/privilege/blue_diamond.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "golden_phoenix.svga",
+                      "path":  "tools/gift/privilege/golden_phoenix.svga",
+                      "sizeMB":  6.01,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/privilege/golden_phoenix.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "golden_wings.svga",
+                      "path":  "tools/gift/privilege/golden_wings.svga",
+                      "sizeMB":  1.81,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/privilege/golden_wings.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "ice_fountain.svga",
+                      "path":  "tools/gift/privilege/ice_fountain.svga",
+                      "sizeMB":  0.99,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/privilege/ice_fountain.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "whale.svga",
+                      "path":  "tools/gift/regular/whale.svga",
+                      "sizeMB":  0.51,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/regular/whale.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "white_mist.svga",
+                      "path":  "tools/gift/regular/white_mist.svga",
+                      "sizeMB":  2.08,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/regular/white_mist.svga",
                       "fallback":  null,
                       "oversize":  false
                   },

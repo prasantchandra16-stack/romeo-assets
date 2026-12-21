@@ -2,7 +2,7 @@
 
 Base: `https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/`
 
-Total: **492 files / 281.5 MB**
+Total: **514 files / 317.6 MB**
 
 > ⚠️ 4 files 20 MB se bade hain — jsDelivr inhe serve nahi karega. Neeche unke saamne `raw.githubusercontent.com` ka URL diya hai (`urls.json` me `fallback` field); `RomoCdn` khud ye switch karta hai.
 
@@ -141,6 +141,33 @@ Total: **492 files / 281.5 MB**
 | File | MB | URL |
 |---|---:|---|
 | `room_wallpaper/room_fix_image/43103758b49203f96820458bf95cb2c6.jpg` | 0.03 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/room_wallpaper/room_fix_image/43103758b49203f96820458bf95cb2c6.jpg |
+
+## tools  (22 files)
+
+| File | MB | URL |
+|---|---:|---|
+| `tools/gift/cp/i_want_you.svga` | 0.16 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/cp/i_want_you.svga |
+| `tools/gift/cp/love_car.svga` | 0.43 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/cp/love_car.svga |
+| `tools/gift/cp/love_text.svga` | 0.33 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/cp/love_text.svga |
+| `tools/gift/cp/pink_wave.svga` | 0.58 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/cp/pink_wave.svga |
+| `tools/gift/cp/purple_heart.svga` | 1.08 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/cp/purple_heart.svga |
+| `tools/gift/cp/rainbow_heart.svga` | 0.8 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/cp/rainbow_heart.svga |
+| `tools/gift/cp/sunset_heart.svga` | 3.53 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/cp/sunset_heart.svga |
+| `tools/gift/lucky/candy_land.svga` | 6.74 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/lucky/candy_land.svga |
+| `tools/gift/lucky/rainbow_smoke.svga` | 1.36 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/lucky/rainbow_smoke.svga |
+| `tools/gift/luxury/golden_car.svga` | 0.47 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/luxury/golden_car.svga |
+| `tools/gift/luxury/neon_car.svga` | 0.48 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/luxury/neon_car.svga |
+| `tools/gift/luxury/piano.svga` | 0.25 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/luxury/piano.svga |
+| `tools/gift/luxury/pink_ship.svga` | 2.98 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/luxury/pink_ship.svga |
+| `tools/gift/popular/fireworks.svga` | 0.45 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/popular/fireworks.svga |
+| `tools/gift/popular/golden_fireworks.svga` | 0.79 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/popular/golden_fireworks.svga |
+| `tools/gift/popular/sakura_girl.svga` | 1.72 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/popular/sakura_girl.svga |
+| `tools/gift/privilege/blue_diamond.svga` | 2.56 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/privilege/blue_diamond.svga |
+| `tools/gift/privilege/golden_phoenix.svga` | 6.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/privilege/golden_phoenix.svga |
+| `tools/gift/privilege/golden_wings.svga` | 1.81 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/privilege/golden_wings.svga |
+| `tools/gift/privilege/ice_fountain.svga` | 0.99 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/privilege/ice_fountain.svga |
+| `tools/gift/regular/whale.svga` | 0.51 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/regular/whale.svga |
+| `tools/gift/regular/white_mist.svga` | 2.08 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/tools/gift/regular/white_mist.svga |
 
 ## vip — vip_1  (39 files)
 
