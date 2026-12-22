@@ -2,7 +2,7 @@
 
 Base: `https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/`
 
-Total: **581 files / 331 MB**
+Total: **591 files / 351.6 MB**
 
 > ⚠️ 4 files 20 MB se bade hain — jsDelivr inhe serve nahi karega. Neeche unke saamne `raw.githubusercontent.com` ka URL diya hai (`urls.json` me `fallback` field); `RomoCdn` khud ye switch karta hai.
 
@@ -142,10 +142,20 @@ Total: **581 files / 331 MB**
 |---|---:|---|
 | `room_wallpaper/room_fix_image/43103758b49203f96820458bf95cb2c6.jpg` | 0.03 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/room_wallpaper/room_fix_image/43103758b49203f96820458bf95cb2c6.jpg |
 
-## store  (67 files)
+## store  (77 files)
 
 | File | MB | URL |
 |---|---:|---|
+| `store/entry/0ku5UhlGNp9UsQ0PyHeGpNjO0BpZzhk3yjIxjJ4q.svga` | 4.27 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/0ku5UhlGNp9UsQ0PyHeGpNjO0BpZzhk3yjIxjJ4q.svga |
+| `store/entry/0XnWFBFfPPLT20kDhGK9cTvkhY0g5oNwFhwAxE2s.svga` | 0.31 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/0XnWFBFfPPLT20kDhGK9cTvkhY0g5oNwFhwAxE2s.svga |
+| `store/entry/1XymjUlvwUBtiY6vskFaWrXWCWZqHmYJaNsA6vtd.svga` | 0.42 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/1XymjUlvwUBtiY6vskFaWrXWCWZqHmYJaNsA6vtd.svga |
+| `store/entry/3MyqHpstvZ71zIyRs0pzPcS5RacJ52eKu8ZMlEEG.svga` | 0.34 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/3MyqHpstvZ71zIyRs0pzPcS5RacJ52eKu8ZMlEEG.svga |
+| `store/entry/3MyvPEcrY9N9bZJvjnnnjQI35pDpvwbi9lV1UU1Z.svga` | 0.22 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/3MyvPEcrY9N9bZJvjnnnjQI35pDpvwbi9lV1UU1Z.svga |
+| `store/entry/4pzTTIiomA350DOLP7nophNX3SbenLBe5YpTtFJJ.svga` | 0.23 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/4pzTTIiomA350DOLP7nophNX3SbenLBe5YpTtFJJ.svga |
+| `store/entry/5wobAbEZFgHHkXK1J1zSXJr1GeDbM1U1Ib2CZL3A.svga` | 0.36 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/5wobAbEZFgHHkXK1J1zSXJr1GeDbM1U1Ib2CZL3A.svga |
+| `store/entry/6JjUtZck2wHTQQ17w7Mhsl7mpPacm2u3XLCGNIoW.svga` | 0.42 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/6JjUtZck2wHTQQ17w7Mhsl7mpPacm2u3XLCGNIoW.svga |
+| `store/entry/6vRIl4qDA9QQ2jHUbKSKBqSkvCnzGPulTs31SrEq.svga` | 0.35 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/6vRIl4qDA9QQ2jHUbKSKBqSkvCnzGPulTs31SrEq.svga |
+| `store/entry/8LA58wrBJvEDLtzKYRsY3trCz7U8p0H6hbbdwAkt.svga` | 13.68 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/8LA58wrBJvEDLtzKYRsY3trCz7U8p0H6hbbdwAkt.svga |
 | `store/frame/blue_crystal_ring_32.svga` | 0.29 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/blue_crystal_ring_32.svga |
 | `store/frame/blue_diamond_top5_64.svga` | 0.27 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/blue_diamond_top5_64.svga |
 | `store/frame/blue_silver_top3_59.svga` | 0.45 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/blue_silver_top3_59.svga |

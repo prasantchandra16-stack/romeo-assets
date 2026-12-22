@@ -4,8 +4,8 @@
     "branch":  "main",
     "jsdelivr":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/",
     "raw":  "https://raw.githubusercontent.com/prasantchandra16-stack/romeo-assets/main/",
-    "count":  581,
-    "totalMB":  331,
+    "count":  591,
+    "totalMB":  351.6,
     "oversize":  [
                      "vip_4_eagle_entry_effect.svga",
                      "vip_6_lion_entry_effect.svga",
@@ -858,6 +858,86 @@
                       "path":  "room_wallpaper/room_fix_image/43103758b49203f96820458bf95cb2c6.jpg",
                       "sizeMB":  0.03,
                       "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/room_wallpaper/room_fix_image/43103758b49203f96820458bf95cb2c6.jpg",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "0ku5UhlGNp9UsQ0PyHeGpNjO0BpZzhk3yjIxjJ4q.svga",
+                      "path":  "store/entry/0ku5UhlGNp9UsQ0PyHeGpNjO0BpZzhk3yjIxjJ4q.svga",
+                      "sizeMB":  4.27,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/0ku5UhlGNp9UsQ0PyHeGpNjO0BpZzhk3yjIxjJ4q.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "0XnWFBFfPPLT20kDhGK9cTvkhY0g5oNwFhwAxE2s.svga",
+                      "path":  "store/entry/0XnWFBFfPPLT20kDhGK9cTvkhY0g5oNwFhwAxE2s.svga",
+                      "sizeMB":  0.31,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/0XnWFBFfPPLT20kDhGK9cTvkhY0g5oNwFhwAxE2s.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "1XymjUlvwUBtiY6vskFaWrXWCWZqHmYJaNsA6vtd.svga",
+                      "path":  "store/entry/1XymjUlvwUBtiY6vskFaWrXWCWZqHmYJaNsA6vtd.svga",
+                      "sizeMB":  0.42,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/1XymjUlvwUBtiY6vskFaWrXWCWZqHmYJaNsA6vtd.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "3MyqHpstvZ71zIyRs0pzPcS5RacJ52eKu8ZMlEEG.svga",
+                      "path":  "store/entry/3MyqHpstvZ71zIyRs0pzPcS5RacJ52eKu8ZMlEEG.svga",
+                      "sizeMB":  0.34,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/3MyqHpstvZ71zIyRs0pzPcS5RacJ52eKu8ZMlEEG.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "3MyvPEcrY9N9bZJvjnnnjQI35pDpvwbi9lV1UU1Z.svga",
+                      "path":  "store/entry/3MyvPEcrY9N9bZJvjnnnjQI35pDpvwbi9lV1UU1Z.svga",
+                      "sizeMB":  0.22,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/3MyvPEcrY9N9bZJvjnnnjQI35pDpvwbi9lV1UU1Z.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "4pzTTIiomA350DOLP7nophNX3SbenLBe5YpTtFJJ.svga",
+                      "path":  "store/entry/4pzTTIiomA350DOLP7nophNX3SbenLBe5YpTtFJJ.svga",
+                      "sizeMB":  0.23,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/4pzTTIiomA350DOLP7nophNX3SbenLBe5YpTtFJJ.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "5wobAbEZFgHHkXK1J1zSXJr1GeDbM1U1Ib2CZL3A.svga",
+                      "path":  "store/entry/5wobAbEZFgHHkXK1J1zSXJr1GeDbM1U1Ib2CZL3A.svga",
+                      "sizeMB":  0.36,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/5wobAbEZFgHHkXK1J1zSXJr1GeDbM1U1Ib2CZL3A.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "6JjUtZck2wHTQQ17w7Mhsl7mpPacm2u3XLCGNIoW.svga",
+                      "path":  "store/entry/6JjUtZck2wHTQQ17w7Mhsl7mpPacm2u3XLCGNIoW.svga",
+                      "sizeMB":  0.42,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/6JjUtZck2wHTQQ17w7Mhsl7mpPacm2u3XLCGNIoW.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "6vRIl4qDA9QQ2jHUbKSKBqSkvCnzGPulTs31SrEq.svga",
+                      "path":  "store/entry/6vRIl4qDA9QQ2jHUbKSKBqSkvCnzGPulTs31SrEq.svga",
+                      "sizeMB":  0.35,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/6vRIl4qDA9QQ2jHUbKSKBqSkvCnzGPulTs31SrEq.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "8LA58wrBJvEDLtzKYRsY3trCz7U8p0H6hbbdwAkt.svga",
+                      "path":  "store/entry/8LA58wrBJvEDLtzKYRsY3trCz7U8p0H6hbbdwAkt.svga",
+                      "sizeMB":  13.68,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/8LA58wrBJvEDLtzKYRsY3trCz7U8p0H6hbbdwAkt.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
