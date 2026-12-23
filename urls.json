@@ -862,666 +862,666 @@
                       "oversize":  false
                   },
                   {
-                      "name":  "0ku5UhlGNp9UsQ0PyHeGpNjO0BpZzhk3yjIxjJ4q.svga",
-                      "path":  "store/entry/0ku5UhlGNp9UsQ0PyHeGpNjO0BpZzhk3yjIxjJ4q.svga",
-                      "sizeMB":  4.27,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/0ku5UhlGNp9UsQ0PyHeGpNjO0BpZzhk3yjIxjJ4q.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "0XnWFBFfPPLT20kDhGK9cTvkhY0g5oNwFhwAxE2s.svga",
-                      "path":  "store/entry/0XnWFBFfPPLT20kDhGK9cTvkhY0g5oNwFhwAxE2s.svga",
-                      "sizeMB":  0.31,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/0XnWFBFfPPLT20kDhGK9cTvkhY0g5oNwFhwAxE2s.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "1XymjUlvwUBtiY6vskFaWrXWCWZqHmYJaNsA6vtd.svga",
-                      "path":  "store/entry/1XymjUlvwUBtiY6vskFaWrXWCWZqHmYJaNsA6vtd.svga",
-                      "sizeMB":  0.42,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/1XymjUlvwUBtiY6vskFaWrXWCWZqHmYJaNsA6vtd.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "3MyqHpstvZ71zIyRs0pzPcS5RacJ52eKu8ZMlEEG.svga",
-                      "path":  "store/entry/3MyqHpstvZ71zIyRs0pzPcS5RacJ52eKu8ZMlEEG.svga",
-                      "sizeMB":  0.34,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/3MyqHpstvZ71zIyRs0pzPcS5RacJ52eKu8ZMlEEG.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "3MyvPEcrY9N9bZJvjnnnjQI35pDpvwbi9lV1UU1Z.svga",
-                      "path":  "store/entry/3MyvPEcrY9N9bZJvjnnnjQI35pDpvwbi9lV1UU1Z.svga",
-                      "sizeMB":  0.22,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/3MyvPEcrY9N9bZJvjnnnjQI35pDpvwbi9lV1UU1Z.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "4pzTTIiomA350DOLP7nophNX3SbenLBe5YpTtFJJ.svga",
-                      "path":  "store/entry/4pzTTIiomA350DOLP7nophNX3SbenLBe5YpTtFJJ.svga",
-                      "sizeMB":  0.23,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/4pzTTIiomA350DOLP7nophNX3SbenLBe5YpTtFJJ.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "5wobAbEZFgHHkXK1J1zSXJr1GeDbM1U1Ib2CZL3A.svga",
-                      "path":  "store/entry/5wobAbEZFgHHkXK1J1zSXJr1GeDbM1U1Ib2CZL3A.svga",
-                      "sizeMB":  0.36,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/5wobAbEZFgHHkXK1J1zSXJr1GeDbM1U1Ib2CZL3A.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "6JjUtZck2wHTQQ17w7Mhsl7mpPacm2u3XLCGNIoW.svga",
-                      "path":  "store/entry/6JjUtZck2wHTQQ17w7Mhsl7mpPacm2u3XLCGNIoW.svga",
-                      "sizeMB":  0.42,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/6JjUtZck2wHTQQ17w7Mhsl7mpPacm2u3XLCGNIoW.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "6vRIl4qDA9QQ2jHUbKSKBqSkvCnzGPulTs31SrEq.svga",
-                      "path":  "store/entry/6vRIl4qDA9QQ2jHUbKSKBqSkvCnzGPulTs31SrEq.svga",
-                      "sizeMB":  0.35,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/6vRIl4qDA9QQ2jHUbKSKBqSkvCnzGPulTs31SrEq.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "8LA58wrBJvEDLtzKYRsY3trCz7U8p0H6hbbdwAkt.svga",
-                      "path":  "store/entry/8LA58wrBJvEDLtzKYRsY3trCz7U8p0H6hbbdwAkt.svga",
-                      "sizeMB":  13.68,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/8LA58wrBJvEDLtzKYRsY3trCz7U8p0H6hbbdwAkt.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "9HJRpCSTMZ8w9WE9qTpJvQJQALyQsOFR0FR5ZdFc.svga",
-                      "path":  "store/entry/9HJRpCSTMZ8w9WE9qTpJvQJQALyQsOFR0FR5ZdFc.svga",
-                      "sizeMB":  0.26,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/9HJRpCSTMZ8w9WE9qTpJvQJQALyQsOFR0FR5ZdFc.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "9jxD5d1i0GdUW2O9VZocHqh2SvSHzMlwxa0yf7KC.svga",
-                      "path":  "store/entry/9jxD5d1i0GdUW2O9VZocHqh2SvSHzMlwxa0yf7KC.svga",
-                      "sizeMB":  0.41,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/9jxD5d1i0GdUW2O9VZocHqh2SvSHzMlwxa0yf7KC.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "a5kozujh4D6YNXSLPwyNXCBWVGcpxVKHuzDL99r7.svga",
-                      "path":  "store/entry/a5kozujh4D6YNXSLPwyNXCBWVGcpxVKHuzDL99r7.svga",
-                      "sizeMB":  0.68,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/a5kozujh4D6YNXSLPwyNXCBWVGcpxVKHuzDL99r7.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "AMbfVz0wvl3NEeERLvp0Gdf6ZtKdcezc3dtoOdNQ.svga",
-                      "path":  "store/entry/AMbfVz0wvl3NEeERLvp0Gdf6ZtKdcezc3dtoOdNQ.svga",
-                      "sizeMB":  0.71,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/AMbfVz0wvl3NEeERLvp0Gdf6ZtKdcezc3dtoOdNQ.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "b3YMi7O5IEHKPa5ZlbWG6wjrBNbty5qgJ44ZY3bY.svga",
-                      "path":  "store/entry/b3YMi7O5IEHKPa5ZlbWG6wjrBNbty5qgJ44ZY3bY.svga",
-                      "sizeMB":  0.3,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/b3YMi7O5IEHKPa5ZlbWG6wjrBNbty5qgJ44ZY3bY.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "BcIjDPKnjnKXWwuI62wYe3LRjcWyqke9TWgwIt38.svga",
-                      "path":  "store/entry/BcIjDPKnjnKXWwuI62wYe3LRjcWyqke9TWgwIt38.svga",
-                      "sizeMB":  0.34,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/BcIjDPKnjnKXWwuI62wYe3LRjcWyqke9TWgwIt38.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "Bu43boBP3xoI4YxwcHPH4vjvVuuPcCDpN5XZJYXh.svga",
-                      "path":  "store/entry/Bu43boBP3xoI4YxwcHPH4vjvVuuPcCDpN5XZJYXh.svga",
-                      "sizeMB":  0.55,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/Bu43boBP3xoI4YxwcHPH4vjvVuuPcCDpN5XZJYXh.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "c2tt1if11I0FGMAcPCfOWZMWo8nHHZg6Bx5qxox4.svga",
-                      "path":  "store/entry/c2tt1if11I0FGMAcPCfOWZMWo8nHHZg6Bx5qxox4.svga",
-                      "sizeMB":  5.11,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/c2tt1if11I0FGMAcPCfOWZMWo8nHHZg6Bx5qxox4.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "CRgHqUFkLiVcBiecPNdTwbbS8hN0qZJaD8IUmDS0.svga",
-                      "path":  "store/entry/CRgHqUFkLiVcBiecPNdTwbbS8hN0qZJaD8IUmDS0.svga",
-                      "sizeMB":  0.28,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/CRgHqUFkLiVcBiecPNdTwbbS8hN0qZJaD8IUmDS0.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "CuoIm39GEeANQM0VW4hlHGczgc5wbPCluueim59H.svga",
-                      "path":  "store/entry/CuoIm39GEeANQM0VW4hlHGczgc5wbPCluueim59H.svga",
-                      "sizeMB":  0.15,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/CuoIm39GEeANQM0VW4hlHGczgc5wbPCluueim59H.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "dXZY6MS6UiITE72KZgSHYZB4rxMcoEz3x9owJbGh.svga",
-                      "path":  "store/entry/dXZY6MS6UiITE72KZgSHYZB4rxMcoEz3x9owJbGh.svga",
-                      "sizeMB":  0.54,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/dXZY6MS6UiITE72KZgSHYZB4rxMcoEz3x9owJbGh.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "DyDNx1o9b7UHLGXEazlOCsaTNTMleK79A4nihcrL.svga",
-                      "path":  "store/entry/DyDNx1o9b7UHLGXEazlOCsaTNTMleK79A4nihcrL.svga",
-                      "sizeMB":  0.3,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/DyDNx1o9b7UHLGXEazlOCsaTNTMleK79A4nihcrL.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "eGyDtjz3oYJjASYSoEusk46wbgylToqjCKEJHN0e.svga",
-                      "path":  "store/entry/eGyDtjz3oYJjASYSoEusk46wbgylToqjCKEJHN0e.svga",
-                      "sizeMB":  0.62,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/eGyDtjz3oYJjASYSoEusk46wbgylToqjCKEJHN0e.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "eiutItrn6MT2lai8Lu8r1EqzqEWef4wmTgAvw5d9.svga",
-                      "path":  "store/entry/eiutItrn6MT2lai8Lu8r1EqzqEWef4wmTgAvw5d9.svga",
-                      "sizeMB":  1.56,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/eiutItrn6MT2lai8Lu8r1EqzqEWef4wmTgAvw5d9.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "EN4sM09rThp4E4i2caNNtVd3WE96tSDcXJmyMsYD.svga",
-                      "path":  "store/entry/EN4sM09rThp4E4i2caNNtVd3WE96tSDcXJmyMsYD.svga",
-                      "sizeMB":  0.29,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/EN4sM09rThp4E4i2caNNtVd3WE96tSDcXJmyMsYD.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "fIxv2v4zJ5qjqqJax2LUDreDzfD0wxfBZ7oGnnFJ.svga",
-                      "path":  "store/entry/fIxv2v4zJ5qjqqJax2LUDreDzfD0wxfBZ7oGnnFJ.svga",
-                      "sizeMB":  0.35,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/fIxv2v4zJ5qjqqJax2LUDreDzfD0wxfBZ7oGnnFJ.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "FwrjiB0dUENctwyAa5GzxJolD4q8kUzfDA8OymRj.svga",
-                      "path":  "store/entry/FwrjiB0dUENctwyAa5GzxJolD4q8kUzfDA8OymRj.svga",
-                      "sizeMB":  5.29,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/FwrjiB0dUENctwyAa5GzxJolD4q8kUzfDA8OymRj.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "guO37sl5xiZjTw2rm55m2yK7McvpS5bDhLE5Rj5g.svga",
-                      "path":  "store/entry/guO37sl5xiZjTw2rm55m2yK7McvpS5bDhLE5Rj5g.svga",
-                      "sizeMB":  0.26,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/guO37sl5xiZjTw2rm55m2yK7McvpS5bDhLE5Rj5g.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "i2EvPMgE57EYwoTT5YIaCZAW4ZekRAJJiW3Vikfy.svga",
-                      "path":  "store/entry/i2EvPMgE57EYwoTT5YIaCZAW4ZekRAJJiW3Vikfy.svga",
-                      "sizeMB":  0.2,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/i2EvPMgE57EYwoTT5YIaCZAW4ZekRAJJiW3Vikfy.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "iAODXZS5fugWjiRZtEF2ifgASAwA5OavR7I1UmtZ.svga",
-                      "path":  "store/entry/iAODXZS5fugWjiRZtEF2ifgASAwA5OavR7I1UmtZ.svga",
-                      "sizeMB":  0.96,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/iAODXZS5fugWjiRZtEF2ifgASAwA5OavR7I1UmtZ.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "iLa5fqGvmti08Kzo4gbhsEHXC6tdwKtIxVT1p5fC.svga",
-                      "path":  "store/entry/iLa5fqGvmti08Kzo4gbhsEHXC6tdwKtIxVT1p5fC.svga",
-                      "sizeMB":  0.23,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/iLa5fqGvmti08Kzo4gbhsEHXC6tdwKtIxVT1p5fC.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "imRSXgO0hzDtiStztZKSbbjogdOqv79gAEy1wUY2.svga",
-                      "path":  "store/entry/imRSXgO0hzDtiStztZKSbbjogdOqv79gAEy1wUY2.svga",
-                      "sizeMB":  0.6,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/imRSXgO0hzDtiStztZKSbbjogdOqv79gAEy1wUY2.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "ioe0LuCmooyoXHUth3klUez5JNDzkjiidonDThjO.svga",
-                      "path":  "store/entry/ioe0LuCmooyoXHUth3klUez5JNDzkjiidonDThjO.svga",
-                      "sizeMB":  3.78,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/ioe0LuCmooyoXHUth3klUez5JNDzkjiidonDThjO.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "j1tQ8yGtGqzbyY3ZXNpEMifY5i0lXvRc9tGvsNv0.svga",
-                      "path":  "store/entry/j1tQ8yGtGqzbyY3ZXNpEMifY5i0lXvRc9tGvsNv0.svga",
-                      "sizeMB":  0.3,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/j1tQ8yGtGqzbyY3ZXNpEMifY5i0lXvRc9tGvsNv0.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "j9BdMl8xlqkfeIXWqQuvd1aCflgie8NDtmxdR27h.svga",
-                      "path":  "store/entry/j9BdMl8xlqkfeIXWqQuvd1aCflgie8NDtmxdR27h.svga",
-                      "sizeMB":  0.33,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/j9BdMl8xlqkfeIXWqQuvd1aCflgie8NDtmxdR27h.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "JjpIlsRZpia7KP0tvkv0xyV7BmFyBMsSp16G3XVu.svga",
-                      "path":  "store/entry/JjpIlsRZpia7KP0tvkv0xyV7BmFyBMsSp16G3XVu.svga",
-                      "sizeMB":  0.37,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/JjpIlsRZpia7KP0tvkv0xyV7BmFyBMsSp16G3XVu.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "k4aXo4uBzfCsbp9tOfF3bSjjQmNqTzTo5Hr4coqi.svga",
-                      "path":  "store/entry/k4aXo4uBzfCsbp9tOfF3bSjjQmNqTzTo5Hr4coqi.svga",
-                      "sizeMB":  0.79,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/k4aXo4uBzfCsbp9tOfF3bSjjQmNqTzTo5Hr4coqi.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "KDnBc1KE3bdTxU9FgGxpHPxCabaIhcsqNMdG415F.svga",
-                      "path":  "store/entry/KDnBc1KE3bdTxU9FgGxpHPxCabaIhcsqNMdG415F.svga",
-                      "sizeMB":  0.41,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/KDnBc1KE3bdTxU9FgGxpHPxCabaIhcsqNMdG415F.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "keGYb6bJUFGohB3a26JR27Zws5OHyk5fnnwhbi3z.svga",
-                      "path":  "store/entry/keGYb6bJUFGohB3a26JR27Zws5OHyk5fnnwhbi3z.svga",
-                      "sizeMB":  0.55,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/keGYb6bJUFGohB3a26JR27Zws5OHyk5fnnwhbi3z.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "KOO2A1r8XkKUhWHco8yffOuU1QDR1rkfiNb0tFI6.svga",
-                      "path":  "store/entry/KOO2A1r8XkKUhWHco8yffOuU1QDR1rkfiNb0tFI6.svga",
-                      "sizeMB":  0.29,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/KOO2A1r8XkKUhWHco8yffOuU1QDR1rkfiNb0tFI6.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "kp1xf8Y0nPVKMDrimdB3iJf2P3Bl4TkqrCmDb69j.svga",
-                      "path":  "store/entry/kp1xf8Y0nPVKMDrimdB3iJf2P3Bl4TkqrCmDb69j.svga",
-                      "sizeMB":  0.65,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/kp1xf8Y0nPVKMDrimdB3iJf2P3Bl4TkqrCmDb69j.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "KydWbHgyCXbw1uWgb7Kzg968l2GcSNNu9z3PUrgh.svga",
-                      "path":  "store/entry/KydWbHgyCXbw1uWgb7Kzg968l2GcSNNu9z3PUrgh.svga",
-                      "sizeMB":  0.59,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/KydWbHgyCXbw1uWgb7Kzg968l2GcSNNu9z3PUrgh.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "L4YN3w98jTJrflf6mYX7AtPv04zBO0DBoQq2WvBi.svga",
-                      "path":  "store/entry/L4YN3w98jTJrflf6mYX7AtPv04zBO0DBoQq2WvBi.svga",
-                      "sizeMB":  0.19,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/L4YN3w98jTJrflf6mYX7AtPv04zBO0DBoQq2WvBi.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "lI1RoUAhQyoZ6gCJBE31A2DYwZbhUgNWorNYoa3g.svga",
-                      "path":  "store/entry/lI1RoUAhQyoZ6gCJBE31A2DYwZbhUgNWorNYoa3g.svga",
-                      "sizeMB":  0.64,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/lI1RoUAhQyoZ6gCJBE31A2DYwZbhUgNWorNYoa3g.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "LytNszMN9XVVFYmBMsXYl0MdQmkeGVpNOeCacPEm.svga",
-                      "path":  "store/entry/LytNszMN9XVVFYmBMsXYl0MdQmkeGVpNOeCacPEm.svga",
-                      "sizeMB":  1.05,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/LytNszMN9XVVFYmBMsXYl0MdQmkeGVpNOeCacPEm.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "mITHFFZXCLXXR7jygZca3Tl5wIcFyZsA55pABeT6.svga",
-                      "path":  "store/entry/mITHFFZXCLXXR7jygZca3Tl5wIcFyZsA55pABeT6.svga",
-                      "sizeMB":  6.24,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/mITHFFZXCLXXR7jygZca3Tl5wIcFyZsA55pABeT6.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "myEkHEJVbH7P9V7WPa5qmIHsHMiPmYxOv6p3qHUF.svga",
-                      "path":  "store/entry/myEkHEJVbH7P9V7WPa5qmIHsHMiPmYxOv6p3qHUF.svga",
-                      "sizeMB":  0.14,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/myEkHEJVbH7P9V7WPa5qmIHsHMiPmYxOv6p3qHUF.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "MYNMvDgfDH1C5srbSjEmKlOybhVZyFpQ4vWThaJ3.svga",
-                      "path":  "store/entry/MYNMvDgfDH1C5srbSjEmKlOybhVZyFpQ4vWThaJ3.svga",
-                      "sizeMB":  0.31,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/MYNMvDgfDH1C5srbSjEmKlOybhVZyFpQ4vWThaJ3.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "o1eqCQ9Z54XtFROXBFiql9jNPZN9dyXE2I5umytk.svga",
-                      "path":  "store/entry/o1eqCQ9Z54XtFROXBFiql9jNPZN9dyXE2I5umytk.svga",
-                      "sizeMB":  0.22,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/o1eqCQ9Z54XtFROXBFiql9jNPZN9dyXE2I5umytk.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "o1GenWbSBs7gxkgcznrNIgJegwCQ1jhdppOCLD7w.svga",
-                      "path":  "store/entry/o1GenWbSBs7gxkgcznrNIgJegwCQ1jhdppOCLD7w.svga",
-                      "sizeMB":  0.48,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/o1GenWbSBs7gxkgcznrNIgJegwCQ1jhdppOCLD7w.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "oWl5jcGVUnLqOfZ4Hgass7bdobfHWTw92YPQNkIg.svga",
-                      "path":  "store/entry/oWl5jcGVUnLqOfZ4Hgass7bdobfHWTw92YPQNkIg.svga",
-                      "sizeMB":  0.44,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/oWl5jcGVUnLqOfZ4Hgass7bdobfHWTw92YPQNkIg.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "pd98VegMVXJdXp2pDdcKHeEWPgNHNBKf2EjsV9kg.svga",
-                      "path":  "store/entry/pd98VegMVXJdXp2pDdcKHeEWPgNHNBKf2EjsV9kg.svga",
-                      "sizeMB":  0.42,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/pd98VegMVXJdXp2pDdcKHeEWPgNHNBKf2EjsV9kg.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "PHj7kCCljtrsqXZ8gaxELngt0CpVC5sOXB8WCfsD.svga",
-                      "path":  "store/entry/PHj7kCCljtrsqXZ8gaxELngt0CpVC5sOXB8WCfsD.svga",
-                      "sizeMB":  0.29,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/PHj7kCCljtrsqXZ8gaxELngt0CpVC5sOXB8WCfsD.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "PP0B2qPouusuXMQx6rMoQwiYAz2ZmP6LLXTeTJSm.svga",
-                      "path":  "store/entry/PP0B2qPouusuXMQx6rMoQwiYAz2ZmP6LLXTeTJSm.svga",
-                      "sizeMB":  0.41,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/PP0B2qPouusuXMQx6rMoQwiYAz2ZmP6LLXTeTJSm.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "ppUdf82tGNvRSB6UMyPfZ2x6XLWgawmNeGc5Xfjd.svga",
-                      "path":  "store/entry/ppUdf82tGNvRSB6UMyPfZ2x6XLWgawmNeGc5Xfjd.svga",
-                      "sizeMB":  0.08,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/ppUdf82tGNvRSB6UMyPfZ2x6XLWgawmNeGc5Xfjd.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "qEYxRrySK4J7IgXmbOqRpvGdfqtwsriTdPjiZ566.svga",
-                      "path":  "store/entry/qEYxRrySK4J7IgXmbOqRpvGdfqtwsriTdPjiZ566.svga",
-                      "sizeMB":  0.49,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/qEYxRrySK4J7IgXmbOqRpvGdfqtwsriTdPjiZ566.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "QGISxf0004ZyyB55yljWfmElFNBKPJWxT6rEcEFD.svga",
-                      "path":  "store/entry/QGISxf0004ZyyB55yljWfmElFNBKPJWxT6rEcEFD.svga",
-                      "sizeMB":  0.97,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/QGISxf0004ZyyB55yljWfmElFNBKPJWxT6rEcEFD.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "Qw3yKWQOdIZ5GilQ0FM8Y2CVQ3ivMxGStx1frpis.svga",
-                      "path":  "store/entry/Qw3yKWQOdIZ5GilQ0FM8Y2CVQ3ivMxGStx1frpis.svga",
-                      "sizeMB":  0.55,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/Qw3yKWQOdIZ5GilQ0FM8Y2CVQ3ivMxGStx1frpis.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "RcjGVaDHG6V1Dv6Zk8rq6z721BekXYOKIKkpu3SA.svga",
-                      "path":  "store/entry/RcjGVaDHG6V1Dv6Zk8rq6z721BekXYOKIKkpu3SA.svga",
-                      "sizeMB":  0.81,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/RcjGVaDHG6V1Dv6Zk8rq6z721BekXYOKIKkpu3SA.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "RrqevwYm1doucMUYt3dJ12DGzv56lno38rmNsEfn.svga",
-                      "path":  "store/entry/RrqevwYm1doucMUYt3dJ12DGzv56lno38rmNsEfn.svga",
-                      "sizeMB":  0.98,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/RrqevwYm1doucMUYt3dJ12DGzv56lno38rmNsEfn.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "S9YJJPdLpPgahqbHwc31S1J4FtDOlue9qLreDsgr.svga",
-                      "path":  "store/entry/S9YJJPdLpPgahqbHwc31S1J4FtDOlue9qLreDsgr.svga",
-                      "sizeMB":  0.99,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/S9YJJPdLpPgahqbHwc31S1J4FtDOlue9qLreDsgr.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "sEHZpCei5eCencjgHffzIrMSfVxfsiF8EehNTVIB.svga",
-                      "path":  "store/entry/sEHZpCei5eCencjgHffzIrMSfVxfsiF8EehNTVIB.svga",
-                      "sizeMB":  0.61,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/sEHZpCei5eCencjgHffzIrMSfVxfsiF8EehNTVIB.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "Sfmz9SeGWZohfopDHBIiYIFpXryWBDWZlKuI1PUi.svga",
-                      "path":  "store/entry/Sfmz9SeGWZohfopDHBIiYIFpXryWBDWZlKuI1PUi.svga",
-                      "sizeMB":  0.43,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/Sfmz9SeGWZohfopDHBIiYIFpXryWBDWZlKuI1PUi.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "svyFoFhIHtjsjcs84smpjsB1HzLcxxE8RzfLw1pR.svga",
-                      "path":  "store/entry/svyFoFhIHtjsjcs84smpjsB1HzLcxxE8RzfLw1pR.svga",
-                      "sizeMB":  0.38,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/svyFoFhIHtjsjcs84smpjsB1HzLcxxE8RzfLw1pR.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "tbS4yyGRGylvCpCJLqJW4uWRvWIKtPn0WH0DCyTm.svga",
-                      "path":  "store/entry/tbS4yyGRGylvCpCJLqJW4uWRvWIKtPn0WH0DCyTm.svga",
+                      "name":  "beach_road_55.svga",
+                      "path":  "store/entry/beach_road_55.svga",
                       "sizeMB":  0.1,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/tbS4yyGRGylvCpCJLqJW4uWRvWIKtPn0WH0DCyTm.svga",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/beach_road_55.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
                   {
-                      "name":  "TFaSnV64jvpmoMGlXsNF1RRqsbZ3ZYtCu1sXjwoR.svga",
-                      "path":  "store/entry/TFaSnV64jvpmoMGlXsNF1RRqsbZ3ZYtCu1sXjwoR.svga",
-                      "sizeMB":  0.34,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/TFaSnV64jvpmoMGlXsNF1RRqsbZ3ZYtCu1sXjwoR.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "ttlGeQX3JK7dJtnoem56VhuN2JUiF4hqDSurR0kM.pag",
-                      "path":  "store/entry/ttlGeQX3JK7dJtnoem56VhuN2JUiF4hqDSurR0kM.pag",
-                      "sizeMB":  0.86,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/ttlGeQX3JK7dJtnoem56VhuN2JUiF4hqDSurR0kM.pag",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "TwLOWqtiR2eZQ6c3tzfA4tfSIHRWwxksbf7qm96C.svga",
-                      "path":  "store/entry/TwLOWqtiR2eZQ6c3tzfA4tfSIHRWwxksbf7qm96C.svga",
-                      "sizeMB":  0.33,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/TwLOWqtiR2eZQ6c3tzfA4tfSIHRWwxksbf7qm96C.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "uh9J4JtLpTVn3j06tAEHIaQH2sCF5uPusUFz4YEd.svga",
-                      "path":  "store/entry/uh9J4JtLpTVn3j06tAEHIaQH2sCF5uPusUFz4YEd.svga",
-                      "sizeMB":  0.23,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/uh9J4JtLpTVn3j06tAEHIaQH2sCF5uPusUFz4YEd.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "uuHcb7oBwACQzVq3qepXDXileMnj8QiqcNiz4VBL.svga",
-                      "path":  "store/entry/uuHcb7oBwACQzVq3qepXDXileMnj8QiqcNiz4VBL.svga",
+                      "name":  "bike_parade.svga",
+                      "path":  "store/entry/bike_parade.svga",
                       "sizeMB":  0.42,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/uuHcb7oBwACQzVq3qepXDXileMnj8QiqcNiz4VBL.svga",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/bike_parade.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
                   {
-                      "name":  "V184PugosZxXPmO3nD0iG9HmgTqEQegAveFrSqig.svga",
-                      "path":  "store/entry/V184PugosZxXPmO3nD0iG9HmgTqEQegAveFrSqig.svga",
-                      "sizeMB":  0.34,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/V184PugosZxXPmO3nD0iG9HmgTqEQegAveFrSqig.svga",
+                      "name":  "blue_beam_car_44.svga",
+                      "path":  "store/entry/blue_beam_car_44.svga",
+                      "sizeMB":  0.41,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/blue_beam_car_44.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
                   {
-                      "name":  "VTsAPSNUTSHRWBC39Je0p5S8xI08f1CLJE1caMif.pag",
-                      "path":  "store/entry/VTsAPSNUTSHRWBC39Je0p5S8xI08f1CLJE1caMif.pag",
-                      "sizeMB":  0.54,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/VTsAPSNUTSHRWBC39Je0p5S8xI08f1CLJE1caMif.pag",
+                      "name":  "blue_bike.svga",
+                      "path":  "store/entry/blue_bike.svga",
+                      "sizeMB":  0.22,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/blue_bike.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
                   {
-                      "name":  "Vz0ryqV1hhyOsc16G1YDkYOVhPBp7yfMnJr4KAkG.svga",
-                      "path":  "store/entry/Vz0ryqV1hhyOsc16G1YDkYOVhPBp7yfMnJr4KAkG.svga",
-                      "sizeMB":  0.11,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/Vz0ryqV1hhyOsc16G1YDkYOVhPBp7yfMnJr4KAkG.svga",
+                      "name":  "blue_car_light_15.svga",
+                      "path":  "store/entry/blue_car_light_15.svga",
+                      "sizeMB":  0.29,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/blue_car_light_15.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
                   {
-                      "name":  "w2oAPcRMosK5JBP6yApQDzYHnqCcWIFLZ7GpIaHw.svga",
-                      "path":  "store/entry/w2oAPcRMosK5JBP6yApQDzYHnqCcWIFLZ7GpIaHw.svga",
-                      "sizeMB":  0.42,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/w2oAPcRMosK5JBP6yApQDzYHnqCcWIFLZ7GpIaHw.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "Webeg1g1uKE5rWyMD7LYsUENwz2tACcZHfVPMg0v.svga",
-                      "path":  "store/entry/Webeg1g1uKE5rWyMD7LYsUENwz2tACcZHfVPMg0v.svga",
-                      "sizeMB":  0.28,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/Webeg1g1uKE5rWyMD7LYsUENwz2tACcZHfVPMg0v.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "wT0wX4kYJ6n2SCKgtBZqhU5FShWQgUZtd8alY9xs.svga",
-                      "path":  "store/entry/wT0wX4kYJ6n2SCKgtBZqhU5FShWQgUZtd8alY9xs.svga",
-                      "sizeMB":  0.62,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/wT0wX4kYJ6n2SCKgtBZqhU5FShWQgUZtd8alY9xs.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "xH2BnMTnngLZurSC23F5j7c6ukIg6FrfLdE2oxWV.svga",
-                      "path":  "store/entry/xH2BnMTnngLZurSC23F5j7c6ukIg6FrfLdE2oxWV.svga",
-                      "sizeMB":  0.44,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/xH2BnMTnngLZurSC23F5j7c6ukIg6FrfLdE2oxWV.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "Y75qq5p44iR3smaKMQiBPeayGhSWWOdRtStFitQi.svga",
-                      "path":  "store/entry/Y75qq5p44iR3smaKMQiBPeayGhSWWOdRtStFitQi.svga",
-                      "sizeMB":  0.27,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/Y75qq5p44iR3smaKMQiBPeayGhSWWOdRtStFitQi.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "YQ0eDvLbO5HIDI6dJckMFD6vmqaKQmUHiCvCGBeU.svga",
-                      "path":  "store/entry/YQ0eDvLbO5HIDI6dJckMFD6vmqaKQmUHiCvCGBeU.svga",
-                      "sizeMB":  0.33,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/YQ0eDvLbO5HIDI6dJckMFD6vmqaKQmUHiCvCGBeU.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "yVltQixVNj6aKl3OTE2hV1jkAi5A3gPCRN7VsIqI.svga",
-                      "path":  "store/entry/yVltQixVNj6aKl3OTE2hV1jkAi5A3gPCRN7VsIqI.svga",
-                      "sizeMB":  0.14,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/yVltQixVNj6aKl3OTE2hV1jkAi5A3gPCRN7VsIqI.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "YZiJOjm8DMtLtBrdjOxENlZ71yUiY8IF6d7P5ITV.svga",
-                      "path":  "store/entry/YZiJOjm8DMtLtBrdjOxENlZ71yUiY8IF6d7P5ITV.svga",
-                      "sizeMB":  0.66,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/YZiJOjm8DMtLtBrdjOxENlZ71yUiY8IF6d7P5ITV.svga",
-                      "fallback":  null,
-                      "oversize":  false
-                  },
-                  {
-                      "name":  "ZD6RGSJoGe8RJAtNoDGqG9HaBqssA4EJNmatFfrW.svga",
-                      "path":  "store/entry/ZD6RGSJoGe8RJAtNoDGqG9HaBqssA4EJNmatFfrW.svga",
+                      "name":  "blue_city_car_05.svga",
+                      "path":  "store/entry/blue_city_car_05.svga",
                       "sizeMB":  0.3,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/ZD6RGSJoGe8RJAtNoDGqG9HaBqssA4EJNmatFfrW.svga",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/blue_city_car_05.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
                   {
-                      "name":  "zEd7RMG5q256tOdY5k3KjOaBF2FlZPbSfqKYKDXV.svga",
-                      "path":  "store/entry/zEd7RMG5q256tOdY5k3KjOaBF2FlZPbSfqKYKDXV.svga",
+                      "name":  "blue_crystal_road_69.svga",
+                      "path":  "store/entry/blue_crystal_road_69.svga",
+                      "sizeMB":  0.33,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/blue_crystal_road_69.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "blue_dragon_14.svga",
+                      "path":  "store/entry/blue_dragon_14.svga",
+                      "sizeMB":  1.56,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/blue_dragon_14.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "blue_dragon_sky_27.svga",
+                      "path":  "store/entry/blue_dragon_sky_27.svga",
+                      "sizeMB":  0.79,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/blue_dragon_sky_27.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "blue_fighter_jet_23.svga",
+                      "path":  "store/entry/blue_fighter_jet_23.svga",
+                      "sizeMB":  3.78,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/blue_fighter_jet_23.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "blue_light_tunnel_13.svga",
+                      "path":  "store/entry/blue_light_tunnel_13.svga",
+                      "sizeMB":  0.62,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/blue_light_tunnel_13.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "blue_neon_bike_06.svga",
+                      "path":  "store/entry/blue_neon_bike_06.svga",
+                      "sizeMB":  0.34,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/blue_neon_bike_06.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "blue_speed_jet_25.svga",
+                      "path":  "store/entry/blue_speed_jet_25.svga",
+                      "sizeMB":  0.33,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/blue_speed_jet_25.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "colorful_car_52.svga",
+                      "path":  "store/entry/colorful_car_52.svga",
+                      "sizeMB":  0.61,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/colorful_car_52.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "colorful_scene_40.svga",
+                      "path":  "store/entry/colorful_scene_40.svga",
+                      "sizeMB":  0.48,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/colorful_scene_40.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "cyan_cloud_66.svga",
+                      "path":  "store/entry/cyan_cloud_66.svga",
+                      "sizeMB":  0.62,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/cyan_cloud_66.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "dark_blue_45.svga",
+                      "path":  "store/entry/dark_blue_45.svga",
+                      "sizeMB":  0.08,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/dark_blue_45.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "dark_car.svga",
+                      "path":  "store/entry/dark_car.svga",
+                      "sizeMB":  0.23,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/dark_car.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "dark_night_34.svga",
+                      "path":  "store/entry/dark_night_34.svga",
+                      "sizeMB":  0.64,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/dark_night_34.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "dark_tree_stars_65.svga",
+                      "path":  "store/entry/dark_tree_stars_65.svga",
+                      "sizeMB":  0.28,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/dark_tree_stars_65.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "earth_space_whale_64.svga",
+                      "path":  "store/entry/earth_space_whale_64.svga",
+                      "sizeMB":  0.42,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/earth_space_whale_64.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "gold_sparkle_35.svga",
+                      "path":  "store/entry/gold_sparkle_35.svga",
+                      "sizeMB":  1.05,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/gold_sparkle_35.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "golden_car_fire_72.svga",
+                      "path":  "store/entry/golden_car_fire_72.svga",
+                      "sizeMB":  0.3,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/golden_car_fire_72.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "golden_coin_21.svga",
+                      "path":  "store/entry/golden_coin_21.svga",
+                      "sizeMB":  0.23,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/golden_coin_21.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "golden_dragon_carpet_07.svga",
+                      "path":  "store/entry/golden_dragon_carpet_07.svga",
+                      "sizeMB":  0.55,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/golden_dragon_carpet_07.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "golden_feathers_68.svga",
+                      "path":  "store/entry/golden_feathers_68.svga",
+                      "sizeMB":  0.27,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/golden_feathers_68.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "golden_luxury_car_38.svga",
+                      "path":  "store/entry/golden_luxury_car_38.svga",
                       "sizeMB":  0.31,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/zEd7RMG5q256tOdY5k3KjOaBF2FlZPbSfqKYKDXV.svga",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/golden_luxury_car_38.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "golden_pickup_30.svga",
+                      "path":  "store/entry/golden_pickup_30.svga",
+                      "sizeMB":  0.29,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/golden_pickup_30.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "golden_rain.svga",
+                      "path":  "store/entry/golden_rain.svga",
+                      "sizeMB":  13.68,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/golden_rain.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "golden_sparks_31.svga",
+                      "path":  "store/entry/golden_sparks_31.svga",
+                      "sizeMB":  0.65,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/golden_sparks_31.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "golden_tree_18.svga",
+                      "path":  "store/entry/golden_tree_18.svga",
+                      "sizeMB":  0.26,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/golden_tree_18.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "golden_wings_car_73.svga",
+                      "path":  "store/entry/golden_wings_car_73.svga",
+                      "sizeMB":  0.31,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/golden_wings_car_73.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "green_arrow_car_24.svga",
+                      "path":  "store/entry/green_arrow_car_24.svga",
+                      "sizeMB":  0.3,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/green_arrow_car_24.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "grey_splash_61.svga",
+                      "path":  "store/entry/grey_splash_61.svga",
+                      "sizeMB":  0.34,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/grey_splash_61.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "hand_car_scene_54.svga",
+                      "path":  "store/entry/hand_car_scene_54.svga",
+                      "sizeMB":  0.38,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/hand_car_scene_54.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "ice_mountain_17.svga",
+                      "path":  "store/entry/ice_mountain_17.svga",
+                      "sizeMB":  5.29,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/ice_mountain_17.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "ice_road_car_26.svga",
+                      "path":  "store/entry/ice_road_car_26.svga",
+                      "sizeMB":  0.37,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/ice_road_car_26.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "ink_dragon_43.svga",
+                      "path":  "store/entry/ink_dragon_43.svga",
+                      "sizeMB":  0.29,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/ink_dragon_43.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "magic_circle_22.svga",
+                      "path":  "store/entry/magic_circle_22.svga",
+                      "sizeMB":  0.6,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/magic_circle_22.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "moon_hearts_70.svga",
+                      "path":  "store/entry/moon_hearts_70.svga",
+                      "sizeMB":  0.14,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/moon_hearts_70.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "neon_car_19.svga",
+                      "path":  "store/entry/neon_car_19.svga",
+                      "sizeMB":  0.2,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/neon_car_19.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "neon_city_gate_12.svga",
+                      "path":  "store/entry/neon_city_gate_12.svga",
+                      "sizeMB":  0.3,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/neon_city_gate_12.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "orange_car_47.svga",
+                      "path":  "store/entry/orange_car_47.svga",
+                      "sizeMB":  0.97,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/orange_car_47.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "orange_fire_71.svga",
+                      "path":  "store/entry/orange_fire_71.svga",
+                      "sizeMB":  0.66,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/orange_fire_71.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "orange_portal_hero_08.svga",
+                      "path":  "store/entry/orange_portal_hero_08.svga",
+                      "sizeMB":  5.11,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/orange_portal_hero_08.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "orange_road_car_03.svga",
+                      "path":  "store/entry/orange_road_car_03.svga",
+                      "sizeMB":  0.68,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/orange_road_car_03.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "pag_entry_01.pag",
+                      "path":  "store/entry/pag_entry_01.pag",
+                      "sizeMB":  0.86,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/pag_entry_01.pag",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "pag_entry_02.pag",
+                      "path":  "store/entry/pag_entry_02.pag",
+                      "sizeMB":  0.54,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/pag_entry_02.pag",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "pink_car_road_09.svga",
+                      "path":  "store/entry/pink_car_road_09.svga",
+                      "sizeMB":  0.28,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/pink_car_road_09.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "pink_heart_carriage_28.svga",
+                      "path":  "store/entry/pink_heart_carriage_28.svga",
+                      "sizeMB":  0.41,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/pink_heart_carriage_28.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "pink_heart_wings_32.svga",
+                      "path":  "store/entry/pink_heart_wings_32.svga",
+                      "sizeMB":  0.59,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/pink_heart_wings_32.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "pink_hearts_diamonds_56.svga",
+                      "path":  "store/entry/pink_hearts_diamonds_56.svga",
+                      "sizeMB":  0.34,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/pink_hearts_diamonds_56.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "pink_hearts_diamonds_58.svga",
+                      "path":  "store/entry/pink_hearts_diamonds_58.svga",
+                      "sizeMB":  0.33,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/pink_hearts_diamonds_58.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "pink_sport_car_48.svga",
+                      "path":  "store/entry/pink_sport_car_48.svga",
+                      "sizeMB":  0.55,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/pink_sport_car_48.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "pink_stage_car_49.svga",
+                      "path":  "store/entry/pink_stage_car_49.svga",
+                      "sizeMB":  0.81,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/pink_stage_car_49.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "pink_wings_stage.svga",
+                      "path":  "store/entry/pink_wings_stage.svga",
+                      "sizeMB":  0.42,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/pink_wings_stage.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "pink_wings_stage_41.svga",
+                      "path":  "store/entry/pink_wings_stage_41.svga",
+                      "sizeMB":  0.44,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/pink_wings_stage_41.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "pink_wings_stage_42.svga",
+                      "path":  "store/entry/pink_wings_stage_42.svga",
+                      "sizeMB":  0.42,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/pink_wings_stage_42.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "pink_wings_stage_60.svga",
+                      "path":  "store/entry/pink_wings_stage_60.svga",
+                      "sizeMB":  0.42,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/pink_wings_stage_60.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "purple_jet_50.svga",
+                      "path":  "store/entry/purple_jet_50.svga",
+                      "sizeMB":  0.98,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/purple_jet_50.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "purple_neon_car_39.svga",
+                      "path":  "store/entry/purple_neon_car_39.svga",
+                      "sizeMB":  0.22,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/purple_neon_car_39.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "purple_portal_hero_51.svga",
+                      "path":  "store/entry/purple_portal_hero_51.svga",
+                      "sizeMB":  0.99,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/purple_portal_hero_51.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "purple_tunnel_11.svga",
+                      "path":  "store/entry/purple_tunnel_11.svga",
+                      "sizeMB":  0.54,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/purple_tunnel_11.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "rainbow_unicorn.svga",
+                      "path":  "store/entry/rainbow_unicorn.svga",
+                      "sizeMB":  0.36,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/rainbow_unicorn.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "red_blue_car_entry.svga",
+                      "path":  "store/entry/red_blue_car_entry.svga",
+                      "sizeMB":  4.27,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/red_blue_car_entry.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "red_carpet_stage_02.svga",
+                      "path":  "store/entry/red_carpet_stage_02.svga",
+                      "sizeMB":  0.41,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/red_carpet_stage_02.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "red_carpet_stage_53.svga",
+                      "path":  "store/entry/red_carpet_stage_53.svga",
+                      "sizeMB":  0.43,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/red_carpet_stage_53.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "red_speed_car.svga",
+                      "path":  "store/entry/red_speed_car.svga",
+                      "sizeMB":  0.34,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/red_speed_car.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "red_sports_car_33.svga",
+                      "path":  "store/entry/red_sports_car_33.svga",
+                      "sizeMB":  0.19,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/red_sports_car_33.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "red_white_plane_04.svga",
+                      "path":  "store/entry/red_white_plane_04.svga",
+                      "sizeMB":  0.71,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/red_white_plane_04.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "royal_heart_stage.svga",
+                      "path":  "store/entry/royal_heart_stage.svga",
+                      "sizeMB":  0.31,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/royal_heart_stage.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "silver_sports_car_10.svga",
+                      "path":  "store/entry/silver_sports_car_10.svga",
+                      "sizeMB":  0.15,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/silver_sports_car_10.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "space_earth_moon_20.svga",
+                      "path":  "store/entry/space_earth_moon_20.svga",
+                      "sizeMB":  0.96,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/space_earth_moon_20.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "welcome_tropical_29.svga",
+                      "path":  "store/entry/welcome_tropical_29.svga",
+                      "sizeMB":  0.55,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/welcome_tropical_29.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "white_car_blue_light_67.svga",
+                      "path":  "store/entry/white_car_blue_light_67.svga",
+                      "sizeMB":  0.44,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/white_car_blue_light_67.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "white_cars_36.svga",
+                      "path":  "store/entry/white_cars_36.svga",
+                      "sizeMB":  6.24,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/white_cars_36.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "white_cars_37.svga",
+                      "path":  "store/entry/white_cars_37.svga",
+                      "sizeMB":  0.14,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/white_cars_37.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "white_castle_car_16.svga",
+                      "path":  "store/entry/white_castle_car_16.svga",
+                      "sizeMB":  0.35,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/white_castle_car_16.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "white_feather_63.svga",
+                      "path":  "store/entry/white_feather_63.svga",
+                      "sizeMB":  0.11,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/white_feather_63.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "white_gold_stage_01.svga",
+                      "path":  "store/entry/white_gold_stage_01.svga",
+                      "sizeMB":  0.26,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/white_gold_stage_01.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "white_horse_46.svga",
+                      "path":  "store/entry/white_horse_46.svga",
+                      "sizeMB":  0.49,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/white_horse_46.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "white_peacock.svga",
+                      "path":  "store/entry/white_peacock.svga",
+                      "sizeMB":  0.35,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/white_peacock.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "white_yellow_car_59.svga",
+                      "path":  "store/entry/white_yellow_car_59.svga",
+                      "sizeMB":  0.23,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/white_yellow_car_59.svga",
                       "fallback":  null,
                       "oversize":  false
                   },
