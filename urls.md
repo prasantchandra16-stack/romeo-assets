@@ -2,7 +2,7 @@
 
 Base: `https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/`
 
-Total: **591 files / 351.6 MB**
+Total: **664 files / 403.8 MB**
 
 > ⚠️ 4 files 20 MB se bade hain — jsDelivr inhe serve nahi karega. Neeche unke saamne `raw.githubusercontent.com` ka URL diya hai (`urls.json` me `fallback` field); `RomoCdn` khud ye switch karta hai.
 
@@ -142,7 +142,7 @@ Total: **591 files / 351.6 MB**
 |---|---:|---|
 | `room_wallpaper/room_fix_image/43103758b49203f96820458bf95cb2c6.jpg` | 0.03 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/room_wallpaper/room_fix_image/43103758b49203f96820458bf95cb2c6.jpg |
 
-## store  (77 files)
+## store  (150 files)
 
 | File | MB | URL |
 |---|---:|---|
@@ -156,6 +156,79 @@ Total: **591 files / 351.6 MB**
 | `store/entry/6JjUtZck2wHTQQ17w7Mhsl7mpPacm2u3XLCGNIoW.svga` | 0.42 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/6JjUtZck2wHTQQ17w7Mhsl7mpPacm2u3XLCGNIoW.svga |
 | `store/entry/6vRIl4qDA9QQ2jHUbKSKBqSkvCnzGPulTs31SrEq.svga` | 0.35 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/6vRIl4qDA9QQ2jHUbKSKBqSkvCnzGPulTs31SrEq.svga |
 | `store/entry/8LA58wrBJvEDLtzKYRsY3trCz7U8p0H6hbbdwAkt.svga` | 13.68 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/8LA58wrBJvEDLtzKYRsY3trCz7U8p0H6hbbdwAkt.svga |
+| `store/entry/9HJRpCSTMZ8w9WE9qTpJvQJQALyQsOFR0FR5ZdFc.svga` | 0.26 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/9HJRpCSTMZ8w9WE9qTpJvQJQALyQsOFR0FR5ZdFc.svga |
+| `store/entry/9jxD5d1i0GdUW2O9VZocHqh2SvSHzMlwxa0yf7KC.svga` | 0.41 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/9jxD5d1i0GdUW2O9VZocHqh2SvSHzMlwxa0yf7KC.svga |
+| `store/entry/a5kozujh4D6YNXSLPwyNXCBWVGcpxVKHuzDL99r7.svga` | 0.68 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/a5kozujh4D6YNXSLPwyNXCBWVGcpxVKHuzDL99r7.svga |
+| `store/entry/AMbfVz0wvl3NEeERLvp0Gdf6ZtKdcezc3dtoOdNQ.svga` | 0.71 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/AMbfVz0wvl3NEeERLvp0Gdf6ZtKdcezc3dtoOdNQ.svga |
+| `store/entry/b3YMi7O5IEHKPa5ZlbWG6wjrBNbty5qgJ44ZY3bY.svga` | 0.3 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/b3YMi7O5IEHKPa5ZlbWG6wjrBNbty5qgJ44ZY3bY.svga |
+| `store/entry/BcIjDPKnjnKXWwuI62wYe3LRjcWyqke9TWgwIt38.svga` | 0.34 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/BcIjDPKnjnKXWwuI62wYe3LRjcWyqke9TWgwIt38.svga |
+| `store/entry/Bu43boBP3xoI4YxwcHPH4vjvVuuPcCDpN5XZJYXh.svga` | 0.55 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/Bu43boBP3xoI4YxwcHPH4vjvVuuPcCDpN5XZJYXh.svga |
+| `store/entry/c2tt1if11I0FGMAcPCfOWZMWo8nHHZg6Bx5qxox4.svga` | 5.11 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/c2tt1if11I0FGMAcPCfOWZMWo8nHHZg6Bx5qxox4.svga |
+| `store/entry/CRgHqUFkLiVcBiecPNdTwbbS8hN0qZJaD8IUmDS0.svga` | 0.28 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/CRgHqUFkLiVcBiecPNdTwbbS8hN0qZJaD8IUmDS0.svga |
+| `store/entry/CuoIm39GEeANQM0VW4hlHGczgc5wbPCluueim59H.svga` | 0.15 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/CuoIm39GEeANQM0VW4hlHGczgc5wbPCluueim59H.svga |
+| `store/entry/dXZY6MS6UiITE72KZgSHYZB4rxMcoEz3x9owJbGh.svga` | 0.54 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/dXZY6MS6UiITE72KZgSHYZB4rxMcoEz3x9owJbGh.svga |
+| `store/entry/DyDNx1o9b7UHLGXEazlOCsaTNTMleK79A4nihcrL.svga` | 0.3 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/DyDNx1o9b7UHLGXEazlOCsaTNTMleK79A4nihcrL.svga |
+| `store/entry/eGyDtjz3oYJjASYSoEusk46wbgylToqjCKEJHN0e.svga` | 0.62 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/eGyDtjz3oYJjASYSoEusk46wbgylToqjCKEJHN0e.svga |
+| `store/entry/eiutItrn6MT2lai8Lu8r1EqzqEWef4wmTgAvw5d9.svga` | 1.56 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/eiutItrn6MT2lai8Lu8r1EqzqEWef4wmTgAvw5d9.svga |
+| `store/entry/EN4sM09rThp4E4i2caNNtVd3WE96tSDcXJmyMsYD.svga` | 0.29 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/EN4sM09rThp4E4i2caNNtVd3WE96tSDcXJmyMsYD.svga |
+| `store/entry/fIxv2v4zJ5qjqqJax2LUDreDzfD0wxfBZ7oGnnFJ.svga` | 0.35 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/fIxv2v4zJ5qjqqJax2LUDreDzfD0wxfBZ7oGnnFJ.svga |
+| `store/entry/FwrjiB0dUENctwyAa5GzxJolD4q8kUzfDA8OymRj.svga` | 5.29 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/FwrjiB0dUENctwyAa5GzxJolD4q8kUzfDA8OymRj.svga |
+| `store/entry/guO37sl5xiZjTw2rm55m2yK7McvpS5bDhLE5Rj5g.svga` | 0.26 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/guO37sl5xiZjTw2rm55m2yK7McvpS5bDhLE5Rj5g.svga |
+| `store/entry/i2EvPMgE57EYwoTT5YIaCZAW4ZekRAJJiW3Vikfy.svga` | 0.2 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/i2EvPMgE57EYwoTT5YIaCZAW4ZekRAJJiW3Vikfy.svga |
+| `store/entry/iAODXZS5fugWjiRZtEF2ifgASAwA5OavR7I1UmtZ.svga` | 0.96 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/iAODXZS5fugWjiRZtEF2ifgASAwA5OavR7I1UmtZ.svga |
+| `store/entry/iLa5fqGvmti08Kzo4gbhsEHXC6tdwKtIxVT1p5fC.svga` | 0.23 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/iLa5fqGvmti08Kzo4gbhsEHXC6tdwKtIxVT1p5fC.svga |
+| `store/entry/imRSXgO0hzDtiStztZKSbbjogdOqv79gAEy1wUY2.svga` | 0.6 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/imRSXgO0hzDtiStztZKSbbjogdOqv79gAEy1wUY2.svga |
+| `store/entry/ioe0LuCmooyoXHUth3klUez5JNDzkjiidonDThjO.svga` | 3.78 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/ioe0LuCmooyoXHUth3klUez5JNDzkjiidonDThjO.svga |
+| `store/entry/j1tQ8yGtGqzbyY3ZXNpEMifY5i0lXvRc9tGvsNv0.svga` | 0.3 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/j1tQ8yGtGqzbyY3ZXNpEMifY5i0lXvRc9tGvsNv0.svga |
+| `store/entry/j9BdMl8xlqkfeIXWqQuvd1aCflgie8NDtmxdR27h.svga` | 0.33 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/j9BdMl8xlqkfeIXWqQuvd1aCflgie8NDtmxdR27h.svga |
+| `store/entry/JjpIlsRZpia7KP0tvkv0xyV7BmFyBMsSp16G3XVu.svga` | 0.37 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/JjpIlsRZpia7KP0tvkv0xyV7BmFyBMsSp16G3XVu.svga |
+| `store/entry/k4aXo4uBzfCsbp9tOfF3bSjjQmNqTzTo5Hr4coqi.svga` | 0.79 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/k4aXo4uBzfCsbp9tOfF3bSjjQmNqTzTo5Hr4coqi.svga |
+| `store/entry/KDnBc1KE3bdTxU9FgGxpHPxCabaIhcsqNMdG415F.svga` | 0.41 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/KDnBc1KE3bdTxU9FgGxpHPxCabaIhcsqNMdG415F.svga |
+| `store/entry/keGYb6bJUFGohB3a26JR27Zws5OHyk5fnnwhbi3z.svga` | 0.55 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/keGYb6bJUFGohB3a26JR27Zws5OHyk5fnnwhbi3z.svga |
+| `store/entry/KOO2A1r8XkKUhWHco8yffOuU1QDR1rkfiNb0tFI6.svga` | 0.29 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/KOO2A1r8XkKUhWHco8yffOuU1QDR1rkfiNb0tFI6.svga |
+| `store/entry/kp1xf8Y0nPVKMDrimdB3iJf2P3Bl4TkqrCmDb69j.svga` | 0.65 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/kp1xf8Y0nPVKMDrimdB3iJf2P3Bl4TkqrCmDb69j.svga |
+| `store/entry/KydWbHgyCXbw1uWgb7Kzg968l2GcSNNu9z3PUrgh.svga` | 0.59 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/KydWbHgyCXbw1uWgb7Kzg968l2GcSNNu9z3PUrgh.svga |
+| `store/entry/L4YN3w98jTJrflf6mYX7AtPv04zBO0DBoQq2WvBi.svga` | 0.19 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/L4YN3w98jTJrflf6mYX7AtPv04zBO0DBoQq2WvBi.svga |
+| `store/entry/lI1RoUAhQyoZ6gCJBE31A2DYwZbhUgNWorNYoa3g.svga` | 0.64 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/lI1RoUAhQyoZ6gCJBE31A2DYwZbhUgNWorNYoa3g.svga |
+| `store/entry/LytNszMN9XVVFYmBMsXYl0MdQmkeGVpNOeCacPEm.svga` | 1.05 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/LytNszMN9XVVFYmBMsXYl0MdQmkeGVpNOeCacPEm.svga |
+| `store/entry/mITHFFZXCLXXR7jygZca3Tl5wIcFyZsA55pABeT6.svga` | 6.24 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/mITHFFZXCLXXR7jygZca3Tl5wIcFyZsA55pABeT6.svga |
+| `store/entry/myEkHEJVbH7P9V7WPa5qmIHsHMiPmYxOv6p3qHUF.svga` | 0.14 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/myEkHEJVbH7P9V7WPa5qmIHsHMiPmYxOv6p3qHUF.svga |
+| `store/entry/MYNMvDgfDH1C5srbSjEmKlOybhVZyFpQ4vWThaJ3.svga` | 0.31 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/MYNMvDgfDH1C5srbSjEmKlOybhVZyFpQ4vWThaJ3.svga |
+| `store/entry/o1eqCQ9Z54XtFROXBFiql9jNPZN9dyXE2I5umytk.svga` | 0.22 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/o1eqCQ9Z54XtFROXBFiql9jNPZN9dyXE2I5umytk.svga |
+| `store/entry/o1GenWbSBs7gxkgcznrNIgJegwCQ1jhdppOCLD7w.svga` | 0.48 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/o1GenWbSBs7gxkgcznrNIgJegwCQ1jhdppOCLD7w.svga |
+| `store/entry/oWl5jcGVUnLqOfZ4Hgass7bdobfHWTw92YPQNkIg.svga` | 0.44 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/oWl5jcGVUnLqOfZ4Hgass7bdobfHWTw92YPQNkIg.svga |
+| `store/entry/pd98VegMVXJdXp2pDdcKHeEWPgNHNBKf2EjsV9kg.svga` | 0.42 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/pd98VegMVXJdXp2pDdcKHeEWPgNHNBKf2EjsV9kg.svga |
+| `store/entry/PHj7kCCljtrsqXZ8gaxELngt0CpVC5sOXB8WCfsD.svga` | 0.29 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/PHj7kCCljtrsqXZ8gaxELngt0CpVC5sOXB8WCfsD.svga |
+| `store/entry/PP0B2qPouusuXMQx6rMoQwiYAz2ZmP6LLXTeTJSm.svga` | 0.41 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/PP0B2qPouusuXMQx6rMoQwiYAz2ZmP6LLXTeTJSm.svga |
+| `store/entry/ppUdf82tGNvRSB6UMyPfZ2x6XLWgawmNeGc5Xfjd.svga` | 0.08 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/ppUdf82tGNvRSB6UMyPfZ2x6XLWgawmNeGc5Xfjd.svga |
+| `store/entry/qEYxRrySK4J7IgXmbOqRpvGdfqtwsriTdPjiZ566.svga` | 0.49 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/qEYxRrySK4J7IgXmbOqRpvGdfqtwsriTdPjiZ566.svga |
+| `store/entry/QGISxf0004ZyyB55yljWfmElFNBKPJWxT6rEcEFD.svga` | 0.97 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/QGISxf0004ZyyB55yljWfmElFNBKPJWxT6rEcEFD.svga |
+| `store/entry/Qw3yKWQOdIZ5GilQ0FM8Y2CVQ3ivMxGStx1frpis.svga` | 0.55 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/Qw3yKWQOdIZ5GilQ0FM8Y2CVQ3ivMxGStx1frpis.svga |
+| `store/entry/RcjGVaDHG6V1Dv6Zk8rq6z721BekXYOKIKkpu3SA.svga` | 0.81 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/RcjGVaDHG6V1Dv6Zk8rq6z721BekXYOKIKkpu3SA.svga |
+| `store/entry/RrqevwYm1doucMUYt3dJ12DGzv56lno38rmNsEfn.svga` | 0.98 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/RrqevwYm1doucMUYt3dJ12DGzv56lno38rmNsEfn.svga |
+| `store/entry/S9YJJPdLpPgahqbHwc31S1J4FtDOlue9qLreDsgr.svga` | 0.99 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/S9YJJPdLpPgahqbHwc31S1J4FtDOlue9qLreDsgr.svga |
+| `store/entry/sEHZpCei5eCencjgHffzIrMSfVxfsiF8EehNTVIB.svga` | 0.61 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/sEHZpCei5eCencjgHffzIrMSfVxfsiF8EehNTVIB.svga |
+| `store/entry/Sfmz9SeGWZohfopDHBIiYIFpXryWBDWZlKuI1PUi.svga` | 0.43 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/Sfmz9SeGWZohfopDHBIiYIFpXryWBDWZlKuI1PUi.svga |
+| `store/entry/svyFoFhIHtjsjcs84smpjsB1HzLcxxE8RzfLw1pR.svga` | 0.38 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/svyFoFhIHtjsjcs84smpjsB1HzLcxxE8RzfLw1pR.svga |
+| `store/entry/tbS4yyGRGylvCpCJLqJW4uWRvWIKtPn0WH0DCyTm.svga` | 0.1 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/tbS4yyGRGylvCpCJLqJW4uWRvWIKtPn0WH0DCyTm.svga |
+| `store/entry/TFaSnV64jvpmoMGlXsNF1RRqsbZ3ZYtCu1sXjwoR.svga` | 0.34 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/TFaSnV64jvpmoMGlXsNF1RRqsbZ3ZYtCu1sXjwoR.svga |
+| `store/entry/ttlGeQX3JK7dJtnoem56VhuN2JUiF4hqDSurR0kM.pag` | 0.86 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/ttlGeQX3JK7dJtnoem56VhuN2JUiF4hqDSurR0kM.pag |
+| `store/entry/TwLOWqtiR2eZQ6c3tzfA4tfSIHRWwxksbf7qm96C.svga` | 0.33 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/TwLOWqtiR2eZQ6c3tzfA4tfSIHRWwxksbf7qm96C.svga |
+| `store/entry/uh9J4JtLpTVn3j06tAEHIaQH2sCF5uPusUFz4YEd.svga` | 0.23 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/uh9J4JtLpTVn3j06tAEHIaQH2sCF5uPusUFz4YEd.svga |
+| `store/entry/uuHcb7oBwACQzVq3qepXDXileMnj8QiqcNiz4VBL.svga` | 0.42 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/uuHcb7oBwACQzVq3qepXDXileMnj8QiqcNiz4VBL.svga |
+| `store/entry/V184PugosZxXPmO3nD0iG9HmgTqEQegAveFrSqig.svga` | 0.34 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/V184PugosZxXPmO3nD0iG9HmgTqEQegAveFrSqig.svga |
+| `store/entry/VTsAPSNUTSHRWBC39Je0p5S8xI08f1CLJE1caMif.pag` | 0.54 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/VTsAPSNUTSHRWBC39Je0p5S8xI08f1CLJE1caMif.pag |
+| `store/entry/Vz0ryqV1hhyOsc16G1YDkYOVhPBp7yfMnJr4KAkG.svga` | 0.11 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/Vz0ryqV1hhyOsc16G1YDkYOVhPBp7yfMnJr4KAkG.svga |
+| `store/entry/w2oAPcRMosK5JBP6yApQDzYHnqCcWIFLZ7GpIaHw.svga` | 0.42 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/w2oAPcRMosK5JBP6yApQDzYHnqCcWIFLZ7GpIaHw.svga |
+| `store/entry/Webeg1g1uKE5rWyMD7LYsUENwz2tACcZHfVPMg0v.svga` | 0.28 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/Webeg1g1uKE5rWyMD7LYsUENwz2tACcZHfVPMg0v.svga |
+| `store/entry/wT0wX4kYJ6n2SCKgtBZqhU5FShWQgUZtd8alY9xs.svga` | 0.62 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/wT0wX4kYJ6n2SCKgtBZqhU5FShWQgUZtd8alY9xs.svga |
+| `store/entry/xH2BnMTnngLZurSC23F5j7c6ukIg6FrfLdE2oxWV.svga` | 0.44 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/xH2BnMTnngLZurSC23F5j7c6ukIg6FrfLdE2oxWV.svga |
+| `store/entry/Y75qq5p44iR3smaKMQiBPeayGhSWWOdRtStFitQi.svga` | 0.27 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/Y75qq5p44iR3smaKMQiBPeayGhSWWOdRtStFitQi.svga |
+| `store/entry/YQ0eDvLbO5HIDI6dJckMFD6vmqaKQmUHiCvCGBeU.svga` | 0.33 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/YQ0eDvLbO5HIDI6dJckMFD6vmqaKQmUHiCvCGBeU.svga |
+| `store/entry/yVltQixVNj6aKl3OTE2hV1jkAi5A3gPCRN7VsIqI.svga` | 0.14 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/yVltQixVNj6aKl3OTE2hV1jkAi5A3gPCRN7VsIqI.svga |
+| `store/entry/YZiJOjm8DMtLtBrdjOxENlZ71yUiY8IF6d7P5ITV.svga` | 0.66 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/YZiJOjm8DMtLtBrdjOxENlZ71yUiY8IF6d7P5ITV.svga |
+| `store/entry/ZD6RGSJoGe8RJAtNoDGqG9HaBqssA4EJNmatFfrW.svga` | 0.3 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/ZD6RGSJoGe8RJAtNoDGqG9HaBqssA4EJNmatFfrW.svga |
+| `store/entry/zEd7RMG5q256tOdY5k3KjOaBF2FlZPbSfqKYKDXV.svga` | 0.31 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/zEd7RMG5q256tOdY5k3KjOaBF2FlZPbSfqKYKDXV.svga |
 | `store/frame/blue_crystal_ring_32.svga` | 0.29 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/blue_crystal_ring_32.svga |
 | `store/frame/blue_diamond_top5_64.svga` | 0.27 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/blue_diamond_top5_64.svga |
 | `store/frame/blue_silver_top3_59.svga` | 0.45 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/blue_silver_top3_59.svga |
