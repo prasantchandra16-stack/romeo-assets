@@ -566,10 +566,10 @@
                       "oversize":  false
                   },
                   {
-                      "name":  "Picsart_26-11-11_20-56-39-565.png",
-                      "path":  "new_user/Picsart_26-11-11_20-56-39-565.png",
+                      "name":  "new_user_welcome_frame.png",
+                      "path":  "new_user/new_user_welcome_frame.png",
                       "sizeMB":  0.98,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/new_user/Picsart_26-11-11_20-56-39-565.png",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/new_user/new_user_welcome_frame.png",
                       "fallback":  null,
                       "oversize":  false
                   },
