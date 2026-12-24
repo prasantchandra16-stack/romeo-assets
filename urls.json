@@ -4,8 +4,8 @@
     "branch":  "main",
     "jsdelivr":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/",
     "raw":  "https://raw.githubusercontent.com/prasantchandra16-stack/romeo-assets/main/",
-    "count":  664,
-    "totalMB":  403.8,
+    "count":  668,
+    "totalMB":  409.6,
     "oversize":  [
                      "vip_4_eagle_entry_effect.svga",
                      "vip_6_lion_entry_effect.svga",
@@ -566,6 +566,14 @@
                       "oversize":  false
                   },
                   {
+                      "name":  "Picsart_26-11-11_20-56-39-565.png",
+                      "path":  "new_user/Picsart_26-11-11_20-56-39-565.png",
+                      "sizeMB":  0.98,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/new_user/Picsart_26-11-11_20-56-39-565.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
                       "name":  "active_lv_1_to_10.png",
                       "path":  "pill_badges/active_level_pill_badges/active_lv_1_to_10.png",
                       "sizeMB":  1.52,
@@ -850,6 +858,30 @@
                       "path":  "ranking/wealth/wealth_rank_3.svga",
                       "sizeMB":  0.28,
                       "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/wealth/wealth_rank_3.svga",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "host_banner_rank_1.png",
+                      "path":  "room/room_host_banner/host_banner_rank_1.png",
+                      "sizeMB":  1.66,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/room/room_host_banner/host_banner_rank_1.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "host_banner_rank_2.png",
+                      "path":  "room/room_host_banner/host_banner_rank_2.png",
+                      "sizeMB":  1.7,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/room/room_host_banner/host_banner_rank_2.png",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "host_banner_rank_3.png",
+                      "path":  "room/room_host_banner/host_banner_rank_3.png",
+                      "sizeMB":  1.5,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/room/room_host_banner/host_banner_rank_3.png",
                       "fallback":  null,
                       "oversize":  false
                   },

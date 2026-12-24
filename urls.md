@@ -2,7 +2,7 @@
 
 Base: `https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/`
 
-Total: **664 files / 403.8 MB**
+Total: **668 files / 409.6 MB**
 
 > ⚠️ 4 files 20 MB se bade hain — jsDelivr inhe serve nahi karega. Neeche unke saamne `raw.githubusercontent.com` ka URL diya hai (`urls.json` me `fallback` field); `RomoCdn` khud ye switch karta hai.
 
@@ -90,6 +90,12 @@ Total: **664 files / 403.8 MB**
 | `emoji/vip/XFMZFiY9Me3By07HETTQJyFf3XFlpu3z1VVLVd8w.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/XFMZFiY9Me3By07HETTQJyFf3XFlpu3z1VVLVd8w.svga |
 | `emoji/vip/y4ThWuxsQkCY7n5ZrfK3J3pr1FGhIhInjab2FcPa.svga` | 0.08 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/y4ThWuxsQkCY7n5ZrfK3J3pr1FGhIhInjab2FcPa.svga |
 
+## new_user  (1 files)
+
+| File | MB | URL |
+|---|---:|---|
+| `new_user/Picsart_26-11-11_20-56-39-565.png` | 0.98 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/new_user/Picsart_26-11-11_20-56-39-565.png |
+
 ## pill_badges  (12 files)
 
 | File | MB | URL |
@@ -135,6 +141,14 @@ Total: **664 files / 403.8 MB**
 | `ranking/wealth/wealth_rank_1.svga` | 0.45 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/wealth/wealth_rank_1.svga |
 | `ranking/wealth/wealth_rank_2.svga` | 0.29 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/wealth/wealth_rank_2.svga |
 | `ranking/wealth/wealth_rank_3.svga` | 0.28 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/ranking/wealth/wealth_rank_3.svga |
+
+## room  (3 files)
+
+| File | MB | URL |
+|---|---:|---|
+| `room/room_host_banner/host_banner_rank_1.png` | 1.66 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/room/room_host_banner/host_banner_rank_1.png |
+| `room/room_host_banner/host_banner_rank_2.png` | 1.7 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/room/room_host_banner/host_banner_rank_2.png |
+| `room/room_host_banner/host_banner_rank_3.png` | 1.5 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/room/room_host_banner/host_banner_rank_3.png |
 
 ## room_wallpaper  (1 files)
 
