@@ -94,7 +94,7 @@ Total: **668 files / 409.6 MB**
 
 | File | MB | URL |
 |---|---:|---|
-| `new_user/new_user_welcome_frame.png` | 0.98 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/new_user/new_user_welcome_frame.png |
+| `new_user/welcome_bonus.png` | 0.98 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/new_user/welcome_bonus.png |
 
 ## pill_badges  (12 files)
 

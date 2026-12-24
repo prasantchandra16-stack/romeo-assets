@@ -566,10 +566,10 @@
                       "oversize":  false
                   },
                   {
-                      "name":  "new_user_welcome_frame.png",
-                      "path":  "new_user/new_user_welcome_frame.png",
+                      "name":  "welcome_bonus.png",
+                      "path":  "new_user/welcome_bonus.png",
                       "sizeMB":  0.98,
-                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/new_user/new_user_welcome_frame.png",
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/new_user/welcome_bonus.png",
                       "fallback":  null,
                       "oversize":  false
                   },
