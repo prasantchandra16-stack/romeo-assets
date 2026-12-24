@@ -2,7 +2,7 @@
 
 Base: `https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/`
 
-Total: **668 files / 409.6 MB**
+Total: **686 files / 417.7 MB**
 
 > ⚠️ 4 files 20 MB se bade hain — jsDelivr inhe serve nahi karega. Neeche unke saamne `raw.githubusercontent.com` ka URL diya hai (`urls.json` me `fallback` field); `RomoCdn` khud ye switch karta hai.
 
@@ -90,10 +90,11 @@ Total: **668 files / 409.6 MB**
 | `emoji/vip/XFMZFiY9Me3By07HETTQJyFf3XFlpu3z1VVLVd8w.svga` | 0.01 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/XFMZFiY9Me3By07HETTQJyFf3XFlpu3z1VVLVd8w.svga |
 | `emoji/vip/y4ThWuxsQkCY7n5ZrfK3J3pr1FGhIhInjab2FcPa.svga` | 0.08 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/emoji/vip/y4ThWuxsQkCY7n5ZrfK3J3pr1FGhIhInjab2FcPa.svga |
 
-## new_user  (1 files)
+## new_user  (2 files)
 
 | File | MB | URL |
 |---|---:|---|
+| `new_user/1st_recharge/1st recharge bonus.png` | 2.2 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/new_user/1st_recharge/1st recharge bonus.png |
 | `new_user/welcome_bonus.png` | 0.98 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/new_user/welcome_bonus.png |
 
 ## pill_badges  (12 files)
@@ -156,7 +157,7 @@ Total: **668 files / 409.6 MB**
 |---|---:|---|
 | `room_wallpaper/room_fix_image/43103758b49203f96820458bf95cb2c6.jpg` | 0.03 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/room_wallpaper/room_fix_image/43103758b49203f96820458bf95cb2c6.jpg |
 
-## store  (150 files)
+## store  (167 files)
 
 | File | MB | URL |
 |---|---:|---|
@@ -243,6 +244,23 @@ Total: **668 files / 409.6 MB**
 | `store/entry/white_horse_46.svga` | 0.49 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/white_horse_46.svga |
 | `store/entry/white_peacock.svga` | 0.35 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/white_peacock.svga |
 | `store/entry/white_yellow_car_59.svga` | 0.23 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry/white_yellow_car_59.svga |
+| `store/entry_message/1W3T0TYQqveePSDQ03SmfBsGEfsMmCFAWwqZVd7f.svga` | 0.18 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry_message/1W3T0TYQqveePSDQ03SmfBsGEfsMmCFAWwqZVd7f.svga |
+| `store/entry_message/2lpFtlquNfVKiTbtqvYVoxZRmxhJpywqVUGXIksA.svga` | 0.18 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry_message/2lpFtlquNfVKiTbtqvYVoxZRmxhJpywqVUGXIksA.svga |
+| `store/entry_message/DAiQ36neWbjzZUQtyT6b8Sfi7oyHqdVffWYZu2M9.svga` | 0.37 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry_message/DAiQ36neWbjzZUQtyT6b8Sfi7oyHqdVffWYZu2M9.svga |
+| `store/entry_message/DUWyT7ENZJdSzQ3zFEzVnmUGsmeG8nAA4d13A0jW.pag` | 0.02 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry_message/DUWyT7ENZJdSzQ3zFEzVnmUGsmeG8nAA4d13A0jW.pag |
+| `store/entry_message/FH1mdRVxoYdHAvhLz5f2gZtgHIeaIxHPgBvLNnv3.svga` | 0.09 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry_message/FH1mdRVxoYdHAvhLz5f2gZtgHIeaIxHPgBvLNnv3.svga |
+| `store/entry_message/gAjdkFKfezqLpyBdm0SZDBXds6YCifgIrL0sXTQ5.pag` | 0.02 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry_message/gAjdkFKfezqLpyBdm0SZDBXds6YCifgIrL0sXTQ5.pag |
+| `store/entry_message/ihQKbaydwKfaZOTR1NtpsLhUMJMTqyksBu8JEyaU.svga` | 0.26 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry_message/ihQKbaydwKfaZOTR1NtpsLhUMJMTqyksBu8JEyaU.svga |
+| `store/entry_message/jU1Via5xW4Mz3n4LyUTCIiERe3lg8W5Lb5nbnlXP.svga` | 1.9 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry_message/jU1Via5xW4Mz3n4LyUTCIiERe3lg8W5Lb5nbnlXP.svga |
+| `store/entry_message/kYIPxCJugcLBriaLOMjNffXVVBMZbda6LRSlwdsg.pag` | 0.04 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry_message/kYIPxCJugcLBriaLOMjNffXVVBMZbda6LRSlwdsg.pag |
+| `store/entry_message/lGx8BDBIQRYXv3FScRw0CEiOHe0CxRkRACoso7XO.pag` | 0.09 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry_message/lGx8BDBIQRYXv3FScRw0CEiOHe0CxRkRACoso7XO.pag |
+| `store/entry_message/LOBTM1MJqAF2EcjMyKR8krh2rNhxTMZ7xYYPw3wW.svga` | 0.02 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry_message/LOBTM1MJqAF2EcjMyKR8krh2rNhxTMZ7xYYPw3wW.svga |
+| `store/entry_message/pjYYY5KvUe109WDc07yXAXOKA4VOMaQMIrdyol0H.pag` | 0.06 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry_message/pjYYY5KvUe109WDc07yXAXOKA4VOMaQMIrdyol0H.pag |
+| `store/entry_message/pkUVMWjkuiLAZBl3y0JxUXqkxKRb0FQWE8r2Opw4.pag` | 0.5 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry_message/pkUVMWjkuiLAZBl3y0JxUXqkxKRb0FQWE8r2Opw4.pag |
+| `store/entry_message/qnODVSO4Og3D8yTHWuH1ios0uvjSu3udt7pZK1ib.svga` | 0.18 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry_message/qnODVSO4Og3D8yTHWuH1ios0uvjSu3udt7pZK1ib.svga |
+| `store/entry_message/Rb3YiKoxdmm5pEH5YoC0b8d5GGQbnRntoT6ZZkZJ.svga` | 1.42 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry_message/Rb3YiKoxdmm5pEH5YoC0b8d5GGQbnRntoT6ZZkZJ.svga |
+| `store/entry_message/tXaJMYsddy28T4b7TBxO1n8XQQJQswumBi9TaYT9.pag` | 0.37 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry_message/tXaJMYsddy28T4b7TBxO1n8XQQJQswumBi9TaYT9.pag |
+| `store/entry_message/vstjoVKcQIHqVyTXsBmAzoWKTZQaGcaZkmZ7xAFO.svga` | 0.14 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/entry_message/vstjoVKcQIHqVyTXsBmAzoWKTZQaGcaZkmZ7xAFO.svga |
 | `store/frame/blue_crystal_ring_32.svga` | 0.29 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/blue_crystal_ring_32.svga |
 | `store/frame/blue_diamond_top5_64.svga` | 0.27 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/blue_diamond_top5_64.svga |
 | `store/frame/blue_silver_top3_59.svga` | 0.45 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/store/frame/blue_silver_top3_59.svga |
