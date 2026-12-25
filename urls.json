@@ -4,8 +4,8 @@
     "branch":  "main",
     "jsdelivr":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/",
     "raw":  "https://raw.githubusercontent.com/prasantchandra16-stack/romeo-assets/main/",
-    "count":  694,
-    "totalMB":  422.1,
+    "count":  706,
+    "totalMB":  425.7,
     "oversize":  [
                      "vip_4_eagle_entry_effect.svga",
                      "vip_6_lion_entry_effect.svga",
@@ -738,6 +738,102 @@
                       "path":  "pill_badges/active_level_pill_badges/active_lv_91_to_100.webp",
                       "sizeMB":  0.06,
                       "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_91_to_100.webp",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "wealth level 21 to 30.jpg",
+                      "path":  "pill_badges/wealth_level_pill_badges/wealth level 21 to 30.jpg",
+                      "sizeMB":  0.3,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/wealth_level_pill_badges/wealth level 21 to 30.jpg",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "wealth level 31 to 40.jpg",
+                      "path":  "pill_badges/wealth_level_pill_badges/wealth level 31 to 40.jpg",
+                      "sizeMB":  0.32,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/wealth_level_pill_badges/wealth level 31 to 40.jpg",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "wealth level 41 to 50.jpg",
+                      "path":  "pill_badges/wealth_level_pill_badges/wealth level 41 to 50.jpg",
+                      "sizeMB":  0.31,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/wealth_level_pill_badges/wealth level 41 to 50.jpg",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "wealth level 5 to 10.jpg",
+                      "path":  "pill_badges/wealth_level_pill_badges/wealth level 5 to 10.jpg",
+                      "sizeMB":  0.24,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/wealth_level_pill_badges/wealth level 5 to 10.jpg",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "wealth level 51 to 60.jpg",
+                      "path":  "pill_badges/wealth_level_pill_badges/wealth level 51 to 60.jpg",
+                      "sizeMB":  0.29,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/wealth_level_pill_badges/wealth level 51 to 60.jpg",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "wealth level 61 to 70.jpg",
+                      "path":  "pill_badges/wealth_level_pill_badges/wealth level 61 to 70.jpg",
+                      "sizeMB":  0.33,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/wealth_level_pill_badges/wealth level 61 to 70.jpg",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "wealth level 71 to 80.jpg",
+                      "path":  "pill_badges/wealth_level_pill_badges/wealth level 71 to 80.jpg",
+                      "sizeMB":  0.38,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/wealth_level_pill_badges/wealth level 71 to 80.jpg",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "wealth level 81 to 90.jpg",
+                      "path":  "pill_badges/wealth_level_pill_badges/wealth level 81 to 90.jpg",
+                      "sizeMB":  0.37,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/wealth_level_pill_badges/wealth level 81 to 90.jpg",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "wealth level 91 to 100.jpg",
+                      "path":  "pill_badges/wealth_level_pill_badges/wealth level 91 to 100.jpg",
+                      "sizeMB":  0.37,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/wealth_level_pill_badges/wealth level 91 to 100.jpg",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "wealth lv 1 to 4.jpg",
+                      "path":  "pill_badges/wealth_level_pill_badges/wealth lv 1 to 4.jpg",
+                      "sizeMB":  0.21,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/wealth_level_pill_badges/wealth lv 1 to 4.jpg",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "wealth lv 11 to 15.jpg",
+                      "path":  "pill_badges/wealth_level_pill_badges/wealth lv 11 to 15.jpg",
+                      "sizeMB":  0.27,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/wealth_level_pill_badges/wealth lv 11 to 15.jpg",
+                      "fallback":  null,
+                      "oversize":  false
+                  },
+                  {
+                      "name":  "wealth lv 16 to 20.jpg",
+                      "path":  "pill_badges/wealth_level_pill_badges/wealth lv 16 to 20.jpg",
+                      "sizeMB":  0.24,
+                      "url":  "https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/wealth_level_pill_badges/wealth lv 16 to 20.jpg",
                       "fallback":  null,
                       "oversize":  false
                   },

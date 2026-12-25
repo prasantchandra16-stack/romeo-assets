@@ -2,7 +2,7 @@
 
 Base: `https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/`
 
-Total: **694 files / 422.1 MB**
+Total: **706 files / 425.7 MB**
 
 > ⚠️ 4 files 20 MB se bade hain — jsDelivr inhe serve nahi karega. Neeche unke saamne `raw.githubusercontent.com` ka URL diya hai (`urls.json` me `fallback` field); `RomoCdn` khud ye switch karta hai.
 
@@ -97,7 +97,7 @@ Total: **694 files / 422.1 MB**
 | `new_user/1st_recharge/1st recharge bonus.png` | 2.2 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/new_user/1st_recharge/1st recharge bonus.png |
 | `new_user/welcome_bonus.png` | 0.98 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/new_user/welcome_bonus.png |
 
-## pill_badges  (20 files)
+## pill_badges  (32 files)
 
 | File | MB | URL |
 |---|---:|---|
@@ -121,6 +121,18 @@ Total: **694 files / 422.1 MB**
 | `pill_badges/active_level_pill_badges/active_lv_81_to_90.webp` | 0.06 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_81_to_90.webp |
 | `pill_badges/active_level_pill_badges/active_lv_91_to_100.png` | 1.07 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_91_to_100.png |
 | `pill_badges/active_level_pill_badges/active_lv_91_to_100.webp` | 0.06 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_91_to_100.webp |
+| `pill_badges/wealth_level_pill_badges/wealth level 21 to 30.jpg` | 0.3 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/wealth_level_pill_badges/wealth level 21 to 30.jpg |
+| `pill_badges/wealth_level_pill_badges/wealth level 31 to 40.jpg` | 0.32 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/wealth_level_pill_badges/wealth level 31 to 40.jpg |
+| `pill_badges/wealth_level_pill_badges/wealth level 41 to 50.jpg` | 0.31 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/wealth_level_pill_badges/wealth level 41 to 50.jpg |
+| `pill_badges/wealth_level_pill_badges/wealth level 5 to 10.jpg` | 0.24 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/wealth_level_pill_badges/wealth level 5 to 10.jpg |
+| `pill_badges/wealth_level_pill_badges/wealth level 51 to 60.jpg` | 0.29 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/wealth_level_pill_badges/wealth level 51 to 60.jpg |
+| `pill_badges/wealth_level_pill_badges/wealth level 61 to 70.jpg` | 0.33 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/wealth_level_pill_badges/wealth level 61 to 70.jpg |
+| `pill_badges/wealth_level_pill_badges/wealth level 71 to 80.jpg` | 0.38 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/wealth_level_pill_badges/wealth level 71 to 80.jpg |
+| `pill_badges/wealth_level_pill_badges/wealth level 81 to 90.jpg` | 0.37 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/wealth_level_pill_badges/wealth level 81 to 90.jpg |
+| `pill_badges/wealth_level_pill_badges/wealth level 91 to 100.jpg` | 0.37 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/wealth_level_pill_badges/wealth level 91 to 100.jpg |
+| `pill_badges/wealth_level_pill_badges/wealth lv 1 to 4.jpg` | 0.21 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/wealth_level_pill_badges/wealth lv 1 to 4.jpg |
+| `pill_badges/wealth_level_pill_badges/wealth lv 11 to 15.jpg` | 0.27 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/wealth_level_pill_badges/wealth lv 11 to 15.jpg |
+| `pill_badges/wealth_level_pill_badges/wealth lv 16 to 20.jpg` | 0.24 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/wealth_level_pill_badges/wealth lv 16 to 20.jpg |
 
 ## ranking  (24 files)
 
