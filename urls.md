@@ -2,7 +2,7 @@
 
 Base: `https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/`
 
-Total: **686 files / 417.7 MB**
+Total: **694 files / 422.1 MB**
 
 > ⚠️ 4 files 20 MB se bade hain — jsDelivr inhe serve nahi karega. Neeche unke saamne `raw.githubusercontent.com` ka URL diya hai (`urls.json` me `fallback` field); `RomoCdn` khud ye switch karta hai.
 
@@ -97,7 +97,7 @@ Total: **686 files / 417.7 MB**
 | `new_user/1st_recharge/1st recharge bonus.png` | 2.2 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/new_user/1st_recharge/1st recharge bonus.png |
 | `new_user/welcome_bonus.png` | 0.98 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/new_user/welcome_bonus.png |
 
-## pill_badges  (12 files)
+## pill_badges  (20 files)
 
 | File | MB | URL |
 |---|---:|---|
@@ -113,6 +113,14 @@ Total: **686 files / 417.7 MB**
 | `pill_badges/active_level_pill_badges/active_lv_41_to_50.webp` | 0.07 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_41_to_50.webp |
 | `pill_badges/active_level_pill_badges/active_lv_51_to_60.png` | 1.3 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_51_to_60.png |
 | `pill_badges/active_level_pill_badges/active_lv_51_to_60.webp` | 0.07 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_51_to_60.webp |
+| `pill_badges/active_level_pill_badges/active_lv_61_to_70.png` | 1 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_61_to_70.png |
+| `pill_badges/active_level_pill_badges/active_lv_61_to_70.webp` | 0.05 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_61_to_70.webp |
+| `pill_badges/active_level_pill_badges/active_lv_71_to_80.png` | 1.08 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_71_to_80.png |
+| `pill_badges/active_level_pill_badges/active_lv_71_to_80.webp` | 0.06 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_71_to_80.webp |
+| `pill_badges/active_level_pill_badges/active_lv_81_to_90.png` | 1.08 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_81_to_90.png |
+| `pill_badges/active_level_pill_badges/active_lv_81_to_90.webp` | 0.06 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_81_to_90.webp |
+| `pill_badges/active_level_pill_badges/active_lv_91_to_100.png` | 1.07 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_91_to_100.png |
+| `pill_badges/active_level_pill_badges/active_lv_91_to_100.webp` | 0.06 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_91_to_100.webp |
 
 ## ranking  (24 files)
 
