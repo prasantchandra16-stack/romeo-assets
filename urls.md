@@ -2,7 +2,7 @@
 
 Base: `https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/`
 
-Total: **730 files / 428.7 MB**
+Total: **758 files / 434.2 MB**
 
 > ⚠️ 4 files 20 MB se bade hain — jsDelivr inhe serve nahi karega. Neeche unke saamne `raw.githubusercontent.com` ka URL diya hai (`urls.json` me `fallback` field); `RomoCdn` khud ye switch karta hai.
 
@@ -97,7 +97,7 @@ Total: **730 files / 428.7 MB**
 | `new_user/1st_recharge/1st recharge bonus.png` | 2.2 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/new_user/1st_recharge/1st recharge bonus.png |
 | `new_user/welcome_bonus.png` | 0.98 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/new_user/welcome_bonus.png |
 
-## pill_badges  (56 files)
+## pill_badges  (84 files)
 
 | File | MB | URL |
 |---|---:|---|
@@ -121,6 +121,34 @@ Total: **730 files / 428.7 MB**
 | `pill_badges/active_level_pill_badges/active_lv_81_to_90.webp` | 0.06 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_81_to_90.webp |
 | `pill_badges/active_level_pill_badges/active_lv_91_to_100.png` | 1.07 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_91_to_100.png |
 | `pill_badges/active_level_pill_badges/active_lv_91_to_100.webp` | 0.06 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/active_level_pill_badges/active_lv_91_to_100.webp |
+| `pill_badges/charm_level_pill_badges/charm_lv_0.png` | 0.23 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/charm_level_pill_badges/charm_lv_0.png |
+| `pill_badges/charm_level_pill_badges/charm_lv_0.webp` | 0.03 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/charm_level_pill_badges/charm_lv_0.webp |
+| `pill_badges/charm_level_pill_badges/charm_lv_1_to_10.png` | 0.23 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/charm_level_pill_badges/charm_lv_1_to_10.png |
+| `pill_badges/charm_level_pill_badges/charm_lv_1_to_10.webp` | 0.03 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/charm_level_pill_badges/charm_lv_1_to_10.webp |
+| `pill_badges/charm_level_pill_badges/charm_lv_11_to_20.png` | 0.18 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/charm_level_pill_badges/charm_lv_11_to_20.png |
+| `pill_badges/charm_level_pill_badges/charm_lv_11_to_20.webp` | 0.03 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/charm_level_pill_badges/charm_lv_11_to_20.webp |
+| `pill_badges/charm_level_pill_badges/charm_lv_21_to_30.png` | 0.2 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/charm_level_pill_badges/charm_lv_21_to_30.png |
+| `pill_badges/charm_level_pill_badges/charm_lv_21_to_30.webp` | 0.03 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/charm_level_pill_badges/charm_lv_21_to_30.webp |
+| `pill_badges/charm_level_pill_badges/charm_lv_31_to_40.png` | 0.2 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/charm_level_pill_badges/charm_lv_31_to_40.png |
+| `pill_badges/charm_level_pill_badges/charm_lv_31_to_40.webp` | 0.04 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/charm_level_pill_badges/charm_lv_31_to_40.webp |
+| `pill_badges/charm_level_pill_badges/charm_lv_41_to_50.jpg` | 0.29 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/charm_level_pill_badges/charm_lv_41_to_50.jpg |
+| `pill_badges/charm_level_pill_badges/charm_lv_41_to_50.png` | 0.22 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/charm_level_pill_badges/charm_lv_41_to_50.png |
+| `pill_badges/charm_level_pill_badges/charm_lv_41_to_50.webp` | 0.04 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/charm_level_pill_badges/charm_lv_41_to_50.webp |
+| `pill_badges/charm_level_pill_badges/charm_lv_51_to_60.jpg` | 0.31 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/charm_level_pill_badges/charm_lv_51_to_60.jpg |
+| `pill_badges/charm_level_pill_badges/charm_lv_51_to_60.png` | 0.29 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/charm_level_pill_badges/charm_lv_51_to_60.png |
+| `pill_badges/charm_level_pill_badges/charm_lv_51_to_60.webp` | 0.05 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/charm_level_pill_badges/charm_lv_51_to_60.webp |
+| `pill_badges/charm_level_pill_badges/charm_lv_61_to_70.jpg` | 0.38 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/charm_level_pill_badges/charm_lv_61_to_70.jpg |
+| `pill_badges/charm_level_pill_badges/charm_lv_61_to_70.png` | 0.29 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/charm_level_pill_badges/charm_lv_61_to_70.png |
+| `pill_badges/charm_level_pill_badges/charm_lv_61_to_70.webp` | 0.05 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/charm_level_pill_badges/charm_lv_61_to_70.webp |
+| `pill_badges/charm_level_pill_badges/charm_lv_71_to_80.jpg` | 0.4 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/charm_level_pill_badges/charm_lv_71_to_80.jpg |
+| `pill_badges/charm_level_pill_badges/charm_lv_71_to_80.png` | 0.3 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/charm_level_pill_badges/charm_lv_71_to_80.png |
+| `pill_badges/charm_level_pill_badges/charm_lv_71_to_80.webp` | 0.05 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/charm_level_pill_badges/charm_lv_71_to_80.webp |
+| `pill_badges/charm_level_pill_badges/charm_lv_81_to_90.jpg` | 0.4 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/charm_level_pill_badges/charm_lv_81_to_90.jpg |
+| `pill_badges/charm_level_pill_badges/charm_lv_81_to_90.png` | 0.3 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/charm_level_pill_badges/charm_lv_81_to_90.png |
+| `pill_badges/charm_level_pill_badges/charm_lv_81_to_90.webp` | 0.05 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/charm_level_pill_badges/charm_lv_81_to_90.webp |
+| `pill_badges/charm_level_pill_badges/charm_lv_91_to_100.jpg` | 0.43 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/charm_level_pill_badges/charm_lv_91_to_100.jpg |
+| `pill_badges/charm_level_pill_badges/charm_lv_91_to_100.png` | 0.31 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/charm_level_pill_badges/charm_lv_91_to_100.png |
+| `pill_badges/charm_level_pill_badges/charm_lv_91_to_100.webp` | 0.06 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/charm_level_pill_badges/charm_lv_91_to_100.webp |
 | `pill_badges/wealth_level_pill_badges/wealth_lv_1_to_4.jpg` | 0.21 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/wealth_level_pill_badges/wealth_lv_1_to_4.jpg |
 | `pill_badges/wealth_level_pill_badges/wealth_lv_1_to_4.png` | 0.14 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/wealth_level_pill_badges/wealth_lv_1_to_4.png |
 | `pill_badges/wealth_level_pill_badges/wealth_lv_1_to_4.webp` | 0.02 | https://cdn.jsdelivr.net/gh/prasantchandra16-stack/romeo-assets@main/pill_badges/wealth_level_pill_badges/wealth_lv_1_to_4.webp |
